@@ -5886,5 +5886,261 @@
     "formula": "Monte Carlo Criticism = Model/implementation complexity | Strengths = Forward-looking & high precision (large $N$)",
     "trap": "Do not confuse Monte Carlo's complexity (and 'garbage in, garbage out' model risk) with being backward-looking—that critique applies to historical/bootstrap data.",
     "image": ""
+  },
+  {
+    "id": 369,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "Based on typical labor utilization patterns across the business cycle, productivity (output per hours worked) is most likely to be highest:",
+    "options": [
+      "at the peak of a boom.",
+      "into a maturing expansion.",
+      "at the bottom of a recession."
+    ],
+    "correctIndex": 2,
+    "explanation": "At the bottom (trough) of a recession, firms have already laid off excess workers and run 'lean production'—retaining only their most productive core employees and maximizing output per hour worked before hiring resumes.",
+    "formula": "Productivity (Output / Hours) = Highest at Trough (Bottom of Recession) | Lowest at Peak / Early Contraction",
+    "trap": "You selected B (into a maturing expansion)! In a maturing expansion, firms hire less-experienced workers and hit capacity bottlenecks, which actually *lowers* marginal productivity.",
+    "image": ""
+  },
+  {
+    "id": 370,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "As the expansion phase of the business cycle advances from early stage to late stage, businesses most likely experience a decrease in:",
+    "options": [
+      "labor costs.",
+      "capital investment.",
+      "availability of qualified workers."
+    ],
+    "correctIndex": 2,
+    "explanation": "As an expansion matures into its late stage, unemployment falls to low levels and the labor market tightens, causing a decrease in the availability of qualified workers (while labor costs and capital investment both increase).",
+    "formula": "Late Expansion: Availability of Qualified Workers ↓ | Labor Costs ↑ | Capital Investment ↑",
+    "trap": "You selected B (capital investment)! Capital investment *increases* during an expansion as firms expand capacity—what *decreases* is the pool of available qualified workers.",
+    "image": ""
+  },
+  {
+    "id": 371,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "An analyst writes in an economic report that the current phase of the business cycle is characterized by accelerating inflationary pressures and borrowing by companies. The analyst is most likely referring to the:",
+    "options": [
+      "peak of the business cycle.",
+      "contraction phase of the business cycle.",
+      "early expansion phase of the business cycle."
+    ],
+    "correctIndex": 0,
+    "explanation": "The peak (and late expansion) of the business cycle is characterized by accelerating inflation, capacity constraints, and heavy corporate borrowing to finance capital expenditures.",
+    "formula": "Peak = Accelerating Inflation + Heavy Corporate Borrowing + Capacity Bottlenecks",
+    "trap": "You selected C (early expansion)! In early expansion, inflation is typically low/moderate and companies still have excess capacity, so borrowing and inflationary pressures are muted.",
+    "image": ""
+  },
+  {
+    "id": 372,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "The indicator indexes created by various organizations or research agencies:",
+    "options": [
+      "include only leading indicators to compute their value.",
+      "are highly reliable signals on the phase of business cycles.",
+      "evolve over time in terms of composition and computation formula."
+    ],
+    "correctIndex": 2,
+    "explanation": "Composite economic indicator indexes (such as those from The Conference Board) are periodically revised in both component selection and weighting/computation methodology as empirical knowledge evolves, and they include leading, coincident, and lagging indexes.",
+    "formula": "Indicator Indexes = Evolve over time (composition & methodology) | Cover Leading, Coincident, & Lagging",
+    "trap": "Do not assume indicator indexes are static or infallible—they are revised over time and can still give false signals.",
+    "image": ""
+  },
+  {
+    "id": 373,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "Which one of the following trends in various economic indicators is most consistent with a recovery from a recession?",
+    "options": [
+      "A declining inventory–sales ratio and stable industrial production index",
+      "A rising broad stock market index and unit labor costs turning from increasing to decreasing",
+      "A decrease in average weekly initial claims for unemployment insurance and an increase in aggregate real personal income"
+    ],
+    "correctIndex": 2,
+    "explanation": "A decrease in average weekly initial claims for unemployment insurance (a leading indicator) combined with an increase in aggregate real personal income (a coincident indicator) is most consistent with an economic recovery.",
+    "formula": "Recovery = Initial Jobless Claims (Leading) ↓ + Real Personal Income (Coincident) ↑",
+    "trap": "Check both indicators in each option: a stable industrial production index doesn't confirm recovery, and unit labor costs peaking/turning down is a lagging signal more consistent with recession.",
+    "image": ""
+  },
+  {
+    "id": 374,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "Which of the following statements gives the best description of nowcasting?",
+    "options": [
+      "This method is used to forecast future trends in economic variables based on their past and current values.",
+      "This method is used for real-time monitoring of economic and financial variables to continuously assess current conditions and provide an estimate of the current state.",
+      "This method is used to study past relationships between variables to determine which ones have explained the path of a particular variable of interest."
+    ],
+    "correctIndex": 1,
+    "explanation": "Nowcasting ('now' + 'forecasting') uses high-frequency, real-time economic and financial data to estimate the *present* state of the economy (e.g., current-quarter GDP) before official lagging statistics are released.",
+    "formula": "Nowcasting = Real-time monitoring to estimate the CURRENT state (not future or past)",
+    "trap": "Nowcasting estimates *today's* unmeasured state, not future trends (which is forecasting).",
+    "image": ""
+  },
+  {
+    "id": 375,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "Which of the following statements is the best description of the characteristics of economic indicators?",
+    "options": [
+      "Leading indicators are important because they track the entire economy.",
+      "Lagging indicators, in measuring past conditions, do not require revisions.",
+      "A combination of leading and coincident indicators can offer effective forecasts."
+    ],
+    "correctIndex": 2,
+    "explanation": "No single economic indicator is definitive; combining leading and coincident indicators across different economic determinants provides the strongest, most reliable signal of economic performance.",
+    "formula": "Best Practice = Combine Leading + Coincident Indicators (no single indicator is sufficient)",
+    "trap": "Lagging indicators *do* get revised (e.g., labor/CPI data revisions), and leading indicators do not track the entire economy.",
+    "image": ""
+  },
+  {
+    "id": 376,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "When the spread between 10-year US Treasury yields and the short-term federal funds rate narrows and at the same time the prime rate stays unchanged, this mix of indicators most likely forecasts future economic:",
+    "options": [
+      "growth.",
+      "decline.",
+      "stability."
+    ],
+    "correctIndex": 1,
+    "explanation": "The 10-year Treasury minus federal funds rate spread is a leading indicator; a narrowing (flattening/inverting) spread forecasts an economic slowdown or decline. The prime rate is a lagging indicator that remains unchanged until after the economy turns.",
+    "formula": "10Y − Fed Funds Spread (Leading) Narrows ⇒ Future Economic Decline | Prime Rate = Lagging",
+    "trap": "Do not let the unchanged lagging prime rate fool you—the leading yield spread governs the forward-looking forecast.",
+    "image": ""
+  },
+  {
+    "id": 377,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "Current economic statistics indicating little change in services inflation, rising residential building permits, and increasing average duration of unemployment are best interpreted as:",
+    "options": [
+      "conflicting evidence about the direction of the economy.",
+      "evidence that a cyclical upturn is expected to occur in the future.",
+      "evidence that a cyclical downturn is expected to occur in the future."
+    ],
+    "correctIndex": 1,
+    "explanation": "Rising residential building permits (a LEADING indicator) signal a future cyclical upturn. Increasing average duration of unemployment and flat services inflation are LAGGING indicators reflecting past/recent downturn conditions, not future direction.",
+    "formula": "Building Permits (Leading) ↑ ⇒ Future Upturn | Duration of Unemployment & Services CPI = Lagging",
+    "trap": "You selected C (downturn expected)! You treated 'increasing average duration of unemployment' as a leading indicator, when it is actually a LAGGING indicator. Always rely on the LEADING indicator (building permits) for future direction!",
+    "image": ""
+  },
+  {
+    "id": 378,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "If relative to prior values of their respective indicators, the inventory–sales ratio has risen, unit labor cost is stable, and real personal income has decreased, it is most likely that a peak in the business cycle:",
+    "options": [
+      "has occurred.",
+      "is just about to occur.",
+      "will occur sometime in the future."
+    ],
+    "correctIndex": 0,
+    "explanation": "A decline in real personal income (coincident indicator) shows a slowdown is already underway, while a rising inventory–sales ratio and stable unit labor costs (lagging indicators) confirm that the business cycle peak has already occurred.",
+    "formula": "Real Personal Income (Coincident) ↓ + Inventory-Sales (Lagging) ↑ ⇒ Peak Has Already Occurred",
+    "trap": "Coincident + lagging deterioration means the peak is in the past, not the future.",
+    "image": ""
+  },
+  {
+    "id": 379,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "When aggregate real personal income, industrial output, and the S&P 500 Index all increase in a given period, it is most accurate to conclude that a cyclical upturn is:",
+    "options": [
+      "occurring.",
+      "about to end.",
+      "about to begin."
+    ],
+    "correctIndex": 0,
+    "explanation": "Aggregate real personal income and industrial output are coincident indicators—their rise shows an expansion is currently occurring. The S&P 500 is a leading indicator, signaling the expansion is expected to continue.",
+    "formula": "Coincident Indicators ↑ (Income, Industrial Output) + Leading ↑ (S&P 500) ⇒ Upturn is OCCURRING",
+    "trap": "If only leading indicators rose, it would be 'about to begin'; because coincident indicators are also rising, the upturn is already occurring.",
+    "image": ""
+  },
+  {
+    "id": 380,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "Which of the following is most likely to increase after an increase in aggregate real personal income?",
+    "options": [
+      "Equity prices",
+      "Building permits for new private housing units",
+      "The ratio of consumer installment debt to income"
+    ],
+    "correctIndex": 2,
+    "explanation": "Aggregate real personal income is a coincident indicator, so an indicator that increases *after* it must be a lagging indicator. The ratio of consumer installment debt to income is a lagging indicator (consumers borrow heavily only after income growth and confidence are established). Equity prices and building permits are leading indicators.",
+    "formula": "Leading (Equities, Permits) → Coincident (Real Personal Income) → Lagging (Installment Debt / Income)",
+    "trap": "You selected A (Equity prices)! Equity prices are a LEADING indicator—they move *before* real personal income, not after it.",
+    "image": ""
+  },
+  {
+    "id": 381,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "Which of the following indicators is most appropriate in predicting a turning point in the economy?",
+    "options": [
+      "The Industrial Production Index",
+      "The average bank prime lending rate",
+      "Average weekly hours, manufacturing"
+    ],
+    "correctIndex": 2,
+    "explanation": "Leading indicators predict turning points in the economy. Average weekly hours in manufacturing is a classic leading indicator (firms cut/add overtime before firing/hiring). Industrial Production is coincident, and the average bank prime lending rate is lagging.",
+    "formula": "Leading = Avg Weekly Hours (Mfg) | Coincident = Industrial Production | Lagging = Prime Rate",
+    "trap": "You selected B (average bank prime lending rate)! The prime rate is a LAGGING indicator—it moves *after* the economy has already turned.",
+    "image": ""
+  },
+  {
+    "id": 382,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "The unemployment rate is considered a lagging indicator because:",
+    "options": [
+      "new job types must be defined to count their workers.",
+      "multiworker households change jobs at a slower pace.",
+      "businesses are slow to hire and fire due to related costs."
+    ],
+    "correctIndex": 2,
+    "explanation": "Hiring, training, and severance costs make businesses reluctant to fire workers immediately at the start of a downturn and slow to rehire at the start of a recovery, making the unemployment rate a lagging indicator.",
+    "formula": "Unemployment Rate = Lagging Indicator (Hiring/Firing Friction & Costs)",
+    "trap": "Initial jobless claims = Leading; Average duration of unemployment & Unemployment rate = Lagging.",
+    "image": ""
+  },
+  {
+    "id": 383,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "During an economic recovery, a lagging unemployment rate is most likely attributable to:",
+    "options": [
+      "businesses quickly rehiring workers.",
+      "new job seekers entering the labor force.",
+      "underemployed workers transitioning to higher-paying jobs."
+    ],
+    "correctIndex": 1,
+    "explanation": "Early in a recovery, discouraged workers and new job seekers re-enter the labor force; because they are counted as unemployed until they find jobs, the unemployment rate can remain elevated or even rise temporarily.",
+    "formula": "Early Recovery: Labor Force Participation ↑ (Re-entrants) ⇒ Unemployment Rate Lags",
+    "trap": "Quick rehiring (Option A) would lower the unemployment rate immediately, not make it lag.",
+    "image": ""
+  },
+  {
+    "id": 384,
+    "topic": "Economics",
+    "module": "Module 2: Understanding Business Cycles",
+    "question": "After noting positive changes in the aggregate index of coincident economic indicators, an increase in the ratio of consumer installment debt to income would most likely help confirm that an expansion is:",
+    "options": [
+      "ending.",
+      "underway.",
+      "forthcoming."
+    ],
+    "correctIndex": 1,
+    "explanation": "The ratio of consumer installment debt to income is a lagging indicator that rises when consumers feel confident enough to take on debt. Combined with rising coincident indicators, it confirms that an expansion is already underway.",
+    "formula": "Coincident ↑ + Lagging (Debt/Income) ↑ ⇒ Expansion is UNDERWAY",
+    "trap": "Lagging indicators confirm what is already underway—they do not signal that an expansion is 'forthcoming' (leading) or 'ending'.",
+    "image": ""
   }
 ]
