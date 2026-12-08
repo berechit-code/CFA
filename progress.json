@@ -3169,12 +3169,13 @@
       "responses": {}
     },
     "2026-12-08": {
-      "count": 32,
-      "correct": 21,
+      "count": 33,
+      "correct": 22,
       "answeredIds": [
         262,
         255,
-        357
+        357,
+        356
       ],
       "responses": {
         "255": {
@@ -3186,6 +3187,11 @@
           "selectedIndex": 2,
           "isCorrect": true,
           "timestamp": 1796724434665
+        },
+        "356": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1796725339276
         },
         "357": {
           "selectedIndex": 1,
@@ -4887,6 +4893,12 @@
       "isCorrect": false,
       "dateISO": "2026-11-19",
       "timestamp": 1795121284433
+    },
+    "356": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-08",
+      "timestamp": 1796725339276
     },
     "357": {
       "selectedIndex": 1,
@@ -9709,6 +9721,20 @@
         }
       ]
     },
+    "356": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "isCorrect": true,
+          "topic": "Quantitative Methods"
+        }
+      ]
+    },
     "357": {
       "attempts": 1,
       "wrongCount": 0,
@@ -9775,5 +9801,5 @@
     "Quantitative Methods__8": true,
     "Economics__1": true
   },
-  "lastUpdated": 1796725328576
+  "lastUpdated": 1796725339276
 }
