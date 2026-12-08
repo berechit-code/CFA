@@ -5678,5 +5678,213 @@
     "formula": "$\\text{GM}_X = 49.1\\% > \\text{GM}_Y = 46.9\\% \\quad | \\quad \\text{OM}_X = 18.8\\% < \\text{OM}_Y = 20.0\\%$",
     "trap": "You selected A! Remember two things: (1) divide by Sales to compare margins rather than raw dollar profits ($6.8M > $5.5M, yet Y's GM% is lower!), and (2) NEVER subtract Interest Expense when computing Operating Profit/EBIT!",
     "image": ""
+  },
+  {
+    "id": 356,
+    "topic": "Quantitative Methods",
+    "module": "Module 9: Simulation of Financial Asset Prices and Returns",
+    "question": "Which of the following simulation methods is usually associated with the explicit selection of an analytical distribution?",
+    "options": [
+      "Bootstrapping",
+      "Historical simulation",
+      "Monte Carlo simulation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Monte Carlo simulation is typically conducted by specifying and drawing random scenarios from an explicit analytical probability distribution (such as a normal or lognormal distribution). By contrast, historical simulation and bootstrapping rely on the empirical (implicit) distribution of observed past data.",
+    "formula": "Monte Carlo = Explicit Analytical Distribution (e.g., Normal/Lognormal) | Historical & Bootstrap = Implicit Empirical Distribution",
+    "trap": "Historical simulation and bootstrapping use past sample data rather than assuming a parametric/analytical formula for the distribution.",
+    "image": ""
+  },
+  {
+    "id": 357,
+    "topic": "Quantitative Methods",
+    "module": "Module 9: Simulation of Financial Asset Prices and Returns",
+    "question": "Historical simulation may be preferred over Monte Carlo simulation because it:",
+    "options": [
+      "is less sensitive to the quality of the historical data.",
+      "is regarded as being more intuitive and easier to explain.",
+      "offers more flexibility in adjusting for changes in market conditions."
+    ],
+    "correctIndex": 1,
+    "explanation": "Historical simulation is straightforward and intuitive to explain to clients or stakeholders because scenarios map directly to actual historical market episodes (e.g., 'what would happen if markets repeated a specific past shock'). Conversely, it is highly sensitive to historical data quality/completeness and offers less flexibility than Monte Carlo to adjust volatilities, correlations, or forward-looking regimes.",
+    "formula": "Historical Simulation Pro = Intuitive & easy to explain | Cons = Data-bound, rigid to regime shifts",
+    "trap": "Monte Carlo—not historical simulation—provides flexibility to tweak volatility/correlation assumptions when market regimes change.",
+    "image": ""
+  },
+  {
+    "id": 358,
+    "topic": "Quantitative Methods",
+    "module": "Module 9: Simulation of Financial Asset Prices and Returns",
+    "question": "An analyst runs a Monte Carlo simulation on joint returns of Stock A (volatility = 1.0%) and Stock B (volatility = 2.0%), with correlation $\\rho = 0.60$, using independent draws $Z_1, Z_2 \\sim N(0, 1)$. Scenarios for Stock A are generated via $S_1 = 0.01 \\times Z_1$. Which equation should be used for Stock B ($S_2$)?",
+    "options": [
+      "$S_2 = 0.02 \\times Z_2$",
+      "$S_2 = 0.012 \\times Z_1 + 0.008 \\times Z_2$",
+      "$S_2 = 0.012 \\times Z_1 + 0.016 \\times Z_2$"
+    ],
+    "correctIndex": 2,
+    "explanation": "Using the Cholesky decomposition for two correlated normal variables where $S_1 = \\sigma_1 Z_1$: $S_2 = \\sigma_2 \\left[\\rho Z_1 + \\sqrt{1 - \\rho^2} Z_2\\right]$. With $\\sigma_2 = 0.02$ and $\\rho = 0.60$: coefficient on $Z_1$ is $0.02 \\times 0.60 = 0.012$; coefficient on $Z_2$ is $0.02 \\times \\sqrt{1 - 0.60^2} = 0.02 \\times 0.80 = 0.016$. Thus, $S_2 = 0.012 \\times Z_1 + 0.016 \\times Z_2$.",
+    "formula": "$S_2 = \\sigma_2 \\left(\\rho Z_1 + \\sqrt{1 - \\rho^2}\\, Z_2\\right) = 0.012 Z_1 + 0.016 Z_2$",
+    "trap": "You selected A! Dropping $Z_1$ leaves $S_1$ and $S_2$ uncorrelated ($\\rho = 0$). Also watch Option B: $\\sqrt{1 - 0.60^2} = \\sqrt{0.64} = 0.80$, NOT $0.40$ ($1 - 0.60$).",
+    "image": ""
+  },
+  {
+    "id": 359,
+    "topic": "Quantitative Methods",
+    "module": "Module 9: Simulation of Financial Asset Prices and Returns",
+    "question": "Bootstrapping enables the:",
+    "options": [
+      "filling in of missing data.",
+      "correction of biases in the original dataset.",
+      "generation of multiple datasets from a single source sample."
+    ],
+    "correctIndex": 2,
+    "explanation": "Bootstrapping generates multiple resampled datasets (with replacement) from a single observed source sample, treating the sample distribution as a proxy for the population distribution. It does not impute missing values or remove sample biases (any bias in the original sample is inherited by the bootstrap draws).",
+    "formula": "Bootstrapping = Repeated random sampling WITH REPLACEMENT from one source sample",
+    "trap": "Bootstrapping cannot 'fix' a biased or non-representative sample—if your 25-day sample is skewed, your bootstrap draws will reflect that same skew.",
+    "image": ""
+  },
+  {
+    "id": 360,
+    "topic": "Quantitative Methods",
+    "module": "Module 9: Simulation of Financial Asset Prices and Returns",
+    "question": "Which of the following situations is best suited for simulation relative to using a parametric approach?",
+    "options": [
+      "Determining the 90% worst-case value of an FX rate",
+      "Pricing a European call option on a stock with a given implied volatility",
+      "Assessing the risk of a portfolio of mortgages that are callable at any time"
+    ],
+    "correctIndex": 2,
+    "explanation": "Callable mortgage portfolios exhibit complex path dependency and prepayment/call optionality that lack closed-form analytical solutions, making simulation far superior to a simple closed-form/parametric model. By contrast, a 90% normal quantile or a European option (Black-Scholes) can be evaluated analytically.",
+    "formula": "Path-Dependent / Complex Payoffs (e.g., Callable Mortgages, Asian/Lookback Options) → Simulation Preferred",
+    "trap": "European options have closed-form pricing formulas; simulation shines when payoffs depend on the entire interest-rate or price path.",
+    "image": ""
+  },
+  {
+    "id": 361,
+    "topic": "Quantitative Methods",
+    "module": "Module 9: Simulation of Financial Asset Prices and Returns",
+    "question": "An analyst uses 5 years of historical data to model the potential price movements of a bond with an original maturity of 10 years and remaining maturity of 3 years. The yield curve is flat and interest rate volatility is relatively constant. Will the results of this simulation most likely reflect future price movements?",
+    "options": [
+      "Yes.",
+      "No, it will probably overstate the potential for large movements.",
+      "No, it will probably understate the potential for large movements in the price."
+    ],
+    "correctIndex": 0,
+    "explanation": "Because the bond now has only 3 years remaining to maturity (down from 10 years), its duration/interest-rate sensitivity is lower than when it had 10 years to maturity. However, the question specifies that the yield curve is flat and interest rate volatility is relatively constant—so simulating rate-driven price behavior under those stated steady conditions is consistent with the setup (as long as you account for the current 3-year maturity/risk profile rather than stale 10-year sensitivity).",
+    "formula": "Shorter Remaining Maturity ⇒ Lower Duration / Price Sensitivity (all else equal)",
+    "trap": "Read every condition in the prompt carefully: flat yield curve and constant interest rate volatility are given as stable inputs.",
+    "image": ""
+  },
+  {
+    "id": 362,
+    "topic": "Quantitative Methods",
+    "module": "Module 9: Simulation of Financial Asset Prices and Returns",
+    "question": "An analyst uses bootstrapping from 25 daily stock return observations: 4 below −3%, 10 between −3% and 0%, 7 between 0% and 2%, and 4 above 2%. Each simulation run draws 5 returns. On simulation X, pull 1 is −4.5% and pull 2 is 0.1%. What is the probability that pull 3 is below −3%?",
+    "options": [
+      "12.0%",
+      "13.0%",
+      "16.0%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bootstrapping samples WITH replacement after every draw, so the full pool of 25 observations is restored before each pull and draws are independent. There are 4 observations below −3% out of 25 total observations: $4 / 25 = 0.16 = 16.0\\%$.",
+    "formula": "$P(\\text{Return} < -3\\% \\text{ on any pull}) = \\frac{4}{25} = 16.0\\% \\quad (\\text{sampling with replacement})$",
+    "trap": "You selected B (13.0% = 3/23)! You treated the draws as *without* replacement (reducing the denominator from 25 to 23 and reducing the numerator from 4 to 3). Bootstrapping is ALWAYS with replacement!",
+    "image": ""
+  },
+  {
+    "id": 363,
+    "topic": "Quantitative Methods",
+    "module": "Module 9: Simulation of Financial Asset Prices and Returns",
+    "question": "Compared to Monte Carlo simulation, which of the following is a limitation of the bootstrapping approach?",
+    "options": [
+      "It cannot model non-normal distributions.",
+      "Scenarios are confined to the range of the sample set.",
+      "Computational times are in general significantly higher."
+    ],
+    "correctIndex": 1,
+    "explanation": "Because bootstrapping only draws from existing observations in the historical sample, it cannot extrapolate beyond the minimum or maximum values observed in that sample—tail events outside the sample range never appear. It handles non-normal empirical shapes naturally and generally requires less math/compute per draw than parametric Monte Carlo.",
+    "formula": "Bootstrapping Limitation = No Extrapolation Outside Sample Range (Tail risk bounded by history)",
+    "trap": "Bootstrapping is non-parametric, so it naturally captures skewness and fat tails present in the data—its weakness is being trapped inside historical bounds.",
+    "image": ""
+  },
+  {
+    "id": 364,
+    "topic": "Quantitative Methods",
+    "module": "Module 9: Simulation of Financial Asset Prices and Returns",
+    "question": "In a typical well-constructed simulation, a set of calculations are defined in the setup phase. In which step of a simulation are those applied to each input scenario, producing the corresponding output values?",
+    "options": [
+      "Scenario generation",
+      "Scenario evaluation",
+      "Result compilation"
+    ],
+    "correctIndex": 1,
+    "explanation": "In the simulation workflow: (1) Setup/parameterize defines models and valuation rules; (2) Scenario generation creates input vectors/paths; (3) Scenario evaluation (calculation engine) applies the defined calculations to each scenario to generate output values; and (4) Result compilation aggregates and analyzes outputs.",
+    "formula": "Simulation Flow: Setup → Scenario Generation → Scenario Evaluation (Compute Outputs) → Result Compilation",
+    "trap": "You selected A (Scenario generation)! Generating random inputs is step 2; running the calculation engine on each scenario to produce outputs is step 3: Scenario evaluation.",
+    "image": ""
+  },
+  {
+    "id": 365,
+    "topic": "Quantitative Methods",
+    "module": "Module 9: Simulation of Financial Asset Prices and Returns",
+    "question": "Which of the following simulation approaches introduces randomness by allowing repeated sampling of the same data points?",
+    "options": [
+      "Historical",
+      "Bootstrap",
+      "Monte Carlo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bootstrap simulation introduces randomness by drawing repeated samples (with replacement) from the original dataset, allowing the same historical observation to be selected multiple times within a single simulated path or across runs. Historical simulation replays actual historical sequences directly without resampling with replacement.",
+    "formula": "Bootstrap = Resampling WITH replacement from historical dataset (same point can repeat)",
+    "trap": "You selected C (Monte Carlo)! Monte Carlo draws from an assumed analytical probability distribution, whereas bootstrapping resamples existing empirical data points with replacement.",
+    "image": ""
+  },
+  {
+    "id": 366,
+    "topic": "Quantitative Methods",
+    "module": "Module 9: Simulation of Financial Asset Prices and Returns",
+    "question": "A disadvantage of historical simulation is that:",
+    "options": [
+      "it requires correlation modeling.",
+      "historical data may be incomplete.",
+      "it requires assumptions about future return distributions."
+    ],
+    "correctIndex": 1,
+    "explanation": "Historical simulation relies directly on past market data, so incomplete, missing, or short historical datasets limit its accuracy and robustness. Because it uses joint historical observations directly, it does NOT require explicit correlation modeling or parametric distribution assumptions.",
+    "formula": "Historical Simulation Disadvantage = Dependent on completeness/length of past data | Advantage = No distribution/correlation assumptions",
+    "trap": "You selected A! Historical simulation avoids explicit correlation and parametric distribution modeling—its core vulnerability is limited or incomplete historical data.",
+    "image": ""
+  },
+  {
+    "id": 367,
+    "topic": "Quantitative Methods",
+    "module": "Module 9: Simulation of Financial Asset Prices and Returns",
+    "question": "In Monte Carlo simulation, the Cholesky decomposition is used to generate:",
+    "options": [
+      "correlated random normally distributed variables.",
+      "uncorrelated random normally distributed variables.",
+      "correlated random non-normally distributed variables."
+    ],
+    "correctIndex": 0,
+    "explanation": "Cholesky decomposition factors a covariance or correlation matrix so that independent standard normal draws can be transformed into correlated random normally distributed variables with the desired correlation structure.",
+    "formula": "Cholesky Decomposition = Transforms independent $N(0,1)$ draws into CORRELATED normal variables",
+    "trap": "Independent normal draws are already uncorrelated; Cholesky decomposition is specifically the bridge that imposes correlation across normal variables.",
+    "image": ""
+  },
+  {
+    "id": 368,
+    "topic": "Quantitative Methods",
+    "module": "Module 9: Simulation of Financial Asset Prices and Returns",
+    "question": "A common criticism of Monte Carlo simulations is that they are:",
+    "options": [
+      "complex.",
+      "imprecise.",
+      "backward looking."
+    ],
+    "correctIndex": 0,
+    "explanation": "A frequent criticism of Monte Carlo simulation is complexity—designing, calibrating, and validating models across many assets, correlations, and path-dependent payoffs can be complex and time-consuming. They are forward-looking (not backward-looking) and generally offer high precision as the number of trials increases.",
+    "formula": "Monte Carlo Criticism = Model/implementation complexity | Strengths = Forward-looking & high precision (large $N$)",
+    "trap": "Do not confuse Monte Carlo's complexity (and 'garbage in, garbage out' model risk) with being backward-looking—that critique applies to historical/bootstrap data.",
+    "image": ""
   }
 ]
