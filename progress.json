@@ -3237,8 +3237,8 @@
       "responses": {}
     },
     "2026-12-10": {
-      "count": 19,
-      "correct": 19,
+      "count": 20,
+      "correct": 20,
       "answeredIds": [
         235,
         234,
@@ -3258,7 +3258,8 @@
         289,
         344,
         356,
-        357
+        357,
+        148
       ],
       "responses": {
         "68": {
@@ -3275,6 +3276,11 @@
           "selectedIndex": 2,
           "isCorrect": true,
           "timestamp": 1796939259005
+        },
+        "148": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1796939768888
         },
         "172": {
           "selectedIndex": 0,
@@ -4245,8 +4251,8 @@
     "148": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-12-08",
-      "timestamp": 1796725796029
+      "dateISO": "2026-12-10",
+      "timestamp": 1796939768888
     },
     "149": {
       "selectedIndex": 2,
@@ -7893,11 +7899,11 @@
       ]
     },
     "148": {
-      "attempts": 2,
+      "attempts": 3,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-08",
+      "lastAnsweredDate": "2026-12-10",
       "history": [
         {
           "date": "2026-11-11",
@@ -7906,6 +7912,11 @@
         },
         {
           "date": "2026-12-08",
+          "isCorrect": true,
+          "topic": "Corporate Finance"
+        },
+        {
+          "date": "2026-12-10",
           "isCorrect": true,
           "topic": "Corporate Finance"
         }
@@ -10119,5 +10130,5 @@
     "Quantitative Methods__8": true,
     "Economics__1": true
   },
-  "lastUpdated": 1796939757322
+  "lastUpdated": 1796939768888
 }
