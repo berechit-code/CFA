@@ -3237,8 +3237,8 @@
       "responses": {}
     },
     "2026-12-10": {
-      "count": 14,
-      "correct": 14,
+      "count": 15,
+      "correct": 15,
       "answeredIds": [
         235,
         234,
@@ -3253,7 +3253,8 @@
         277,
         369,
         241,
-        255
+        255,
+        262
       ],
       "responses": {
         "68": {
@@ -3310,6 +3311,11 @@
           "selectedIndex": 1,
           "isCorrect": true,
           "timestamp": 1796939312822
+        },
+        "262": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1796939503488
         },
         "269": {
           "selectedIndex": 2,
@@ -4899,8 +4905,8 @@
     "262": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-12-08",
-      "timestamp": 1796724434665
+      "dateISO": "2026-12-10",
+      "timestamp": 1796939503488
     },
     "263": {
       "selectedIndex": 2,
@@ -9634,11 +9640,11 @@
       ]
     },
     "262": {
-      "attempts": 2,
+      "attempts": 3,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-08",
+      "lastAnsweredDate": "2026-12-10",
       "history": [
         {
           "date": "2026-11-16",
@@ -9647,6 +9653,11 @@
         },
         {
           "date": "2026-12-08",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        },
+        {
+          "date": "2026-12-10",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         }
@@ -10064,5 +10075,5 @@
     "Quantitative Methods__8": true,
     "Economics__1": true
   },
-  "lastUpdated": 1796939487121
+  "lastUpdated": 1796939503488
 }
