@@ -3237,13 +3237,19 @@
       "responses": {}
     },
     "2026-12-10": {
-      "count": 2,
-      "correct": 2,
+      "count": 3,
+      "correct": 3,
       "answeredIds": [
         235,
-        234
+        234,
+        173
       ],
       "responses": {
+        "173": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1796939221272
+        },
         "234": {
           "selectedIndex": 2,
           "isCorrect": true,
@@ -4291,10 +4297,10 @@
       "timestamp": 1795031903546
     },
     "173": {
-      "selectedIndex": 1,
-      "isCorrect": false,
-      "dateISO": "2026-11-16",
-      "timestamp": 1794859371899
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-10",
+      "timestamp": 1796939221272
     },
     "174": {
       "selectedIndex": 1,
@@ -8163,15 +8169,20 @@
       ]
     },
     "173": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 1,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-16",
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-10",
       "history": [
         {
           "date": "2026-11-16",
           "isCorrect": false,
+          "topic": "Fixed Income"
+        },
+        {
+          "date": "2026-12-10",
+          "isCorrect": true,
           "topic": "Fixed Income"
         }
       ]
@@ -9887,5 +9898,5 @@
     "Quantitative Methods__8": true,
     "Economics__1": true
   },
-  "lastUpdated": 1796939171625
+  "lastUpdated": 1796939221272
 }
