@@ -3235,6 +3235,20 @@
       "correct": 12,
       "answeredIds": [],
       "responses": {}
+    },
+    "2026-12-10": {
+      "count": 1,
+      "correct": 1,
+      "answeredIds": [
+        235
+      ],
+      "responses": {
+        "235": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1796938974674
+        }
+      }
     }
   },
   "answeredMap": {
@@ -4643,10 +4657,10 @@
       "timestamp": 1795015536437
     },
     "235": {
-      "selectedIndex": 0,
-      "isCorrect": false,
-      "dateISO": "2026-11-19",
-      "timestamp": 1795120778437
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-10",
+      "timestamp": 1796938974674
     },
     "236": {
       "selectedIndex": 2,
@@ -9076,15 +9090,20 @@
       ]
     },
     "235": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 1,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-19",
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-10",
       "history": [
         {
           "date": "2026-11-19",
           "isCorrect": false,
+          "topic": "Equities"
+        },
+        {
+          "date": "2026-12-10",
+          "isCorrect": true,
           "topic": "Equities"
         }
       ]
@@ -9857,5 +9876,5 @@
     "Quantitative Methods__8": true,
     "Economics__1": true
   },
-  "lastUpdated": 1796727324074
+  "lastUpdated": 1796938974674
 }
