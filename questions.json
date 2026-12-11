@@ -6142,5 +6142,293 @@
     "formula": "Coincident ↑ + Lagging (Debt/Income) ↑ ⇒ Expansion is UNDERWAY",
     "trap": "Lagging indicators confirm what is already underway—they do not signal that an expansion is 'forthcoming' (leading) or 'ending'.",
     "image": ""
+  },
+  {
+    "id": 385,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "Which of the following is most likely to participate in early-stage financing?",
+    "options": [
+      "Founders",
+      "Angel investors",
+      "Strategic investors"
+    ],
+    "correctIndex": 2,
+    "explanation": "Strategic investors typically participate in early-stage to later-stage financing. Founders invest at the earliest pre-seed stage, while angel investors typically enter at the pre-seed or seed stages.",
+    "formula": "VC Stage Timeline: Founders (Pre-seed) → Angel Investors (Pre-seed/Seed) → Strategic Investors (Early to Later Stage)",
+    "trap": "You selected B (Angel investors)! Angels usually focus on pre-seed or seed rounds, whereas strategic investors (corporate/industry backers) characteristically enter from early-stage through later-stage financing.",
+    "image": ""
+  },
+  {
+    "id": 386,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "Private equity funds are most likely to use:",
+    "options": [
+      "leveraged buyouts.",
+      "option-based strategies.",
+      "merger arbitrage strategies."
+    ],
+    "correctIndex": 0,
+    "explanation": "Private equity funds frequently execute leveraged buyouts (LBOs) to acquire public or established private companies using significant debt alongside equity. Option-based and merger arbitrage strategies are typical of hedge funds rather than PE funds.",
+    "formula": "Private Equity Core Strategy = Leveraged Buyouts (LBOs) & Venture Capital | Hedge Funds = Arbitrage / Option Strategies",
+    "trap": "Merger arbitrage and option-based strategies belong to hedge fund playbooks, not core private equity buyouts.",
+    "image": ""
+  },
+  {
+    "id": 387,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "A shared advantage of IPO and SPAC exit strategies for a private equity fund is their:",
+    "options": [
+      "fast and simple execution.",
+      "ability to win market attention.",
+      "transaction structure flexibility."
+    ],
+    "correctIndex": 1,
+    "explanation": "Both IPOs and SPAC mergers can attract substantial public and market attention—IPOs via high-profile listings and SPACs via seasoned sponsors and their investor networks. Trade sales offer faster, simpler execution, while structural flexibility is a specific feature of SPACs rather than rigid IPOs.",
+    "formula": "IPO & SPAC Shared Advantage = High Market Visibility / Attention | Trade Sale = Speed & Simplicity | SPAC = Structure Flexibility",
+    "trap": "IPOs are relatively rigid (heavy disclosures, lock-ups) and slow compared to a trade sale; what IPOs and SPACs share is broad market attention.",
+    "image": ""
+  },
+  {
+    "id": 388,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "Which of the following combinations of financial characteristics most likely would be associated with a venture debt transaction?",
+    "options": [
+      "Positive revenues and cash flow",
+      "Declining revenues and cash flow",
+      "Low revenues and negative cash flow"
+    ],
+    "correctIndex": 2,
+    "explanation": "Venture debt is tailored to start-up and early-stage companies—typically backed by venture capital—that have low (or early) revenues and negative cash flow, allowing them to extend runway without immediate equity dilution. Positive cash flow characterizes mature firms using direct, mezzanine, or leveraged lending.",
+    "formula": "Venture Debt Target = Start-up / Early Stage (Low Revenues + Negative Cash Flow + VC Backing)",
+    "trap": "Do not apply mature-company credit profiles (positive cash flow) to venture debt—start-ups using venture debt are generally cash-flow negative.",
+    "image": ""
+  },
+  {
+    "id": 389,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "In contrast to direct lending and distressed debt, mezzanine debt most likely requires higher interest rates for its investors due to its:",
+    "options": [
+      "reliance on leverage.",
+      "overall ranking and status in company debt structure.",
+      "need for management involvement over an extended time."
+    ],
+    "correctIndex": 1,
+    "explanation": "Mezzanine debt is typically junior/subordinated to senior secured debt and often unsecured (ranking just above equity), exposing lenders to higher loss severity upon default and commanding higher interest rates (plus potential equity upside). Leveraged loans involve fund-level borrowing, while extended operational turnaround involvement characterizes distressed debt.",
+    "formula": "Mezzanine Debt = Junior / Subordinated Ranking & Unsecured Status ⇒ Higher Yield / Interest Rate",
+    "trap": "You selected A (reliance on leverage)! Higher interest on mezzanine debt reflects its subordinated seniority ranking in the capital structure, not fund-level leverage.",
+    "image": ""
+  },
+  {
+    "id": 390,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "A feature that private debt and public debt share in the setting of their investment returns is their:",
+    "options": [
+      "relationship to benchmark interest rates.",
+      "need for specialized investment knowledge.",
+      "opportunity for illiquidity premiums in market crises."
+    ],
+    "correctIndex": 0,
+    "explanation": "Returns on both private debt and public debt move with and are priced relative to benchmark interest rates (such as government bond yields or reference floating rates). Specialized structuring/credit analysis is particularly critical for private debt, and illiquidity premiums are a defining feature of private debt rather than liquid public debt.",
+    "formula": "Public & Private Debt Shared Return Driver = Benchmark Interest Rate Environment",
+    "trap": "You selected B! Private debt requires specialized underwriting and structuring expertise, whereas sensitivity to benchmark interest rates is the shared return linkage with public debt.",
+    "image": ""
+  },
+  {
+    "id": 391,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "The most likely effect on a portfolio’s diversification when exposure to direct lending commences is that it:",
+    "options": [
+      "decreases.",
+      "remains the same.",
+      "increases."
+    ],
+    "correctIndex": 2,
+    "explanation": "Initiating exposure to private debt such as direct lending generally increases portfolio diversification across asset classes, though single-borrower concentration risk must be managed at the loan level.",
+    "formula": "Adding Direct Lending Exposure ⇒ Broad Portfolio Diversification ↑ (Watch single-borrower concentration)",
+    "trap": "Broadly, adding private credit diversifies a traditional stock/bond portfolio; single-name concentration is a sub-risk to monitor rather than the baseline effect.",
+    "image": ""
+  },
+  {
+    "id": 392,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "Private equity funds whose vintage year occurs in the expanding phase of the business cycle tend to earn excess returns by investing in companies that are:",
+    "options": [
+      "mature.",
+      "distressed.",
+      "early stage."
+    ],
+    "correctIndex": 2,
+    "explanation": "Private equity returns depend heavily on vintage year and business-cycle timing: funds launched during an expanding phase tend to capture strong excess returns in early-stage companies, whereas funds launched during a contraction tend to excel in distressed opportunities.",
+    "formula": "Expanding Vintage → Early-Stage Excess Returns | Contracting Vintage → Distressed Excess Returns",
+    "trap": "Match the cycle phase to the opportunity set: expansion favors early-stage growth, while contraction favors distressed turnarounds.",
+    "image": ""
+  },
+  {
+    "id": 393,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "The private capital category most likely to offer the highest diversification benefit for portfolios holding public stock and bonds is:",
+    "options": [
+      "private debt.",
+      "private equity.",
+      "venture capital."
+    ],
+    "correctIndex": 2,
+    "explanation": "Venture capital typically exhibits the lowest correlations with public equity and bond market indexes among private capital categories, offering the strongest diversification benefit relative to traditional public portfolios.",
+    "formula": "Lowest Correlation with Public Markets among Private Capital = Venture Capital ⇒ Highest Diversification Benefit",
+    "trap": "You selected B (private equity)! Buyout/PE funds are more closely tied to public equity valuations and leverage markets than venture capital.",
+    "image": ""
+  },
+  {
+    "id": 394,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "Capital provided for companies moving toward operation but before commercial manufacturing and sales have occurred best describes which stage in venture capital investing?",
+    "options": [
+      "Later stage",
+      "Seed stage",
+      "Early stage"
+    ],
+    "correctIndex": 2,
+    "explanation": "Early-stage (start-up stage) financing funds companies moving toward operations prior to commercial manufacturing and sales. Seed stage supports initial concept/product development and market research, while later-stage (expansion VC) occurs after commercial production and sales have begun.",
+    "formula": "Seed (Concept/R&D/Research) → Early Stage (Pre-Commercial Operations/Setup) → Later Stage (Post-Sales Expansion)",
+    "trap": "You selected B (Seed stage)! Seed stage precedes operational ramp-up; funding companies moving into operations *before* commercial manufacturing and sales defines early-stage VC.",
+    "image": ""
+  },
+  {
+    "id": 395,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "Illiquidity is most likely a major concern when investing in:",
+    "options": [
+      "private equity.",
+      "commodity funds.",
+      "real estate investment trusts."
+    ],
+    "correctIndex": 0,
+    "explanation": "Private equity commitments lock up capital for long horizons with no active secondary exchange and strict transfer restrictions, making illiquidity a primary risk. By contrast, REITs trade publicly on exchanges and commodity funds typically hold liquid exchange-traded derivatives or ETFs.",
+    "formula": "High Illiquidity Risk = Private Equity (Locked commitments) | Liquid Alternatives = Listed REITs & Commodity Funds",
+    "trap": "You selected C (real estate investment trusts)! Direct private real estate is illiquid, but publicly traded REITs (and listed commodity funds) are liquid.",
+    "image": ""
+  },
+  {
+    "id": 396,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "Which of the following categories of private debt most likely has the highest level of risk for an investor?",
+    "options": [
+      "Mezzanine debt",
+      "Senior direct debt",
+      "Infrastructure debt"
+    ],
+    "correctIndex": 0,
+    "explanation": "Along the private debt risk–return spectrum, mezzanine debt carries the highest risk (junior/subordinated ranking, often unsecured, higher yield and equity upside), ahead of senior direct lending and well above senior/secured infrastructure debt.",
+    "formula": "Private Debt Risk Hierarchy: Mezzanine Debt (Highest) > Senior Direct Debt > Infrastructure Debt (Lowest)",
+    "trap": "Subordination in the capital structure equals higher risk—mezzanine sits below senior secured debt.",
+    "image": ""
+  },
+  {
+    "id": 397,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "Investing in private debt most likely is:",
+    "options": [
+      "less risky than investing in traditional bonds.",
+      "equally risky to investing in traditional bonds.",
+      "more risky than investing in traditional bonds."
+    ],
+    "correctIndex": 2,
+    "explanation": "Private debt is generally more risky than traditional public bonds because it involves lower liquidity (no secondary market) and often higher credit/default risk (lending to middle-market, leveraged, or unrated borrowers).",
+    "formula": "Private Debt Risk > Traditional Public Bonds Risk (Illiquidity + Credit/Borrower Risk)",
+    "trap": "Higher yields on private credit compensate for illiquidity and credit risk—do not treat private loans as safer than liquid investment-grade bonds.",
+    "image": ""
+  },
+  {
+    "id": 398,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "All else being equal, which of the following types of private debt is most likely to have the lowest level of risk?",
+    "options": [
+      "Mezzanine debt",
+      "Unitranche debt",
+      "Infrastructure debt"
+    ],
+    "correctIndex": 2,
+    "explanation": "Infrastructure debt is typically senior and backed by essential, contracted/regulated infrastructure assets with stable cash flows, giving it the lowest risk among these choices compared with unitranche (blended senior/subordinated) and mezzanine debt (subordinated).",
+    "formula": "Risk Order: Infrastructure Debt (Lowest) < Unitranche Debt (Blended) < Mezzanine Debt (Highest)",
+    "trap": "You selected A (Mezzanine debt)! Mezzanine debt is subordinated and carries the HIGHEST risk of the three, not the lowest.",
+    "image": ""
+  },
+  {
+    "id": 399,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "A leveraged loan is best defined as a loan:",
+    "options": [
+      "that is itself levered.",
+      "to mature companies in financial difficulty.",
+      "that comes with warrants or conversion rights."
+    ],
+    "correctIndex": 0,
+    "explanation": "In this private capital context, a leveraged loan refers to a loan that is itself levered—where the lending fund borrows money to finance the loan extended to the borrower in order to amplify portfolio returns (while also bearing borrowing cost and leverage risk).",
+    "formula": "Leveraged Loan (Private Debt) = Loan Financed Using Borrowed Funds (Leverage on the Loan)",
+    "trap": "You selected C! Warrants and conversion rights are equity-linked features associated with mezzanine debt, not the definition of a loan that is itself levered.",
+    "image": ""
+  },
+  {
+    "id": 400,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "Mezzanine debt:",
+    "options": [
+      "is less risky than senior secured debt.",
+      "often provides equity participation features.",
+      "combines different tranches of secured and unsecured debt into a single loan with a single, blended interest rate."
+    ],
+    "correctIndex": 1,
+    "explanation": "Mezzanine debt frequently includes equity participation features such as warrants or conversion rights to compensate lenders for subordinated risk. Unitranche debt—not mezzanine debt—blends secured and unsecured tranches into a single loan with one blended rate.",
+    "formula": "Mezzanine Debt = Subordinated + Often Includes Warrants / Conversion Rights | Unitranche = Blended Single Loan",
+    "trap": "Keep 'blended single loan/rate' paired with unitranche debt, and 'warrants/conversion rights' paired with mezzanine debt.",
+    "image": ""
+  },
+  {
+    "id": 401,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "Which of the following statements is most accurate? Venture debt:",
+    "options": [
+      "requires assets as debt collateral.",
+      "allows entrepreneurs to obtain additional financing without further diluting shareholder ownership.",
+      "is a common form of debt financing for companies approaching the mature phase of their life cycle."
+    ],
+    "correctIndex": 1,
+    "explanation": "Venture debt enables founders/entrepreneurs to raise extra capital without issuing new equity immediately, limiting ownership dilution (though lenders may still take warrant coverage or covenant protections). Early-stage companies often lack hard collateral and are in start-up/early stages rather than maturity.",
+    "formula": "Venture Debt Benefit = Capital Without Immediate Equity Dilution (Start-up / Early Stage)",
+    "trap": "Start-ups rarely have large tangible collateral pools, and maturity is when firms use standard corporate/direct/leveraged debt rather than venture debt.",
+    "image": ""
+  },
+  {
+    "id": 402,
+    "topic": "Alternative Investments",
+    "module": "Module 3: Investments in Private Capital: Equity and Debt",
+    "question": "Which of the following statements about private debt is most accurate? Mezzanine debt:",
+    "options": [
+      "is subordinated to equity in a borrower's capital structure.",
+      "is less risky than senior secured debt issued by the same company.",
+      "may include additional features such as warrants to provide equity participation to lenders."
+    ],
+    "correctIndex": 2,
+    "explanation": "Mezzanine debt often incorporates equity kickers like warrants or conversion rights to enhance total return for subordinated lenders. It ranks junior to senior secured debt (higher risk) but SENIOR to common equity in the capital structure.",
+    "formula": "Capital Structure Priority: Senior Secured Debt > Mezzanine Debt > Common Equity",
+    "trap": "Mezzanine debt is SENIOR to equity (not subordinated to equity) and MORE risky than senior secured debt.",
+    "image": ""
   }
 ]
