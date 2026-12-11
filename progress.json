@@ -3387,48 +3387,39 @@
       "responses": {
         "156": {
           "selectedIndex": 1,
-          "isCorrect": true,
-          "timestamp": 1796995077302
+          "isCorrect": true
         },
         "220": {
           "selectedIndex": 2,
-          "isCorrect": true,
-          "timestamp": 1796995090536
+          "isCorrect": true
         },
         "282": {
           "selectedIndex": 1,
-          "isCorrect": true,
-          "timestamp": 1796995068269
+          "isCorrect": true
         },
         "311": {
           "selectedIndex": 1,
-          "isCorrect": true,
-          "timestamp": 1796994942933
+          "isCorrect": true
         },
         "318": {
           "selectedIndex": 0,
-          "isCorrect": true,
-          "timestamp": 1796994895181
+          "isCorrect": true
         },
         "319": {
           "selectedIndex": 1,
-          "isCorrect": true,
-          "timestamp": 1796995022584
+          "isCorrect": true
         },
         "359": {
           "selectedIndex": 2,
-          "isCorrect": true,
-          "timestamp": 1796994949533
+          "isCorrect": true
         },
         "367": {
           "selectedIndex": 0,
-          "isCorrect": true,
-          "timestamp": 1796994970200
+          "isCorrect": true
         },
         "375": {
           "selectedIndex": 2,
-          "isCorrect": true,
-          "timestamp": 1796994986583
+          "isCorrect": true
         }
       }
     }
@@ -10349,5 +10340,5 @@
     "Economics__1": true,
     "Alternative Investments__2": true
   },
-  "lastUpdated": 1797013108932
+  "lastUpdated": 1797013138829
 }
