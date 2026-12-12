@@ -3424,8 +3424,8 @@
       }
     },
     "2026-12-12": {
-      "count": 76,
-      "correct": 52,
+      "count": 77,
+      "correct": 53,
       "answeredIds": [
         298,
         299,
@@ -3448,7 +3448,8 @@
         423,
         424,
         374,
-        379
+        379,
+        388
       ],
       "responses": {
         "11": {
@@ -3525,6 +3526,11 @@
           "selectedIndex": 0,
           "isCorrect": true,
           "timestamp": 1797085105454
+        },
+        "388": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1797085116570
         },
         "389": {
           "selectedIndex": 1,
@@ -5370,6 +5376,12 @@
       "isCorrect": true,
       "dateISO": "2026-12-12",
       "timestamp": 1797085105454
+    },
+    "388": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-12",
+      "timestamp": 1797085116570
     },
     "389": {
       "selectedIndex": 1,
@@ -10649,6 +10661,20 @@
         }
       ]
     },
+    "388": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-12",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "isCorrect": true,
+          "topic": "Alternative Investments"
+        }
+      ]
+    },
     "389": {
       "attempts": 1,
       "wrongCount": 0,
@@ -10801,5 +10827,5 @@
     "Alternative Investments__2": true,
     "Quantitative Methods__6": true
   },
-  "lastUpdated": 1797085105454
+  "lastUpdated": 1797085116570
 }
