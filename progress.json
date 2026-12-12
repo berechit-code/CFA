@@ -3424,8 +3424,8 @@
       }
     },
     "2026-12-12": {
-      "count": 72,
-      "correct": 49,
+      "count": 73,
+      "correct": 50,
       "answeredIds": [
         298,
         299,
@@ -3444,7 +3444,8 @@
         129,
         127,
         413,
-        408
+        408,
+        423
       ],
       "responses": {
         "11": {
@@ -3536,6 +3537,11 @@
           "selectedIndex": 1,
           "isCorrect": true,
           "timestamp": 1797085003005
+        },
+        "423": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1797085038937
         }
       }
     }
@@ -5364,6 +5370,12 @@
       "isCorrect": true,
       "dateISO": "2026-12-12",
       "timestamp": 1797085003005
+    },
+    "423": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-12",
+      "timestamp": 1797085038937
     }
   },
   "questionStats": {
@@ -10642,6 +10654,20 @@
           "topic": "Quantitative Methods"
         }
       ]
+    },
+    "423": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-12",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "isCorrect": true,
+          "topic": "Quantitative Methods"
+        }
+      ]
     }
   },
   "questionEdits": {
@@ -10697,5 +10723,5 @@
     "Alternative Investments__2": true,
     "Quantitative Methods__6": true
   },
-  "lastUpdated": 1797085028837
+  "lastUpdated": 1797085038937
 }
