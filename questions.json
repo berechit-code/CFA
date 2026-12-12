@@ -6430,5 +6430,469 @@
     "formula": "Capital Structure Priority: Senior Secured Debt > Mezzanine Debt > Common Equity",
     "trap": "Mezzanine debt is SENIOR to equity (not subordinated to equity) and MORE risky than senior secured debt.",
     "image": ""
+  },
+  {
+    "id": 403,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "In hypothesis testing, the Type I error represents:",
+    "options": [
+      "incorrectly rejecting a true null hypothesis.",
+      "failing to reject a false null hypothesis.",
+      "failing to reject a false alternative hypothesis."
+    ],
+    "correctIndex": 0,
+    "explanation": "A Type I error occurs when a researcher rejects a null hypothesis (H0) that is actually true in the population. Its probability is denoted by α (the significance level). Failing to reject a false H0 is a Type II error (probability β).",
+    "formula": "Type I Error (α) = Reject True H0 | Type II Error (β) = Fail to Reject False H0 | Power = 1 − β",
+    "trap": "Always anchor on H0: Type I = false alarm (rejecting a true H0); Type II = missed detection (failing to reject a false H0).",
+    "image": ""
+  },
+  {
+    "id": 404,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "In a sample of eight companies in a particular sector, the average net income is EUR30 million and the standard deviation of net income is EUR10 million. When testing a null hypothesis that the average net income exceeds EUR24 million, the value of the test statistic is closest to:",
+    "options": [
+      "0.589.",
+      "1.697.",
+      "3.536."
+    ],
+    "correctIndex": 1,
+    "explanation": "With unknown population variance and small sample (n = 8), use a one-sample t-test: t = (x̄ − μ0) / (s / √n). Here (30 − 24) / (10 / √8) = 6 / 3.5355 = 1.697 (with df = 7).",
+    "formula": "$t = \\frac{\\bar{X} - \\mu_0}{s / \\sqrt{n}} = \\frac{30 - 24}{10 / \\sqrt{8}} = 1.697 \\quad (\\text{df} = n - 1 = 7)$",
+    "trap": "Option A (0.589) inverts numerator and denominator; Option C (3.536) is just the sample standard deviation divided by √8 (10 / √8), missing the numerator (30 − 24).",
+    "image": ""
+  },
+  {
+    "id": 405,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "An analyst investigates whether the population variance of returns on an index changed following a change in trade settlement rules, analyzing 120 weekly returns before (mean 1.416%, variance 22.367) and 120 after (mean 1.436%, variance 15.795). Which is the appropriate null hypothesis?",
+    "options": [
+      "H0: σ_Before^2 = σ_After^2",
+      "H0: σ_Before^2 ≥ σ_After^2",
+      "H0: σ_Before^2 ≤ σ_After^2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Testing whether a variance 'changed' (either increased or decreased) is a non-directional, two-tailed test. By convention, the null hypothesis states equality (H0: σ_Before^2 = σ_After^2) while the alternative states inequality (Ha: σ_Before^2 ≠ σ_After^2).",
+    "formula": "Two-Tailed Variance Test: $H_0: \\sigma_1^2 = \\sigma_2^2$ vs. $H_a: \\sigma_1^2 \\neq \\sigma_2^2$",
+    "trap": "Whether a test is one-tailed or two-tailed is determined by the alternative hypothesis (Ha) and the wording of the research question ('changed' ⇒ two-tailed).",
+    "image": ""
+  },
+  {
+    "id": 406,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "Using the settlement-rules data (variance before = 22.367, variance after = 15.795, n = 120 each) at the 5% significance level with critical values 0.6969 and 1.4349, what should the analyst conclude about H0: σ_Before^2 = σ_After^2?",
+    "options": [
+      "Fail to reject the null hypothesis because the test statistic is within the range of the critical values.",
+      "Reject the null hypothesis because the test statistic is outside the range of the critical values.",
+      "Fail to reject the null alternative hypothesis because the test statistic is within the range of the critical values."
+    ],
+    "correctIndex": 0,
+    "explanation": "For comparing two sample variances, compute F = s_1^2 / s_2^2 = 22.367 / 15.795 = 1.416. Because 1.416 lies inside the non-rejection region [0.6969, 1.4349], the analyst fails to reject H0.",
+    "formula": "$F = \\frac{s_1^2}{s_2^2} = \\frac{22.367}{15.795} = 1.416 \\in [0.6969, 1.4349] \\implies \\text{Fail to Reject } H_0$",
+    "trap": "Close call: 1.416 is just below 1.4349—do not round prematurely or misread the upper critical bound.",
+    "image": ""
+  },
+  {
+    "id": 407,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "Consider an asset with a mean return of 0% and an annualized standard deviation of 5%. Based on a 99% VaR with a corresponding Z-score of 2.33, the asset:",
+    "options": [
+      "is not expected to lose more than 11.65% in a year.",
+      "has a 1% chance of losing more than 11.65% in a year.",
+      "has a 99% chance of earning a return greater than 11.65% in a year."
+    ],
+    "correctIndex": 1,
+    "explanation": "With μ = 0%, σ = 5%, and z_0.01 = 2.33, the 99% annual VaR threshold is 0% − 2.33 × 5% = −11.65% (a loss magnitude of 11.65%). A 99% confidence level means there is a 1% tail probability of a loss exceeding 11.65%.",
+    "formula": "$\\text{VaR}_{1-\\alpha} = \\mu - z_{\\alpha}\\sigma = 0\\% - 2.33(5\\%) = -11.65\\% \\implies 1\\% \\text{ probability of loss } > 11.65\\%$",
+    "trap": "VaR is a probabilistic threshold, NOT a guaranteed maximum cap on losses—tail losses beyond VaR occur with probability 1 − confidence level (1%).",
+    "image": ""
+  },
+  {
+    "id": 408,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "A non-parametric test of a hypothesis is most appropriate when the:",
+    "options": [
+      "sample data are ranked according to magnitude.",
+      "sample data come from a normally distributed population.",
+      "validity of the test depends on many assumptions about the nature of the population."
+    ],
+    "correctIndex": 0,
+    "explanation": "Non-parametric tests do not rely on strict parametric population distribution assumptions and are especially appropriate when data are ordinal (ranked by magnitude) or violate parametric assumptions such as normality.",
+    "formula": "Non-Parametric Tests = Rank/Ordinal Data OR Non-Normal / Distribution-Free Settings",
+    "trap": "You selected C! Parametric tests—not non-parametric tests—depend on strong assumptions about the underlying population distribution.",
+    "image": ""
+  },
+  {
+    "id": 409,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "An analyst compares 5-year hedge fund performance: US managers (mean 4.7%, SD 5.4%) vs. European managers (mean 4.2%, SD 4.8%), testing H0: μ_US − μ_EU = 0 vs. Ha: μ_US − μ_EU ≠ 0 at 5% significance. Which sample size (per group) would enable rejecting H0, all else equal?",
+    "options": [
+      "50.",
+      "475.",
+      "815."
+    ],
+    "correctIndex": 2,
+    "explanation": "With a small mean difference (0.5%) and high standard deviations (~5%), standard error is large for small samples. At n = 815 per sample, SE = √[(5.4^2 + 4.8^2)/815] = √(52.2/815) ≈ 0.2531, giving t = 0.5 / 0.2531 ≈ 1.976, which exceeds the ~1.96 two-tailed critical value at 5% significance.",
+    "formula": "$t = \\frac{(\\bar{X}_1 - \\bar{X}_2) - 0}{\\sqrt{s_1^2/n + s_2^2/n}} \\implies \\text{Larger } n \\text{ shrinks SE and inflates } |t|$",
+    "trap": "You selected A (50)! When the true effect size (0.5%) is small relative to noise (SD ≈ 5%), a small sample like n = 50 yields a tiny t-statistic (~0.49) with low statistical power.",
+    "image": ""
+  },
+  {
+    "id": 410,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "A two-tailed hypothesis test is required when testing whether a parameter is:",
+    "options": [
+      "less than a hypothesized value.",
+      "equal to a hypothesized value.",
+      "greater than a hypothesized value."
+    ],
+    "correctIndex": 1,
+    "explanation": "A two-tailed test is used for non-directional hypotheses testing whether a parameter differs from (is not equal to) a hypothesized benchmark value (H0: θ = θ0 vs. Ha: θ ≠ θ0). Directional inequalities ('greater than' or 'less than') call for one-tailed tests.",
+    "formula": "Two-Tailed: $H_0: \\theta = \\theta_0, H_a: \\theta \\neq \\theta_0$ | One-Tailed: Directional $>$ or $< $ in $H_a$",
+    "trap": "Even though H0 uses '=' in both cases, testing equality against any departure in either direction defines a two-tailed test.",
+    "image": ""
+  },
+  {
+    "id": 411,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "Over 24 months, an emerging market debt fund has mean monthly return 1.50% and sample SD 3.6% (s^2 = 0.001296). Assuming normal returns, which statistic tests whether monthly return SD is less than 4.0% (σ0^2 = 0.0016) at 5% significance?",
+    "options": [
+      "χ^2 = (24 − 1) × 0.001296 / 0.0016",
+      "F = 0.001296 / 0.0016^4",
+      "Z = 0.036 / 0.040"
+    ],
+    "correctIndex": 0,
+    "explanation": "Testing a single population variance against a hypothesized value under normality uses the chi-square test statistic: χ^2 = (n − 1) s^2 / σ0^2, with n − 1 = 23 degrees of freedom, s^2 = (0.036)^2 = 0.001296, and σ0^2 = (0.040)^2 = 0.0016.",
+    "formula": "$\\chi^2 = \\frac{(n - 1)s^2}{\\sigma_0^2} = \\frac{(24 - 1)(0.036)^2}{(0.040)^2} \\quad (\\text{df} = n - 1)$",
+    "trap": "Single-sample variance test ⇒ Chi-square with (n − 1) in the numerator and σ0^2 (variance, not SD) in the denominator.",
+    "image": ""
+  },
+  {
+    "id": 412,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "Compared to a parametric test, a non-parametric test:",
+    "options": [
+      "has more power.",
+      "is more suitable for ordinal data.",
+      "is more effective at detecting a true effect."
+    ],
+    "correctIndex": 1,
+    "explanation": "Non-parametric tests make minimal distributional assumptions and work well with ordinal/ranked data or non-normal distributions. When parametric assumptions hold, parametric tests generally have higher statistical power (greater probability of rejecting a false H0).",
+    "formula": "Parametric (when assumptions hold) = Higher Power | Non-Parametric = Fewer Assumptions / Ordinal & Skewed Data",
+    "trap": "Higher power and greater ability to detect a true effect are advantages of parametric tests under valid assumptions, not non-parametric tests.",
+    "image": ""
+  },
+  {
+    "id": 413,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "Under the central limit theorem, the mean of a skewed distribution:",
+    "options": [
+      "cannot be estimated accurately.",
+      "requires larger sample sizes for accurate estimation.",
+      "must rely on smaller sample sizes for accurate estimation."
+    ],
+    "correctIndex": 1,
+    "explanation": "The Central Limit Theorem (CLT) states that the sampling distribution of the sample mean approaches normality as sample size n grows, regardless of population shape. However, the more skewed the underlying population distribution, the larger the sample size n needed for that normal approximation to be accurate.",
+    "formula": "CLT Approximation: More Skewed Population ⇒ Larger Sample Size $n$ Needed for Normality of $\\bar{X}$",
+    "trap": "Skewness slows convergence to normality—it demands a LARGER sample size, never a smaller one.",
+    "image": ""
+  },
+  {
+    "id": 414,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "120 months of returns for a stock index show an average monthly return of 0.9% with a standard deviation of 3.1%. The 95% confidence interval for monthly index returns is closest to:",
+    "options": [
+      "–2.2% to 4.0%.",
+      "0.3% to 1.5%.",
+      "0.6% to 1.2%."
+    ],
+    "correctIndex": 1,
+    "explanation": "Standard error of the sample mean: SE = 3.1% / √120 ≈ 0.283%. With z_0.025 = 1.96, Margin of Error = 1.96 × 0.283% ≈ 0.555%. Thus the 95% CI is 0.9% ± 0.555% = [0.345%, 1.455%], which rounds to 0.3% to 1.5%.",
+    "formula": "$\\text{CI}_{95\\%} = \\bar{X} \\pm z_{0.025}\\frac{s}{\\sqrt{n}} = 0.9\\% \\pm 1.96\\left(\\frac{3.1\\%}{\\sqrt{120}}\\right) \\approx 0.3\\% \\text{ to } 1.5\\%$",
+    "trap": "You selected A (–2.2% to 4.0% = 0.9% ± 3.1%)! You used the sample standard deviation (s) instead of the standard error of the mean (s / √n) multiplied by the critical value.",
+    "image": ""
+  },
+  {
+    "id": 415,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "With cluster sampling, the central limit theorem applies when:",
+    "options": [
+      "the number of clusters is large.",
+      "the size of each cluster is large.",
+      "either the size of each cluster or the number of clusters is large."
+    ],
+    "correctIndex": 1,
+    "explanation": "In cluster sampling, the population is divided into clusters and selected clusters are sampled (often completely). The Central Limit Theorem applies to the sample mean when the size of each sampled cluster is large.",
+    "formula": "Cluster Sampling CLT Condition = Large Size of Each Cluster",
+    "trap": "You selected C! It is specifically the size of each cluster—not the number of clusters—that governs CLT convergence in cluster sampling.",
+    "image": ""
+  },
+  {
+    "id": 416,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "Does increasing the power of a test increase the risk of making an error?",
+    "options": [
+      "No.",
+      "Yes, it increases the risk of making a Type I error.",
+      "Yes, it increases the risk of making a Type II error."
+    ],
+    "correctIndex": 1,
+    "explanation": "All else equal, raising the significance level α lowers the rejection threshold, which increases test power (1 − β) and lowers Type II error risk (β), while simultaneously increasing the probability of a Type I error (α).",
+    "formula": "α ↑ ⇒ Critical Value Tighter ⇒ Power (1 − β) ↑, Type II (β) ↓, Type I (α) ↑",
+    "trap": "You selected C (Type II error)! Power = 1 − P(Type II error), so higher power DECREASES Type II error risk and INCREASES Type I error risk (for a given n).",
+    "image": ""
+  },
+  {
+    "id": 417,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "It is most appropriate to use a non-parametric test when:",
+    "options": [
+      "the data have fat tails.",
+      "the distribution of outcomes is known.",
+      "the assumptions behind the central limit theorem hold."
+    ],
+    "correctIndex": 0,
+    "explanation": "Non-parametric tests are preferred when data depart from standard parametric assumptions—such as heavy/fat tails, skewness, or ordinal ranking—where parametric tests may be unreliable or invalid.",
+    "formula": "Fat Tails / Non-Normal / Ordinal Data → Non-Parametric Test | Known Parametric Distribution / CLT Valid → Parametric Test",
+    "trap": "When the outcome distribution is known or CLT normality holds cleanly, parametric tests are generally preferred for higher power.",
+    "image": ""
+  },
+  {
+    "id": 418,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "A sample of 25 observations has a mean of 8 and a standard deviation of 15. The standard error of the sample mean is closest to:",
+    "options": [
+      "1.60.",
+      "3.00.",
+      "3.06."
+    ],
+    "correctIndex": 1,
+    "explanation": "The standard error of the sample mean is s / √n = 15 / √25 = 15 / 5 = 3.00. The sample mean (8) is not used in the standard error formula.",
+    "formula": "$\\text{SE}(\\bar{X}) = \\frac{s}{\\sqrt{n}} = \\frac{15}{\\sqrt{25}} = 3.00$",
+    "trap": "You selected A (1.60 = 8 / √25)! You divided the sample mean (8) instead of the sample standard deviation (15) by √n.",
+    "image": ""
+  },
+  {
+    "id": 419,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "The sampling error is best described as the:",
+    "options": [
+      "sample standard deviation divided by the square root of the sample size.",
+      "sum of squared deviations from the mean divided by the sample size minus one.",
+      "difference between the observed value of a statistic and the quantity it is intended to estimate."
+    ],
+    "correctIndex": 2,
+    "explanation": "Sampling error is the difference between a sample statistic (such as the sample mean x̄) and the true population parameter it estimates (such as μ). Option A is the standard error of the sample mean; Option B is the sample variance.",
+    "formula": "$\\text{Sampling Error} = \\text{Sample Statistic} - \\text{Population Parameter} \\quad (\\text{e.g., } \\bar{X} - \\mu)$",
+    "trap": "You selected A! s / √n is the *standard error* (the SD of the sampling distribution), not the *sampling error* itself.",
+    "image": ""
+  },
+  {
+    "id": 420,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "A sample of 10 items from a population with unknown variance has values: 10, 20, −8, 2, −9, 5, 0, −8, 3, 21. The standard error of the sample mean is closest to:",
+    "options": [
+      "3.43.",
+      "3.60.",
+      "10.84."
+    ],
+    "correctIndex": 0,
+    "explanation": "Sample mean x̄ = 36 / 10 = 3.60. Sum of squared deviations Σ(x_i − 3.6)^2 = 1,058.4. Sample variance s^2 = 1,058.4 / 9 = 117.6, so sample SD s = √117.6 ≈ 10.8444. Standard error SE = 10.8444 / √10 ≈ 3.429 ≈ 3.43.",
+    "formula": "$s = \\sqrt{\\frac{\\sum(X_i - \\bar{X})^2}{n - 1}} = 10.844 \\implies \\text{SE} = \\frac{s}{\\sqrt{n}} = \\frac{10.844}{\\sqrt{10}} = 3.43$",
+    "trap": "You selected B (3.60, which is the sample mean x̄)! Note also that 10.84 is the sample standard deviation s, whereas SE divides s by √10 to get 3.43.",
+    "image": ""
+  },
+  {
+    "id": 421,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "If a population is positively skewed with finite variance and sample size n is large, the sampling distribution of the sample means is most likely to have a:",
+    "options": [
+      "distribution that is approximately normal.",
+      "variance equal to that of the entire population.",
+      "mean smaller than the mean of the entire population."
+    ],
+    "correctIndex": 0,
+    "explanation": "By the Central Limit Theorem, for large n and finite population variance, the sampling distribution of x̄ is approximately normal, with mean equal to μ and variance equal to σ^2 / n (smaller than population variance σ^2).",
+    "formula": "$\\bar{X} \\stackrel{\\cdot}{\\sim} N\\left(\\mu, \\frac{\\sigma^2}{n}\\right) \\quad \\text{for large } n$",
+    "trap": "The mean of the sampling distribution equals μ (not smaller), and its variance is σ^2 / n (not equal to σ^2).",
+    "image": ""
+  },
+  {
+    "id": 422,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "The distribution of all the distinct possible values for a statistic when calculated from samples of the same size randomly drawn from the same population is most accurately referred to as:",
+    "options": [
+      "a discrete uniform distribution.",
+      "a multivariate normal distribution.",
+      "the sampling distribution of a statistic."
+    ],
+    "correctIndex": 2,
+    "explanation": "The probability distribution of a sample statistic computed across all possible random samples of size n from a given population is defined as the sampling distribution of that statistic.",
+    "formula": "Sampling Distribution = Distribution of a sample statistic across repeated samples of size $n$",
+    "trap": "Do not confuse the distribution of individual population observations with the sampling distribution of a statistic (such as x̄).",
+    "image": ""
+  },
+  {
+    "id": 423,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "A bond fund manager classifies corporate bonds by sector (utility vs. industrial), maturity (<5 yrs, 5–10 yrs, >10 yrs), and callability (callable vs. noncallable), then randomly samples bonds within each resulting group. Which sampling method is this?",
+    "options": [
+      "Systematic",
+      "Simple random",
+      "Stratified random"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dividing a population into mutually exclusive, homogeneous subgroups (strata) based on key characteristics and then taking random samples within each stratum is stratified random sampling.",
+    "formula": "Stratified Random Sampling = Partition into Strata + Random Sample Within Every Stratum",
+    "trap": "Unlike cluster sampling (where whole clusters are selected), stratified sampling draws random observations from *every* subpopulation/stratum.",
+    "image": ""
+  },
+  {
+    "id": 424,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "Using 25 paired observations (Portfolio 1 mean 17.00%, SD 15.50%; Portfolio 2 mean 21.25%, SD 15.75%; mean difference d̄ = 4.25%, SD of differences s_d = 6.25%), test H0: μ_d = 0 at 1% significance (critical t = 2.807, df = 24). What is the appropriate conclusion?",
+    "options": [
+      "rejected because the computed test statistic exceeds 2.807.",
+      "accepted because the computed test statistic exceeds 2.807.",
+      "accepted because the computed test statistic is less than 2.807."
+    ],
+    "correctIndex": 0,
+    "explanation": "For paired comparisons, compute t = (d̄ − μ_d0) / (s_d / √n) = (4.25 − 0) / (6.25 / √25) = 4.25 / 1.25 = 3.40. Because |3.40| > 2.807, reject H0 (and note that in hypothesis testing we reject or fail to reject H0, rather than 'accepting' it).",
+    "formula": "$t = \\frac{\\bar{d} - \\mu_{d0}}{s_d / \\sqrt{n}} = \\frac{4.25}{6.25 / 5} = 3.40 > 2.807 \\implies \\text{Reject } H_0$",
+    "trap": "You selected B ('accepted' because > 2.807)! A test statistic larger in magnitude than the critical value falls in the rejection region—so you REJECT H0.",
+    "image": ""
+  },
+  {
+    "id": 425,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "Using 36 monthly returns of a small-cap growth fund, an analyst tests whether the standard deviation of monthly returns is greater than 6%. Which best describes the hypothesis to be tested?",
+    "options": [
+      "H0: σ^2 ≤ 0.36%",
+      "Ha: σ^2 > 6%",
+      "H0: σ^2 ≥ 0.36%"
+    ],
+    "correctIndex": 0,
+    "explanation": "The claim to test ('SD > 6%') sets a one-tailed upper alternative on variance: σ > 0.06 ⇒ σ^2 > (0.06)^2 = 0.0036 (or 0.36% in percentage-squared units as written in the test). The null hypothesis H0 holds the equality/complement: H0: σ^2 ≤ 0.36%.",
+    "formula": "Variance Hypothesis Test: $H_0: \\sigma^2 \\le \\sigma_0^2$ vs. $H_a: \\sigma^2 > \\sigma_0^2$ (square the SD threshold)",
+    "trap": "You selected C (H0: σ^2 ≥ 0.36%)! If Ha is 'greater than' (σ^2 > benchmark), H0 must be 'less than or equal to' (σ^2 ≤ benchmark).",
+    "image": ""
+  },
+  {
+    "id": 426,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "Five paired observations (Sample A − Sample B): (25 − 18 = 7), (12 − 9 = 3), (−5 − (−8) = 3), (6 − 3 = 3), (−8 − 1 = −9). What is the t-statistic to test H0: μ_d = 0?",
+    "options": [
+      "0.23.",
+      "0.27.",
+      "0.52."
+    ],
+    "correctIndex": 2,
+    "explanation": "Differences d_i = [7, 3, 3, 3, −9]; mean difference d̄ = 7 / 5 = 1.4. Squared deviations from 1.4: (5.6)^2 + (1.6)^2 + (1.6)^2 + (1.6)^2 + (−10.4)^2 = 31.36 + 2.56 + 2.56 + 2.56 + 108.16 = 147.2. Sample variance s_d^2 = 147.2 / 4 = 36.8, so SE(d̄) = √(36.8 / 5) = √7.36 ≈ 2.7129. Thus t = 1.4 / 2.7129 ≈ 0.516 ≈ 0.52.",
+    "formula": "$t = \\frac{\\bar{d} - 0}{s_d / \\sqrt{n}} = \\frac{1.4}{\\sqrt{36.8 / 5}} = \\frac{1.4}{2.7129} = 0.52$",
+    "trap": "You selected B (0.27)! For paired samples, always work on the *differences* d_i directly—do NOT compute separate SDs of Sample A and Sample B and average them.",
+    "image": ""
+  },
+  {
+    "id": 427,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "Over 36 months, a portfolio’s monthly return sample SD is 4.9%. To test whether its monthly return SD is less than 5.0%, the test statistic is closest to:",
+    "options": [
+      "34.30.",
+      "33.61.",
+      "34.57."
+    ],
+    "correctIndex": 1,
+    "explanation": "Use the chi-square test statistic for a single variance: χ^2 = (n − 1) s^2 / σ0^2 = (36 − 1) × (0.049)^2 / (0.05)^2 = 35 × 0.002401 / 0.0025 = 35 × 0.9604 = 33.614 ≈ 33.61.",
+    "formula": "$\\chi^2 = \\frac{(36 - 1)(0.049)^2}{(0.05)^2} = \\frac{35 \\times 0.002401}{0.0025} = 33.61$",
+    "trap": "You selected C (34.57)! You multiplied by n = 36 instead of degrees of freedom n − 1 = 35.",
+    "image": ""
+  },
+  {
+    "id": 428,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "Which of the following is most likely to be an explanation of the power of a test? The power of a test is the probability of:",
+    "options": [
+      "a Type I error.",
+      "rejecting the null when it is false.",
+      "not accepting the alternative when it is false."
+    ],
+    "correctIndex": 1,
+    "explanation": "Statistical power equals 1 − P(Type II error), which is the probability of correctly rejecting a false null hypothesis (detecting a true effect).",
+    "formula": "$\\text{Power} = 1 - \\beta = P(\\text{Reject } H_0 \\mid H_0 \\text{ is false})$",
+    "trap": "You selected A (Type I error)! Type I error (α) is rejecting a *true* H0; power (1 − β) is rejecting a *false* H0.",
+    "image": ""
+  },
+  {
+    "id": 429,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "An analyst examines 30 paired monthly returns for two stock indexes to test whether the mean difference is zero. The degrees of freedom of the t-test is:",
+    "options": [
+      "28.",
+      "29.",
+      "58."
+    ],
+    "correctIndex": 1,
+    "explanation": "A paired t-test reduces the two series to n paired differences d_i, so it behaves like a one-sample test with df = n − 1 = 30 − 1 = 29.",
+    "formula": "$\\text{df}_{\\text{paired } t} = n_{\\text{pairs}} - 1 = 30 - 1 = 29$",
+    "trap": "58 (n1 + n2 − 2) applies to two *independent* samples of size 30 each, not 30 *paired* observations.",
+    "image": ""
+  },
+  {
+    "id": 430,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "An analyst tests the difference between two portfolio mean returns (normal populations, unknown equal variances). If the hypothesized mean difference changes from 0% to 1%, which of the following will change?",
+    "options": [
+      "The value of the test statistic",
+      "The degrees of freedom used in the test",
+      "The pooled estimate of the common population variance"
+    ],
+    "correctIndex": 0,
+    "explanation": "Changing the hypothesized difference (μ1 − μ2) enters directly into the numerator of the t-statistic, changing its value. Both degrees of freedom (n1 + n2 − 2) and pooled variance s_p^2 depend only on sample sizes and sample variances, not on the hypothesized parameter value.",
+    "formula": "$t = \\frac{(\\bar{X}_1 - \\bar{X}_2) - (\\mu_1 - \\mu_2)}{\\sqrt{s_p^2/n_1 + s_p^2/n_2}} \\implies \\text{Changing } (\\mu_1 - \\mu_2) \\text{ changes } t \\text{ only}$",
+    "trap": "Hypothesized null values shift the test statistic's numerator—they never alter degrees of freedom or pooled sample variance.",
+    "image": ""
+  },
+  {
+    "id": 431,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "A Type I error is best described as the probability of:",
+    "options": [
+      "rejecting a true null hypothesis.",
+      "failing to reject a false null hypothesis.",
+      "rejecting a true alternative hypothesis."
+    ],
+    "correctIndex": 0,
+    "explanation": "A Type I error occurs when H0 is actually true but the test leads to rejecting it (probability α). Failing to reject a false H0 is a Type II error (probability β).",
+    "formula": "$\\alpha = P(\\text{Type I Error}) = P(\\text{Reject } H_0 \\mid H_0 \\text{ true})$",
+    "trap": "Always evaluate error definitions relative to H0 being true or false.",
+    "image": ""
   }
 ]
