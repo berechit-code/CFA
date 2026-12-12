@@ -3651,10 +3651,18 @@
       }
     },
     "2026-12-12": {
-      "count": 0,
-      "correct": 0,
-      "answeredIds": [],
-      "responses": {}
+      "count": 1,
+      "correct": 1,
+      "answeredIds": [
+        307
+      ],
+      "responses": {
+        "307": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1797065281945
+        }
+      }
     }
   },
   "answeredMap": {
@@ -5403,6 +5411,12 @@
       "isCorrect": true,
       "dateISO": "2026-11-25",
       "timestamp": 1795639846724
+    },
+    "307": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-12",
+      "timestamp": 1797065281945
     },
     "308": {
       "selectedIndex": 1,
@@ -10431,6 +10445,20 @@
         }
       ]
     },
+    "307": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-12",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        }
+      ]
+    },
     "308": {
       "attempts": 1,
       "wrongCount": 0,
@@ -10868,5 +10896,5 @@
     "Economics__1": true,
     "Alternative Investments__2": true
   },
-  "lastUpdated": 1796935705708
+  "lastUpdated": 1797065281945
 }
