@@ -31,18 +31,10 @@
       ]
     },
     "2026-10-22": {
-      "count": 23,
-      "correct": 14,
-      "answeredIds": [
-        21,
-        17,
-        18,
-        15,
-        22,
-        16,
-        3,
-        6
-      ]
+      "count": 24,
+      "correct": 12,
+      "answeredIds": [],
+      "responses": {}
     },
     "2026-10-23": {
       "count": 20,
@@ -3162,9 +3154,250 @@
         }
       }
     },
+    "2026-11-20": {
+      "count": 5,
+      "correct": 4,
+      "answeredIds": [
+        259,
+        308,
+        96,
+        69,
+        241
+      ],
+      "responses": {
+        "69": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1795191181934
+        },
+        "96": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1795190733525
+        },
+        "241": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1795191198592
+        },
+        "259": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1795190667090
+        },
+        "308": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1795190685553
+        }
+      }
+    },
     "2026-11-24": {
+      "count": 11,
+      "correct": 8,
+      "answeredIds": [
+        268,
+        305,
+        98,
+        102,
+        241,
+        271,
+        154,
+        195,
+        77,
+        68,
+        202
+      ],
+      "responses": {
+        "68": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1795523790786
+        },
+        "77": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1795523785110
+        },
+        "98": {
+          "selectedIndex": 1,
+          "isCorrect": true
+        },
+        "102": {
+          "selectedIndex": 1,
+          "isCorrect": true
+        },
+        "154": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1795523729279
+        },
+        "195": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1795523753074
+        },
+        "202": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1795523800404
+        },
+        "241": {
+          "selectedIndex": 2,
+          "isCorrect": false
+        },
+        "268": {
+          "selectedIndex": 2,
+          "isCorrect": false
+        },
+        "271": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1795523722107
+        },
+        "305": {
+          "selectedIndex": 1,
+          "isCorrect": true
+        }
+      }
+    },
+    "2026-11-25": {
+      "count": 20,
+      "correct": 16,
+      "answeredIds": [
+        268,
+        304,
+        60,
+        241,
+        148,
+        195,
+        42,
+        77,
+        9,
+        201,
+        127,
+        138,
+        269,
+        284,
+        294,
+        303,
+        94,
+        313,
+        278,
+        306
+      ],
+      "responses": {
+        "9": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1795639381053
+        },
+        "42": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1795639363727
+        },
+        "60": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1795639291952
+        },
+        "77": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1795639377957
+        },
+        "94": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1795639657732
+        },
+        "127": {
+          "selectedIndex": 2,
+          "isCorrect": false,
+          "timestamp": 1795639395780
+        },
+        "138": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1795639574894
+        },
+        "148": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1795639341725
+        },
+        "195": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1795639353292
+        },
+        "201": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1795639387295
+        },
+        "241": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1795639310470
+        },
+        "268": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1795639260845
+        },
+        "269": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1795639582486
+        },
+        "278": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1795639816186
+        },
+        "284": {
+          "selectedIndex": 2,
+          "isCorrect": false,
+          "timestamp": 1795639595218
+        },
+        "294": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1795639606685
+        },
+        "303": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1795639620414
+        },
+        "304": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1795639281363
+        },
+        "306": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1795639846724
+        },
+        "313": {
+          "selectedIndex": 2,
+          "isCorrect": false,
+          "timestamp": 1795639783850
+        }
+      }
+    },
+    "2026-11-26": {
       "count": 0,
       "correct": 0,
+      "answeredIds": [],
+      "responses": {}
+    },
+    "2026-12-07": {
+      "count": 20,
+      "correct": 15,
       "answeredIds": [],
       "responses": {}
     },
@@ -3224,15 +3457,15 @@
         }
       }
     },
-    "2026-12-07": {
-      "count": 20,
-      "correct": 15,
-      "answeredIds": [],
-      "responses": {}
-    },
     "2026-12-06": {
       "count": 23,
       "correct": 12,
+      "answeredIds": [],
+      "responses": {}
+    },
+    "2026-12-09": {
+      "count": 20,
+      "correct": 15,
       "answeredIds": [],
       "responses": {}
     },
@@ -3364,12 +3597,6 @@
         }
       }
     },
-    "2026-12-09": {
-      "count": 20,
-      "correct": 15,
-      "answeredIds": [],
-      "responses": {}
-    },
     "2026-12-11": {
       "count": 27,
       "correct": 19,
@@ -3422,152 +3649,158 @@
           "isCorrect": true
         }
       }
+    },
+    "2026-12-12": {
+      "count": 0,
+      "correct": 0,
+      "answeredIds": [],
+      "responses": {}
     }
   },
   "answeredMap": {
     "1": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-06",
-      "timestamp": 1793978044450
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904617085
     },
     "2": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-06",
-      "timestamp": 1793978047449
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904620517
     },
     "3": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-06",
-      "timestamp": 1793978050399
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904623513
     },
     "4": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-03",
-      "timestamp": 1793715961550
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904628324
     },
     "5": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-03",
-      "timestamp": 1793715973232
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904633633
     },
     "6": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-03",
-      "timestamp": 1793715987532
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904639922
     },
     "7": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-03",
-      "timestamp": 1793715995448
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904643950
     },
     "8": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-03",
-      "timestamp": 1793716018182
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904648093
     },
     "9": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-16",
-      "timestamp": 1794859399399
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639381053
     },
     "10": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-03",
-      "timestamp": 1793716052047
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904653736
     },
     "11": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794564033020
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904664953
     },
     "12": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-03",
-      "timestamp": 1793716226459
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904672543
     },
     "13": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-03",
-      "timestamp": 1793716242576
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904674904
     },
     "14": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-03",
-      "timestamp": 1793716247742
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904676768
     },
     "15": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-03",
-      "timestamp": 1793716281192
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904683457
     },
     "16": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-03",
-      "timestamp": 1793716290275
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904690865
     },
     "17": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-03",
-      "timestamp": 1793716301125
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904695226
     },
     "18": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794564062369
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904717742
     },
     "19": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-10-27",
-      "timestamp": 1793127058093
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904722802
     },
     "20": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-06",
-      "timestamp": 1793978878166
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904737612
     },
     "21": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-02",
-      "timestamp": 1793658221102
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904742274
     },
     "22": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-14",
-      "timestamp": 1794666737060
+      "dateISO": "2026-11-05",
+      "timestamp": 1793904752641
     },
     "23": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-10-27",
-      "timestamp": 1793126938746
+      "dateISO": "2026-10-24",
+      "timestamp": 1792853233323
     },
     "24": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-02",
-      "timestamp": 1793658013403
+      "dateISO": "2026-10-24",
+      "timestamp": 1792853200634
     },
     "25": {
       "selectedIndex": 1,
@@ -3584,8 +3817,8 @@
     "27": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-10-27",
-      "timestamp": 1793126908579
+      "dateISO": "2026-10-24",
+      "timestamp": 1792853998476
     },
     "28": {
       "selectedIndex": 2,
@@ -3596,8 +3829,8 @@
     "29": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794564292684
+      "dateISO": "2026-10-24",
+      "timestamp": 1792853695015
     },
     "30": {
       "selectedIndex": 1,
@@ -3614,8 +3847,8 @@
     "32": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-14",
-      "timestamp": 1794666681527
+      "dateISO": "2026-10-24",
+      "timestamp": 1792853975846
     },
     "33": {
       "selectedIndex": 0,
@@ -3626,14 +3859,14 @@
     "34": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794564322081
+      "dateISO": "2026-11-02",
+      "timestamp": 1793625304266
     },
     "35": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794563408212
+      "dateISO": "2026-11-02",
+      "timestamp": 1793625300504
     },
     "36": {
       "selectedIndex": 2,
@@ -3644,38 +3877,38 @@
     "37": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-12",
-      "timestamp": 1794497935689
+      "dateISO": "2026-10-27",
+      "timestamp": 1793138489650
     },
     "38": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794564359716
+      "dateISO": "2026-11-09",
+      "timestamp": 1794221998705
     },
     "39": {
-      "selectedIndex": 2,
+      "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-08",
-      "timestamp": 1794167962813
+      "dateISO": "2026-10-24",
+      "timestamp": 1792853417554
     },
     "40": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-11",
-      "timestamp": 1794429904888
+      "dateISO": "2026-10-28",
+      "timestamp": 1793172313299
     },
     "41": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794564330117
+      "dateISO": "2026-11-09",
+      "timestamp": 1794222004731
     },
     "42": {
-      "selectedIndex": 1,
-      "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794564021720
+      "selectedIndex": 0,
+      "isCorrect": false,
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845649512
     },
     "43": {
       "selectedIndex": 2,
@@ -3698,14 +3931,14 @@
     "46": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794564149151
+      "dateISO": "2026-10-30",
+      "timestamp": 1793372446602
     },
     "47": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794564197535
+      "dateISO": "2026-10-30",
+      "timestamp": 1793372661135
     },
     "48": {
       "selectedIndex": 2,
@@ -3728,8 +3961,8 @@
     "51": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794563474581
+      "dateISO": "2026-10-31",
+      "timestamp": 1793435178679
     },
     "52": {
       "selectedIndex": 0,
@@ -3752,14 +3985,14 @@
     "55": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-11",
-      "timestamp": 1794429808604
+      "dateISO": "2026-10-31",
+      "timestamp": 1793434528321
     },
     "56": {
-      "selectedIndex": 0,
+      "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-16",
-      "timestamp": 1794859136332
+      "dateISO": "2026-10-26",
+      "timestamp": 1793028059052
     },
     "57": {
       "selectedIndex": 1,
@@ -3770,20 +4003,20 @@
     "58": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794564302917
+      "dateISO": "2026-11-09",
+      "timestamp": 1794221925325
     },
     "59": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-12",
-      "timestamp": 1794497830708
+      "dateISO": "2026-10-31",
+      "timestamp": 1793435133644
     },
     "60": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-16",
-      "timestamp": 1794859124015
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639291952
     },
     "61": {
       "selectedIndex": 1,
@@ -3794,8 +4027,8 @@
     "62": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-14",
-      "timestamp": 1794666714027
+      "dateISO": "2026-11-03",
+      "timestamp": 1793713336057
     },
     "63": {
       "selectedIndex": 2,
@@ -3806,8 +4039,8 @@
     "64": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-15",
-      "timestamp": 1794773806220
+      "dateISO": "2026-11-03",
+      "timestamp": 1793713255699
     },
     "65": {
       "selectedIndex": 2,
@@ -3818,26 +4051,26 @@
     "66": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-10-28",
-      "timestamp": 1793172060451
+      "dateISO": "2026-12-07",
+      "timestamp": 1796633409740
     },
     "67": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-01",
-      "timestamp": 1793557830518
+      "dateISO": "2026-11-07",
+      "timestamp": 1794071562839
     },
     "68": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939230672
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845696029
     },
     "69": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794563435996
+      "dateISO": "2026-11-20",
+      "timestamp": 1795191181934
     },
     "70": {
       "selectedIndex": 1,
@@ -3848,8 +4081,8 @@
     "71": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-10-28",
-      "timestamp": 1793172469514
+      "dateISO": "2026-10-30",
+      "timestamp": 1793372532802
     },
     "72": {
       "selectedIndex": 0,
@@ -3884,8 +4117,8 @@
     "77": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794564248684
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639377957
     },
     "78": {
       "selectedIndex": 2,
@@ -3902,26 +4135,26 @@
     "80": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-02",
-      "timestamp": 1793658228818
+      "dateISO": "2026-10-30",
+      "timestamp": 1793372355430
     },
     "81": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-16",
-      "timestamp": 1794859119365
+      "dateISO": "2026-10-29",
+      "timestamp": 1793282000548
     },
     "82": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-08",
-      "timestamp": 1794168008978
+      "dateISO": "2026-10-28",
+      "timestamp": 1793172296515
     },
     "83": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-10-28",
-      "timestamp": 1793172655364
+      "dateISO": "2026-11-07",
+      "timestamp": 1794080918493
     },
     "84": {
       "selectedIndex": 1,
@@ -3932,8 +4165,8 @@
     "85": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-06",
-      "timestamp": 1793978869432
+      "dateISO": "2026-10-28",
+      "timestamp": 1793172886878
     },
     "86": {
       "selectedIndex": 0,
@@ -3986,32 +4219,32 @@
     "94": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-03",
-      "timestamp": 1793713385103
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639657732
     },
     "95": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794563431745
+      "dateISO": "2026-11-19",
+      "timestamp": 1795119829638
     },
     "96": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794564270333
+      "dateISO": "2026-11-20",
+      "timestamp": 1795190733525
     },
     "97": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794564309850
+      "dateISO": "2026-11-19",
+      "timestamp": 1795119879955
     },
     "98": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-10-31",
-      "timestamp": 1793434895639
+      "dateISO": "2026-11-24",
+      "timestamp": 1795519608423
     },
     "99": {
       "selectedIndex": 1,
@@ -4034,8 +4267,8 @@
     "102": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-10-29",
-      "timestamp": 1793282196297
+      "dateISO": "2026-11-24",
+      "timestamp": 1795519704996
     },
     "103": {
       "selectedIndex": 1,
@@ -4046,14 +4279,14 @@
     "104": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-15",
-      "timestamp": 1794773688367
+      "dateISO": "2026-10-30",
+      "timestamp": 1793372828895
     },
     "105": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-10-29",
-      "timestamp": 1793282907911
+      "dateISO": "2026-12-07",
+      "timestamp": 1796633573984
     },
     "106": {
       "selectedIndex": 0,
@@ -4088,8 +4321,8 @@
     "111": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794563425729
+      "dateISO": "2026-11-07",
+      "timestamp": 1794071320625
     },
     "112": {
       "selectedIndex": 2,
@@ -4154,8 +4387,8 @@
     "122": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-14",
-      "timestamp": 1794666710377
+      "dateISO": "2026-11-09",
+      "timestamp": 1794222262067
     },
     "123": {
       "selectedIndex": 0,
@@ -4182,10 +4415,10 @@
       "timestamp": 1794080988465
     },
     "127": {
-      "selectedIndex": 0,
-      "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939269153
+      "selectedIndex": 2,
+      "isCorrect": false,
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845720224
     },
     "128": {
       "selectedIndex": 2,
@@ -4196,8 +4429,8 @@
     "129": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939259005
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845748532
     },
     "130": {
       "selectedIndex": 2,
@@ -4208,8 +4441,8 @@
     "131": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-14",
-      "timestamp": 1794667173058
+      "dateISO": "2026-11-18",
+      "timestamp": 1795015694091
     },
     "132": {
       "selectedIndex": 2,
@@ -4244,14 +4477,14 @@
     "137": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-14",
-      "timestamp": 1794667220885
+      "dateISO": "2026-11-19",
+      "timestamp": 1795121004267
     },
     "138": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794563737176
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639574894
     },
     "139": {
       "selectedIndex": 1,
@@ -4304,14 +4537,14 @@
     "147": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-16",
-      "timestamp": 1794859302765
+      "dateISO": "2026-12-10",
+      "timestamp": 1796935705708
     },
     "148": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939768888
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639341725
     },
     "149": {
       "selectedIndex": 2,
@@ -4322,8 +4555,8 @@
     "150": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-09",
-      "timestamp": 1794221985691
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845509118
     },
     "151": {
       "selectedIndex": 0,
@@ -4340,14 +4573,14 @@
     "153": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-15",
-      "timestamp": 1794774075926
+      "dateISO": "2026-11-11",
+      "timestamp": 1794430072439
     },
     "154": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-14",
-      "timestamp": 1794666946726
+      "dateISO": "2026-11-24",
+      "timestamp": 1795523729279
     },
     "155": {
       "selectedIndex": 2,
@@ -4358,8 +4591,8 @@
     "156": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-12-11",
-      "timestamp": 1796995077302
+      "dateISO": "2026-12-07",
+      "timestamp": 1796634106027
     },
     "157": {
       "selectedIndex": 2,
@@ -4370,8 +4603,8 @@
     "158": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-13",
-      "timestamp": 1794564240401
+      "dateISO": "2026-11-09",
+      "timestamp": 1794222041408
     },
     "159": {
       "selectedIndex": 2,
@@ -4454,14 +4687,14 @@
     "172": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939227506
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845668120
     },
     "173": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939221272
+      "dateISO": "2026-11-18",
+      "timestamp": 1795015603377
     },
     "174": {
       "selectedIndex": 1,
@@ -4592,8 +4825,8 @@
     "195": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-15",
-      "timestamp": 1794774433000
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639353292
     },
     "196": {
       "selectedIndex": 1,
@@ -4628,14 +4861,14 @@
     "201": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939236369
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639387295
     },
     "202": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-16",
-      "timestamp": 1794859421532
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845709545
     },
     "203": {
       "selectedIndex": 1,
@@ -4742,8 +4975,8 @@
     "220": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-12-11",
-      "timestamp": 1796995090536
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845629372
     },
     "221": {
       "selectedIndex": 0,
@@ -4826,14 +5059,14 @@
     "234": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939171625
+      "dateISO": "2026-11-19",
+      "timestamp": 1795120666384
     },
     "235": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796938974674
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845530301
     },
     "236": {
       "selectedIndex": 2,
@@ -4856,8 +5089,8 @@
     "239": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-16",
-      "timestamp": 1794859498183
+      "dateISO": "2026-11-18",
+      "timestamp": 1795016265993
     },
     "240": {
       "selectedIndex": 2,
@@ -4868,8 +5101,8 @@
     "241": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939468921
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845421053
     },
     "242": {
       "selectedIndex": 1,
@@ -4952,8 +5185,8 @@
     "255": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939487121
+      "dateISO": "2026-11-18",
+      "timestamp": 1795015032088
     },
     "256": {
       "selectedIndex": 1,
@@ -4976,8 +5209,8 @@
     "259": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939312822
+      "dateISO": "2026-11-20",
+      "timestamp": 1795190667090
     },
     "260": {
       "selectedIndex": 0,
@@ -4994,8 +5227,8 @@
     "262": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939503488
+      "dateISO": "2026-11-18",
+      "timestamp": 1795015040251
     },
     "263": {
       "selectedIndex": 2,
@@ -5027,11 +5260,35 @@
       "dateISO": "2026-11-19",
       "timestamp": 1795121564507
     },
+    "268": {
+      "selectedIndex": 0,
+      "isCorrect": true,
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639260845
+    },
     "269": {
       "selectedIndex": 2,
       "isCorrect": true,
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639582486
+    },
+    "270": {
+      "selectedIndex": 2,
+      "isCorrect": false,
       "dateISO": "2026-12-10",
-      "timestamp": 1796939321162
+      "timestamp": 1796935664149
+    },
+    "271": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-11-24",
+      "timestamp": 1795523722107
+    },
+    "272": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845479345
     },
     "274": {
       "selectedIndex": 1,
@@ -5051,6 +5308,12 @@
       "dateISO": "2026-12-10",
       "timestamp": 1796939336739
     },
+    "278": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639816186
+    },
     "279": {
       "selectedIndex": 1,
       "isCorrect": true,
@@ -5069,11 +5332,29 @@
       "dateISO": "2026-12-11",
       "timestamp": 1796995068270
     },
+    "283": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845428790
+    },
+    "284": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-07",
+      "timestamp": 1796633646357
+    },
     "289": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939510771
+      "dateISO": "2026-11-19",
+      "timestamp": 1795120467050
+    },
+    "294": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639606685
     },
     "296": {
       "selectedIndex": 0,
@@ -5086,6 +5367,54 @@
       "isCorrect": true,
       "dateISO": "2026-11-18",
       "timestamp": 1795015155520
+    },
+    "298": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-10",
+      "timestamp": 1796935395919
+    },
+    "302": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845401232
+    },
+    "303": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639620414
+    },
+    "304": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639281363
+    },
+    "305": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-11-24",
+      "timestamp": 1795519556982
+    },
+    "306": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-11-25",
+      "timestamp": 1795639846724
+    },
+    "308": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-11-20",
+      "timestamp": 1795190685553
+    },
+    "309": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845390249
     },
     "310": {
       "selectedIndex": 1,
@@ -5104,6 +5433,18 @@
       "isCorrect": true,
       "dateISO": "2026-11-19",
       "timestamp": 1795119712726
+    },
+    "313": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-07",
+      "timestamp": 1796633222385
+    },
+    "315": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-10",
+      "timestamp": 1796935381042
     },
     "316": {
       "selectedIndex": 1,
@@ -5141,6 +5482,12 @@
       "dateISO": "2026-11-18",
       "timestamp": 1795035369636
     },
+    "335": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-10",
+      "timestamp": 1796935689658
+    },
     "337": {
       "selectedIndex": 2,
       "isCorrect": true,
@@ -5150,26 +5497,44 @@
     "344": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939657087
+      "dateISO": "2026-12-07",
+      "timestamp": 1796633937001
     },
     "356": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939751022
+      "dateISO": "2026-12-08",
+      "timestamp": 1796725339276
     },
     "357": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796939757322
+      "dateISO": "2026-12-08",
+      "timestamp": 1796725328576
     },
     "359": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-12-11",
-      "timestamp": 1796994949533
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845405325
+    },
+    "362": {
+      "selectedIndex": 0,
+      "isCorrect": false,
+      "dateISO": "2026-12-10",
+      "timestamp": 1796935610958
+    },
+    "363": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-10",
+      "timestamp": 1796935407108
+    },
+    "366": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845412713
     },
     "367": {
       "selectedIndex": 0,
@@ -5181,22 +5546,28 @@
       "selectedIndex": 2,
       "isCorrect": true,
       "dateISO": "2026-12-10",
-      "timestamp": 1796939406872
+      "timestamp": 1796935650827
     },
     "375": {
       "selectedIndex": 2,
       "isCorrect": true,
       "dateISO": "2026-12-11",
       "timestamp": 1796994986583
+    },
+    "383": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-09",
+      "timestamp": 1796845763191
     }
   },
   "questionStats": {
     "1": {
-      "attempts": 3,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-06",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-23",
@@ -5204,23 +5575,18 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-03",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-06",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
       ]
     },
     "2": {
-      "attempts": 3,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-06",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-23",
@@ -5228,23 +5594,18 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-03",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-06",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
       ]
     },
     "3": {
-      "attempts": 3,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-06",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-22",
@@ -5252,12 +5613,7 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-03",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-06",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
@@ -5268,7 +5624,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-03",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-23",
@@ -5276,7 +5632,7 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
@@ -5287,7 +5643,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-03",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-23",
@@ -5295,7 +5651,7 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
@@ -5306,7 +5662,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-03",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-22",
@@ -5314,7 +5670,7 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
@@ -5325,7 +5681,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-03",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-23",
@@ -5333,18 +5689,18 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
       ]
     },
     "8": {
-      "attempts": 3,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-03",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-23",
@@ -5352,23 +5708,18 @@
           "topic": "Financial Statement Analysis"
         },
         {
-          "date": "2026-10-27",
-          "isCorrect": true,
-          "topic": "Financial Statement Analysis"
-        },
-        {
-          "date": "2026-11-03",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
         }
       ]
     },
     "9": {
-      "attempts": 6,
-      "wrongCount": 0,
+      "attempts": 7,
+      "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-16",
+      "lastAnsweredDate": "2026-11-25",
       "history": [
         {
           "date": "2026-10-23",
@@ -5376,27 +5727,32 @@
           "topic": "Derivatives"
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-24",
+          "isCorrect": false,
+          "topic": "Derivatives"
+        },
+        {
+          "date": "2026-10-24",
           "isCorrect": true,
           "topic": "Derivatives"
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-10-30",
           "isCorrect": true,
           "topic": "Derivatives"
         },
         {
-          "date": "2026-11-12",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Derivatives"
         },
         {
-          "date": "2026-11-15",
+          "date": "2026-11-19",
           "isCorrect": true,
           "topic": "Derivatives"
         },
         {
-          "date": "2026-11-16",
+          "date": "2026-11-25",
           "isCorrect": true,
           "topic": "Derivatives"
         }
@@ -5407,7 +5763,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-03",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-23",
@@ -5415,18 +5771,18 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
       ]
     },
     "11": {
-      "attempts": 6,
-      "wrongCount": 3,
+      "attempts": 4,
+      "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-23",
@@ -5434,27 +5790,17 @@
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-11-03",
-          "isCorrect": false,
-          "topic": "Fixed Income"
-        },
-        {
-          "date": "2026-11-06",
-          "isCorrect": false,
-          "topic": "Fixed Income"
-        },
-        {
-          "date": "2026-11-08",
-          "isCorrect": false,
-          "topic": "Fixed Income"
-        },
-        {
-          "date": "2026-11-11",
+          "date": "2026-10-24",
           "isCorrect": true,
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-11-13",
+          "date": "2026-11-05",
+          "isCorrect": false,
+          "topic": "Fixed Income"
+        },
+        {
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Fixed Income"
         }
@@ -5465,7 +5811,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-03",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-23",
@@ -5473,23 +5819,23 @@
           "topic": "Portfolio Construction"
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-24",
           "isCorrect": true,
           "topic": "Portfolio Construction"
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Portfolio Construction"
         }
       ]
     },
     "13": {
-      "attempts": 3,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-03",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-23",
@@ -5497,12 +5843,7 @@
           "topic": "Financial Statement Analysis"
         },
         {
-          "date": "2026-11-01",
-          "isCorrect": true,
-          "topic": "Financial Statement Analysis"
-        },
-        {
-          "date": "2026-11-03",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
         }
@@ -5513,7 +5854,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-03",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-23",
@@ -5521,7 +5862,7 @@
           "topic": "Financial Statement Analysis"
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
         }
@@ -5532,7 +5873,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-03",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-22",
@@ -5545,18 +5886,18 @@
           "topic": "Portfolio Construction"
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Portfolio Construction"
         }
       ]
     },
     "16": {
-      "attempts": 5,
+      "attempts": 4,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-03",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-22",
@@ -5569,17 +5910,12 @@
           "topic": "Ethical and Professional Standards"
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-24",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         },
         {
-          "date": "2026-10-28",
-          "isCorrect": true,
-          "topic": "Ethical and Professional Standards"
-        },
-        {
-          "date": "2026-11-03",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         }
@@ -5590,7 +5926,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-03",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-22",
@@ -5598,23 +5934,23 @@
           "topic": "Portfolio Construction"
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-24",
           "isCorrect": true,
           "topic": "Portfolio Construction"
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Portfolio Construction"
         }
       ]
     },
     "18": {
-      "attempts": 7,
-      "wrongCount": 3,
+      "attempts": 4,
+      "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-22",
@@ -5627,27 +5963,12 @@
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-10-27",
-          "isCorrect": false,
-          "topic": "Fixed Income"
-        },
-        {
-          "date": "2026-10-27",
-          "isCorrect": false,
-          "topic": "Fixed Income"
-        },
-        {
-          "date": "2026-10-28",
+          "date": "2026-10-24",
           "isCorrect": true,
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-11-06",
-          "isCorrect": true,
-          "topic": "Fixed Income"
-        },
-        {
-          "date": "2026-11-13",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Fixed Income"
         }
@@ -5658,7 +5979,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-10-27",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-23",
@@ -5666,7 +5987,7 @@
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Fixed Income"
         }
@@ -5677,7 +5998,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-06",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-23",
@@ -5685,7 +6006,7 @@
           "topic": "Financial Statement Analysis"
         },
         {
-          "date": "2026-11-06",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
         }
@@ -5696,7 +6017,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-02",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-22",
@@ -5704,7 +6025,7 @@
           "topic": "Financial Statement Analysis"
         },
         {
-          "date": "2026-11-02",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
         }
@@ -5715,7 +6036,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-14",
+      "lastAnsweredDate": "2026-11-05",
       "history": [
         {
           "date": "2026-10-22",
@@ -5723,18 +6044,18 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-14",
+          "date": "2026-11-05",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
       ]
     },
     "23": {
-      "attempts": 3,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-10-27",
+      "lastAnsweredDate": "2026-10-24",
       "history": [
         {
           "date": "2026-10-23",
@@ -5742,33 +6063,23 @@
           "topic": "Equities"
         },
         {
-          "date": "2026-10-26",
-          "isCorrect": true,
-          "topic": "Equities"
-        },
-        {
-          "date": "2026-10-27",
+          "date": "2026-10-24",
           "isCorrect": true,
           "topic": "Equities"
         }
       ]
     },
     "24": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-02",
+      "lastAnsweredDate": "2026-10-24",
       "history": [
         {
           "date": "2026-10-24",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
-        },
-        {
-          "date": "2026-11-02",
-          "isCorrect": true,
-          "topic": "Ethical and Professional Standards"
         }
       ]
     },
@@ -5801,19 +6112,14 @@
       ]
     },
     "27": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-10-27",
+      "lastAnsweredDate": "2026-10-24",
       "history": [
         {
           "date": "2026-10-24",
-          "isCorrect": true,
-          "topic": "Financial Statement Analysis"
-        },
-        {
-          "date": "2026-10-27",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
         }
@@ -5834,36 +6140,16 @@
       ]
     },
     "29": {
-      "attempts": 5,
-      "wrongCount": 1,
+      "attempts": 1,
+      "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-10-24",
       "history": [
         {
           "date": "2026-10-24",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
-        },
-        {
-          "date": "2026-11-11",
-          "isCorrect": false,
-          "topic": "Ethical and Professional Standards"
-        },
-        {
-          "date": "2026-11-11",
-          "isCorrect": true,
-          "topic": "Ethical and Professional Standards"
-        },
-        {
-          "date": "2026-11-12",
-          "isCorrect": true,
-          "topic": "Ethical and Professional Standards"
-        },
-        {
-          "date": "2026-11-13",
-          "isCorrect": true,
-          "topic": "Ethical and Professional Standards"
         }
       ]
     },
@@ -5896,21 +6182,16 @@
       ]
     },
     "32": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-14",
+      "lastAnsweredDate": "2026-10-24",
       "history": [
         {
           "date": "2026-10-24",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
-        },
-        {
-          "date": "2026-11-14",
-          "isCorrect": true,
-          "topic": "Ethical and Professional Standards"
         }
       ]
     },
@@ -5929,11 +6210,11 @@
       ]
     },
     "34": {
-      "attempts": 5,
+      "attempts": 3,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-02",
       "history": [
         {
           "date": "2026-10-24",
@@ -5941,22 +6222,12 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-10-27",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-01",
+          "date": "2026-10-30",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         },
         {
-          "date": "2026-11-12",
-          "isCorrect": true,
-          "topic": "Ethical and Professional Standards"
-        },
-        {
-          "date": "2026-11-13",
+          "date": "2026-11-02",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         }
@@ -5964,10 +6235,10 @@
     },
     "35": {
       "attempts": 4,
-      "wrongCount": 1,
+      "wrongCount": 2,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-02",
       "history": [
         {
           "date": "2026-10-24",
@@ -5975,17 +6246,17 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-10-26",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
+          "date": "2026-10-30",
+          "isCorrect": false,
+          "topic": "Ethical and Professional Standards"
         },
         {
-          "date": "2026-11-02",
+          "date": "2026-10-31",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         },
         {
-          "date": "2026-11-13",
+          "date": "2026-11-02",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         }
@@ -6006,35 +6277,25 @@
       ]
     },
     "37": {
-      "attempts": 3,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-12",
+      "lastAnsweredDate": "2026-10-27",
       "history": [
         {
           "date": "2026-10-27",
           "isCorrect": true,
           "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-10",
-          "isCorrect": true,
-          "topic": "Equities"
-        },
-        {
-          "date": "2026-11-12",
-          "isCorrect": true,
-          "topic": "Equities"
         }
       ]
     },
     "38": {
-      "attempts": 6,
+      "attempts": 4,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-09",
       "history": [
         {
           "date": "2026-10-27",
@@ -6047,71 +6308,51 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-01",
+          "date": "2026-10-30",
           "isCorrect": true,
           "topic": "Equities"
         },
         {
-          "date": "2026-11-06",
-          "isCorrect": true,
-          "topic": "Equities"
-        },
-        {
-          "date": "2026-11-12",
-          "isCorrect": true,
-          "topic": "Equities"
-        },
-        {
-          "date": "2026-11-13",
+          "date": "2026-11-09",
           "isCorrect": true,
           "topic": "Equities"
         }
       ]
     },
     "39": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
-      "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-08",
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-10-24",
       "history": [
         {
           "date": "2026-10-24",
           "isCorrect": true,
           "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-08",
-          "isCorrect": true,
-          "topic": "Equities"
         }
       ]
     },
     "40": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-11",
+      "lastAnsweredDate": "2026-10-28",
       "history": [
         {
           "date": "2026-10-28",
-          "isCorrect": true,
-          "topic": "Equities"
-        },
-        {
-          "date": "2026-11-11",
           "isCorrect": true,
           "topic": "Equities"
         }
       ]
     },
     "41": {
-      "attempts": 8,
-      "wrongCount": 2,
+      "attempts": 4,
+      "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-09",
       "history": [
         {
           "date": "2026-10-24",
@@ -6119,48 +6360,28 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-10-26",
-          "isCorrect": false,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-10-27",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-01",
+          "date": "2026-10-30",
           "isCorrect": true,
           "topic": "Equities"
         },
         {
-          "date": "2026-11-02",
+          "date": "2026-11-07",
           "isCorrect": true,
           "topic": "Equities"
         },
         {
-          "date": "2026-11-06",
-          "isCorrect": true,
-          "topic": "Equities"
-        },
-        {
-          "date": "2026-11-11",
-          "isCorrect": true,
-          "topic": "Equities"
-        },
-        {
-          "date": "2026-11-13",
+          "date": "2026-11-09",
           "isCorrect": true,
           "topic": "Equities"
         }
       ]
     },
     "42": {
-      "attempts": 8,
-      "wrongCount": 5,
-      "lastIsCorrect": true,
-      "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-13",
+      "attempts": 6,
+      "wrongCount": 4,
+      "lastIsCorrect": false,
+      "lastSelectedIndex": 0,
+      "lastAnsweredDate": "2026-12-09",
       "history": [
         {
           "date": "2026-10-24",
@@ -6168,38 +6389,28 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-10-27",
-          "isCorrect": false,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-10-28",
+          "date": "2026-10-30",
           "isCorrect": false,
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-10-28",
+          "date": "2026-11-09",
           "isCorrect": true,
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-11-06",
+          "date": "2026-11-25",
           "isCorrect": false,
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-11-08",
+          "date": "2026-11-25",
+          "isCorrect": true,
+          "topic": "Fixed Income"
+        },
+        {
+          "date": "2026-12-09",
           "isCorrect": false,
-          "topic": "Fixed Income"
-        },
-        {
-          "date": "2026-11-08",
-          "isCorrect": true,
-          "topic": "Fixed Income"
-        },
-        {
-          "date": "2026-11-13",
-          "isCorrect": true,
           "topic": "Fixed Income"
         }
       ]
@@ -6247,11 +6458,11 @@
       ]
     },
     "46": {
-      "attempts": 3,
+      "attempts": 2,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-10-30",
       "history": [
         {
           "date": "2026-10-24",
@@ -6259,23 +6470,18 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-10-27",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-13",
+          "date": "2026-10-30",
           "isCorrect": true,
           "topic": "Fixed Income"
         }
       ]
     },
     "47": {
-      "attempts": 3,
+      "attempts": 2,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-10-30",
       "history": [
         {
           "date": "2026-10-28",
@@ -6283,12 +6489,7 @@
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-11-01",
-          "isCorrect": true,
-          "topic": "Fixed Income"
-        },
-        {
-          "date": "2026-11-13",
+          "date": "2026-10-30",
           "isCorrect": true,
           "topic": "Fixed Income"
         }
@@ -6337,19 +6538,14 @@
       ]
     },
     "51": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-10-31",
       "history": [
         {
           "date": "2026-10-31",
-          "isCorrect": true,
-          "topic": "Economics"
-        },
-        {
-          "date": "2026-11-13",
           "isCorrect": true,
           "topic": "Economics"
         }
@@ -6398,50 +6594,30 @@
       ]
     },
     "55": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-11",
+      "lastAnsweredDate": "2026-10-31",
       "history": [
         {
           "date": "2026-10-31",
-          "isCorrect": true,
-          "topic": "Economics"
-        },
-        {
-          "date": "2026-11-11",
           "isCorrect": true,
           "topic": "Economics"
         }
       ]
     },
     "56": {
-      "attempts": 4,
-      "wrongCount": 2,
+      "attempts": 1,
+      "wrongCount": 0,
       "lastIsCorrect": true,
-      "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-16",
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-10-26",
       "history": [
         {
           "date": "2026-10-26",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
-        },
-        {
-          "date": "2026-11-14",
-          "isCorrect": false,
-          "topic": "Economics"
-        },
-        {
-          "date": "2026-11-15",
-          "isCorrect": false,
-          "topic": "Economics"
-        },
-        {
-          "date": "2026-11-16",
-          "isCorrect": true,
-          "topic": "Economics"
         }
       ]
     },
@@ -6460,11 +6636,11 @@
       ]
     },
     "58": {
-      "attempts": 5,
+      "attempts": 3,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-09",
       "history": [
         {
           "date": "2026-11-02",
@@ -6472,41 +6648,26 @@
           "topic": "Economics"
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-07",
           "isCorrect": true,
           "topic": "Economics"
         },
         {
-          "date": "2026-11-06",
-          "isCorrect": true,
-          "topic": "Economics"
-        },
-        {
-          "date": "2026-11-08",
-          "isCorrect": true,
-          "topic": "Economics"
-        },
-        {
-          "date": "2026-11-13",
+          "date": "2026-11-09",
           "isCorrect": true,
           "topic": "Economics"
         }
       ]
     },
     "59": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-12",
+      "lastAnsweredDate": "2026-10-31",
       "history": [
         {
           "date": "2026-10-31",
-          "isCorrect": true,
-          "topic": "Economics"
-        },
-        {
-          "date": "2026-11-12",
           "isCorrect": true,
           "topic": "Economics"
         }
@@ -6517,7 +6678,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-16",
+      "lastAnsweredDate": "2026-11-25",
       "history": [
         {
           "date": "2026-10-28",
@@ -6525,7 +6686,7 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-16",
+          "date": "2026-11-25",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
@@ -6546,19 +6707,14 @@
       ]
     },
     "62": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-14",
+      "lastAnsweredDate": "2026-11-03",
       "history": [
         {
           "date": "2026-11-03",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-14",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
@@ -6579,19 +6735,14 @@
       ]
     },
     "64": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-15",
+      "lastAnsweredDate": "2026-11-03",
       "history": [
         {
           "date": "2026-11-03",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-15",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
@@ -6612,14 +6763,19 @@
       ]
     },
     "66": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-10-28",
+      "lastAnsweredDate": "2026-12-07",
       "history": [
         {
           "date": "2026-10-28",
+          "isCorrect": true,
+          "topic": "Quantitative Methods"
+        },
+        {
+          "date": "2026-12-07",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
@@ -6630,7 +6786,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-01",
+      "lastAnsweredDate": "2026-11-07",
       "history": [
         {
           "date": "2026-10-29",
@@ -6638,18 +6794,18 @@
           "topic": "Financial Statement Analysis"
         },
         {
-          "date": "2026-11-01",
+          "date": "2026-11-07",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
         }
       ]
     },
     "68": {
-      "attempts": 6,
+      "attempts": 5,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-12-09",
       "history": [
         {
           "date": "2026-10-28",
@@ -6657,27 +6813,22 @@
           "topic": "Derivatives"
         },
         {
-          "date": "2026-11-08",
+          "date": "2026-11-09",
           "isCorrect": true,
           "topic": "Derivatives"
         },
         {
-          "date": "2026-11-11",
+          "date": "2026-11-18",
           "isCorrect": true,
           "topic": "Derivatives"
         },
         {
-          "date": "2026-11-13",
+          "date": "2026-11-24",
           "isCorrect": true,
           "topic": "Derivatives"
         },
         {
-          "date": "2026-11-14",
-          "isCorrect": true,
-          "topic": "Derivatives"
-        },
-        {
-          "date": "2026-12-10",
+          "date": "2026-12-09",
           "isCorrect": true,
           "topic": "Derivatives"
         }
@@ -6688,7 +6839,7 @@
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-20",
       "history": [
         {
           "date": "2026-10-29",
@@ -6696,17 +6847,17 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-01",
+          "date": "2026-10-30",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-18",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-13",
+          "date": "2026-11-20",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
@@ -6727,14 +6878,19 @@
       ]
     },
     "71": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-10-28",
+      "lastAnsweredDate": "2026-10-30",
       "history": [
         {
           "date": "2026-10-28",
+          "isCorrect": true,
+          "topic": "Portfolio Construction"
+        },
+        {
+          "date": "2026-10-30",
           "isCorrect": true,
           "topic": "Portfolio Construction"
         }
@@ -6811,11 +6967,11 @@
       ]
     },
     "77": {
-      "attempts": 4,
-      "wrongCount": 1,
+      "attempts": 7,
+      "wrongCount": 3,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-25",
       "history": [
         {
           "date": "2026-10-29",
@@ -6823,17 +6979,32 @@
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-11-01",
+          "date": "2026-10-30",
+          "isCorrect": false,
+          "topic": "Fixed Income"
+        },
+        {
+          "date": "2026-10-30",
+          "isCorrect": false,
+          "topic": "Fixed Income"
+        },
+        {
+          "date": "2026-10-30",
           "isCorrect": true,
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-11-06",
+          "date": "2026-11-19",
           "isCorrect": true,
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-11-13",
+          "date": "2026-11-24",
+          "isCorrect": true,
+          "topic": "Fixed Income"
+        },
+        {
+          "date": "2026-11-25",
           "isCorrect": true,
           "topic": "Fixed Income"
         }
@@ -6868,63 +7039,34 @@
       ]
     },
     "80": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-02",
+      "lastAnsweredDate": "2026-10-30",
       "history": [
         {
           "date": "2026-10-30",
-          "isCorrect": true,
-          "topic": "Financial Statement Analysis"
-        },
-        {
-          "date": "2026-11-02",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
         }
       ]
     },
     "81": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-16",
+      "lastAnsweredDate": "2026-10-29",
       "history": [
         {
           "date": "2026-10-29",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-16",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
       ]
     },
     "82": {
-      "attempts": 2,
-      "wrongCount": 0,
-      "lastIsCorrect": true,
-      "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-08",
-      "history": [
-        {
-          "date": "2026-10-28",
-          "isCorrect": true,
-          "topic": "Equities"
-        },
-        {
-          "date": "2026-11-08",
-          "isCorrect": true,
-          "topic": "Equities"
-        }
-      ]
-    },
-    "83": {
       "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
@@ -6933,6 +7075,30 @@
       "history": [
         {
           "date": "2026-10-28",
+          "isCorrect": true,
+          "topic": "Equities"
+        }
+      ]
+    },
+    "83": {
+      "attempts": 3,
+      "wrongCount": 1,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-11-07",
+      "history": [
+        {
+          "date": "2026-10-28",
+          "isCorrect": true,
+          "topic": "Financial Statement Analysis"
+        },
+        {
+          "date": "2026-11-07",
+          "isCorrect": false,
+          "topic": "Financial Statement Analysis"
+        },
+        {
+          "date": "2026-11-07",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
         }
@@ -6953,19 +7119,14 @@
       ]
     },
     "85": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-06",
+      "lastAnsweredDate": "2026-10-28",
       "history": [
         {
           "date": "2026-10-28",
-          "isCorrect": true,
-          "topic": "Financial Statement Analysis"
-        },
-        {
-          "date": "2026-11-06",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
         }
@@ -7084,25 +7245,30 @@
       ]
     },
     "94": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-03",
+      "lastAnsweredDate": "2026-11-25",
       "history": [
         {
           "date": "2026-11-03",
+          "isCorrect": true,
+          "topic": "Quantitative Methods"
+        },
+        {
+          "date": "2026-11-25",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
       ]
     },
     "95": {
-      "attempts": 6,
-      "wrongCount": 2,
+      "attempts": 4,
+      "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-19",
       "history": [
         {
           "date": "2026-10-31",
@@ -7110,38 +7276,28 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-07",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-08",
-          "isCorrect": false,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-11",
+          "date": "2026-11-09",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-12",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-13",
+          "date": "2026-11-19",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
       ]
     },
     "96": {
-      "attempts": 5,
+      "attempts": 4,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-20",
       "history": [
         {
           "date": "2026-10-31",
@@ -7149,33 +7305,28 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-01",
+          "date": "2026-11-07",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-06",
+          "date": "2026-11-09",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-11",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-13",
+          "date": "2026-11-20",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
       ]
     },
     "97": {
-      "attempts": 5,
+      "attempts": 4,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-19",
       "history": [
         {
           "date": "2026-10-31",
@@ -7188,31 +7339,31 @@
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-08",
+          "date": "2026-11-18",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         },
         {
-          "date": "2026-11-12",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-13",
+          "date": "2026-11-19",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
       ]
     },
     "98": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-10-31",
+      "lastAnsweredDate": "2026-11-24",
       "history": [
         {
           "date": "2026-10-31",
+          "isCorrect": true,
+          "topic": "Quantitative Methods"
+        },
+        {
+          "date": "2026-11-24",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
@@ -7261,14 +7412,19 @@
       ]
     },
     "102": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-10-29",
+      "lastAnsweredDate": "2026-11-24",
       "history": [
         {
           "date": "2026-10-29",
+          "isCorrect": true,
+          "topic": "Quantitative Methods"
+        },
+        {
+          "date": "2026-11-24",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
@@ -7289,33 +7445,33 @@
       ]
     },
     "104": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-15",
+      "lastAnsweredDate": "2026-10-30",
       "history": [
         {
           "date": "2026-10-30",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-11-15",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
       ]
     },
     "105": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-10-29",
+      "lastAnsweredDate": "2026-12-07",
       "history": [
         {
           "date": "2026-10-29",
+          "isCorrect": true,
+          "topic": "Quantitative Methods"
+        },
+        {
+          "date": "2026-12-07",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
@@ -7392,11 +7548,11 @@
       ]
     },
     "111": {
-      "attempts": 4,
+      "attempts": 2,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-07",
       "history": [
         {
           "date": "2026-11-02",
@@ -7404,17 +7560,7 @@
           "topic": "Corporate Finance"
         },
         {
-          "date": "2026-11-05",
-          "isCorrect": true,
-          "topic": "Ethical and Professional Standards"
-        },
-        {
-          "date": "2026-11-11",
-          "isCorrect": true,
-          "topic": "Ethical and Professional Standards"
-        },
-        {
-          "date": "2026-11-13",
+          "date": "2026-11-07",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         }
@@ -7561,19 +7707,14 @@
       ]
     },
     "122": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-14",
+      "lastAnsweredDate": "2026-11-09",
       "history": [
         {
           "date": "2026-11-09",
-          "isCorrect": true,
-          "topic": "Ethical and Professional Standards"
-        },
-        {
-          "date": "2026-11-14",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         }
@@ -7636,11 +7777,11 @@
       ]
     },
     "127": {
-      "attempts": 4,
-      "wrongCount": 2,
-      "lastIsCorrect": true,
-      "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-12-10",
+      "attempts": 7,
+      "wrongCount": 5,
+      "lastIsCorrect": false,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-09",
       "history": [
         {
           "date": "2026-11-13",
@@ -7658,8 +7799,23 @@
           "topic": "Portfolio Construction"
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-11-18",
           "isCorrect": true,
+          "topic": "Portfolio Construction"
+        },
+        {
+          "date": "2026-11-19",
+          "isCorrect": false,
+          "topic": "Portfolio Construction"
+        },
+        {
+          "date": "2026-11-25",
+          "isCorrect": false,
+          "topic": "Portfolio Construction"
+        },
+        {
+          "date": "2026-12-09",
+          "isCorrect": false,
           "topic": "Portfolio Construction"
         }
       ]
@@ -7679,11 +7835,11 @@
       ]
     },
     "129": {
-      "attempts": 8,
-      "wrongCount": 4,
+      "attempts": 3,
+      "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-12-09",
       "history": [
         {
           "date": "2026-11-07",
@@ -7691,37 +7847,12 @@
           "topic": "Portfolio Construction"
         },
         {
-          "date": "2026-11-08",
+          "date": "2026-11-09",
           "isCorrect": true,
           "topic": "Portfolio Construction"
         },
         {
-          "date": "2026-11-13",
-          "isCorrect": false,
-          "topic": "Portfolio Construction"
-        },
-        {
-          "date": "2026-11-14",
-          "isCorrect": false,
-          "topic": "Portfolio Construction"
-        },
-        {
-          "date": "2026-11-15",
-          "isCorrect": true,
-          "topic": "Portfolio Construction"
-        },
-        {
-          "date": "2026-11-16",
-          "isCorrect": false,
-          "topic": "Portfolio Construction"
-        },
-        {
-          "date": "2026-11-18",
-          "isCorrect": true,
-          "topic": "Portfolio Construction"
-        },
-        {
-          "date": "2026-12-10",
+          "date": "2026-12-09",
           "isCorrect": true,
           "topic": "Portfolio Construction"
         }
@@ -7742,11 +7873,11 @@
       ]
     },
     "131": {
-      "attempts": 2,
+      "attempts": 3,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-14",
+      "lastAnsweredDate": "2026-11-18",
       "history": [
         {
           "date": "2026-11-13",
@@ -7755,6 +7886,11 @@
         },
         {
           "date": "2026-11-14",
+          "isCorrect": true,
+          "topic": "Portfolio Construction"
+        },
+        {
+          "date": "2026-11-18",
           "isCorrect": true,
           "topic": "Portfolio Construction"
         }
@@ -7831,11 +7967,11 @@
       ]
     },
     "137": {
-      "attempts": 2,
+      "attempts": 3,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-14",
+      "lastAnsweredDate": "2026-11-19",
       "history": [
         {
           "date": "2026-11-13",
@@ -7846,15 +7982,20 @@
           "date": "2026-11-14",
           "isCorrect": true,
           "topic": "Portfolio Construction"
+        },
+        {
+          "date": "2026-11-19",
+          "isCorrect": true,
+          "topic": "Portfolio Construction"
         }
       ]
     },
     "138": {
-      "attempts": 2,
+      "attempts": 3,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-25",
       "history": [
         {
           "date": "2026-11-12",
@@ -7863,6 +8004,11 @@
         },
         {
           "date": "2026-11-13",
+          "isCorrect": true,
+          "topic": "Portfolio Construction"
+        },
+        {
+          "date": "2026-11-25",
           "isCorrect": true,
           "topic": "Portfolio Construction"
         }
@@ -7985,7 +8131,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-16",
+      "lastAnsweredDate": "2026-12-10",
       "history": [
         {
           "date": "2026-11-08",
@@ -7993,18 +8139,18 @@
           "topic": "Corporate Finance"
         },
         {
-          "date": "2026-11-16",
+          "date": "2026-12-10",
           "isCorrect": true,
           "topic": "Corporate Finance"
         }
       ]
     },
     "148": {
-      "attempts": 3,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-11-25",
       "history": [
         {
           "date": "2026-11-11",
@@ -8012,12 +8158,7 @@
           "topic": "Corporate Finance"
         },
         {
-          "date": "2026-12-08",
-          "isCorrect": true,
-          "topic": "Corporate Finance"
-        },
-        {
-          "date": "2026-12-10",
+          "date": "2026-11-25",
           "isCorrect": true,
           "topic": "Corporate Finance"
         }
@@ -8038,14 +8179,19 @@
       ]
     },
     "150": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-09",
+      "lastAnsweredDate": "2026-12-09",
       "history": [
         {
           "date": "2026-11-09",
+          "isCorrect": true,
+          "topic": "Corporate Finance"
+        },
+        {
+          "date": "2026-12-09",
           "isCorrect": true,
           "topic": "Corporate Finance"
         }
@@ -8080,19 +8226,14 @@
       ]
     },
     "153": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-15",
+      "lastAnsweredDate": "2026-11-11",
       "history": [
         {
           "date": "2026-11-11",
-          "isCorrect": true,
-          "topic": "Corporate Finance"
-        },
-        {
-          "date": "2026-11-15",
           "isCorrect": true,
           "topic": "Corporate Finance"
         }
@@ -8103,7 +8244,7 @@
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-14",
+      "lastAnsweredDate": "2026-11-24",
       "history": [
         {
           "date": "2026-11-09",
@@ -8111,17 +8252,17 @@
           "topic": "Corporate Finance"
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-18",
           "isCorrect": true,
           "topic": "Corporate Finance"
         },
         {
-          "date": "2026-11-13",
+          "date": "2026-11-19",
           "isCorrect": true,
           "topic": "Corporate Finance"
         },
         {
-          "date": "2026-11-14",
+          "date": "2026-11-24",
           "isCorrect": true,
           "topic": "Corporate Finance"
         }
@@ -8146,7 +8287,7 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-11",
+      "lastAnsweredDate": "2026-12-07",
       "history": [
         {
           "date": "2026-11-12",
@@ -8154,7 +8295,7 @@
           "topic": "Corporate Finance"
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-07",
           "isCorrect": true,
           "topic": "Corporate Finance"
         }
@@ -8175,11 +8316,11 @@
       ]
     },
     "158": {
-      "attempts": 3,
+      "attempts": 2,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-13",
+      "lastAnsweredDate": "2026-11-09",
       "history": [
         {
           "date": "2026-11-08",
@@ -8187,12 +8328,7 @@
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-11-11",
-          "isCorrect": true,
-          "topic": "Fixed Income"
-        },
-        {
-          "date": "2026-11-13",
+          "date": "2026-11-09",
           "isCorrect": true,
           "topic": "Fixed Income"
         }
@@ -8401,11 +8537,11 @@
       ]
     },
     "172": {
-      "attempts": 2,
+      "attempts": 3,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-12-09",
       "history": [
         {
           "date": "2026-11-18",
@@ -8413,7 +8549,12 @@
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-11-19",
+          "isCorrect": true,
+          "topic": "Fixed Income"
+        },
+        {
+          "date": "2026-12-09",
           "isCorrect": true,
           "topic": "Fixed Income"
         }
@@ -8424,7 +8565,7 @@
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-11-18",
       "history": [
         {
           "date": "2026-11-16",
@@ -8432,7 +8573,7 @@
           "topic": "Fixed Income"
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-11-18",
           "isCorrect": true,
           "topic": "Fixed Income"
         }
@@ -8748,11 +8889,11 @@
       ]
     },
     "195": {
-      "attempts": 2,
-      "wrongCount": 1,
+      "attempts": 5,
+      "wrongCount": 2,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-15",
+      "lastAnsweredDate": "2026-11-25",
       "history": [
         {
           "date": "2026-11-14",
@@ -8761,6 +8902,21 @@
         },
         {
           "date": "2026-11-15",
+          "isCorrect": true,
+          "topic": "Equities"
+        },
+        {
+          "date": "2026-11-24",
+          "isCorrect": false,
+          "topic": "Equities"
+        },
+        {
+          "date": "2026-11-24",
+          "isCorrect": true,
+          "topic": "Equities"
+        },
+        {
+          "date": "2026-11-25",
           "isCorrect": true,
           "topic": "Equities"
         }
@@ -8837,11 +8993,11 @@
       ]
     },
     "201": {
-      "attempts": 4,
+      "attempts": 5,
       "wrongCount": 2,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-11-25",
       "history": [
         {
           "date": "2026-11-14",
@@ -8859,18 +9015,23 @@
           "topic": "Alternative Investments"
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-11-18",
+          "isCorrect": true,
+          "topic": "Alternative Investments"
+        },
+        {
+          "date": "2026-11-25",
           "isCorrect": true,
           "topic": "Alternative Investments"
         }
       ]
     },
     "202": {
-      "attempts": 3,
+      "attempts": 6,
       "wrongCount": 2,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-16",
+      "lastAnsweredDate": "2026-12-09",
       "history": [
         {
           "date": "2026-11-14",
@@ -8884,6 +9045,21 @@
         },
         {
           "date": "2026-11-16",
+          "isCorrect": true,
+          "topic": "Alternative Investments"
+        },
+        {
+          "date": "2026-11-19",
+          "isCorrect": true,
+          "topic": "Alternative Investments"
+        },
+        {
+          "date": "2026-11-24",
+          "isCorrect": true,
+          "topic": "Alternative Investments"
+        },
+        {
+          "date": "2026-12-09",
           "isCorrect": true,
           "topic": "Alternative Investments"
         }
@@ -9142,7 +9318,7 @@
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-11",
+      "lastAnsweredDate": "2026-12-09",
       "history": [
         {
           "date": "2026-11-15",
@@ -9155,7 +9331,7 @@
           "topic": "Equities"
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-09",
           "isCorrect": true,
           "topic": "Equities"
         }
@@ -9358,7 +9534,7 @@
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-11-19",
       "history": [
         {
           "date": "2026-11-18",
@@ -9366,18 +9542,18 @@
           "topic": "Equities"
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-11-19",
           "isCorrect": true,
           "topic": "Equities"
         }
       ]
     },
     "235": {
-      "attempts": 2,
-      "wrongCount": 1,
+      "attempts": 3,
+      "wrongCount": 2,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-12-09",
       "history": [
         {
           "date": "2026-11-19",
@@ -9385,7 +9561,12 @@
           "topic": "Equities"
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-07",
+          "isCorrect": false,
+          "topic": "Equities"
+        },
+        {
+          "date": "2026-12-09",
           "isCorrect": true,
           "topic": "Equities"
         }
@@ -9434,11 +9615,11 @@
       ]
     },
     "239": {
-      "attempts": 2,
+      "attempts": 3,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-16",
+      "lastAnsweredDate": "2026-11-18",
       "history": [
         {
           "date": "2026-11-15",
@@ -9447,6 +9628,11 @@
         },
         {
           "date": "2026-11-16",
+          "isCorrect": true,
+          "topic": "Economics"
+        },
+        {
+          "date": "2026-11-18",
           "isCorrect": true,
           "topic": "Economics"
         }
@@ -9467,11 +9653,11 @@
       ]
     },
     "241": {
-      "attempts": 3,
-      "wrongCount": 1,
+      "attempts": 8,
+      "wrongCount": 4,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-12-09",
       "history": [
         {
           "date": "2026-11-18",
@@ -9479,12 +9665,37 @@
           "topic": "Economics"
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-11-19",
           "isCorrect": true,
           "topic": "Economics"
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-11-20",
+          "isCorrect": false,
+          "topic": "Economics"
+        },
+        {
+          "date": "2026-11-20",
+          "isCorrect": true,
+          "topic": "Economics"
+        },
+        {
+          "date": "2026-11-24",
+          "isCorrect": false,
+          "topic": "Economics"
+        },
+        {
+          "date": "2026-11-25",
+          "isCorrect": true,
+          "topic": "Economics"
+        },
+        {
+          "date": "2026-12-07",
+          "isCorrect": false,
+          "topic": "Economics"
+        },
+        {
+          "date": "2026-12-09",
           "isCorrect": true,
           "topic": "Economics"
         }
@@ -9673,11 +9884,11 @@
       ]
     },
     "255": {
-      "attempts": 3,
+      "attempts": 2,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-11-18",
       "history": [
         {
           "date": "2026-11-16",
@@ -9685,12 +9896,7 @@
           "topic": "Ethical and Professional Standards"
         },
         {
-          "date": "2026-12-08",
-          "isCorrect": true,
-          "topic": "Ethical and Professional Standards"
-        },
-        {
-          "date": "2026-12-10",
+          "date": "2026-11-18",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         }
@@ -9743,7 +9949,7 @@
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-11-20",
       "history": [
         {
           "date": "2026-11-19",
@@ -9751,7 +9957,7 @@
           "topic": "Ethical and Professional Standards"
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-11-20",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         }
@@ -9786,11 +9992,11 @@
       ]
     },
     "262": {
-      "attempts": 3,
+      "attempts": 2,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-11-18",
       "history": [
         {
           "date": "2026-11-16",
@@ -9798,12 +10004,7 @@
           "topic": "Ethical and Professional Standards"
         },
         {
-          "date": "2026-12-08",
-          "isCorrect": true,
-          "topic": "Ethical and Professional Standards"
-        },
-        {
-          "date": "2026-12-10",
+          "date": "2026-11-18",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         }
@@ -9879,15 +10080,76 @@
         }
       ]
     },
+    "268": {
+      "attempts": 2,
+      "wrongCount": 1,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 0,
+      "lastAnsweredDate": "2026-11-25",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "isCorrect": false,
+          "topic": "Ethical and Professional Standards"
+        },
+        {
+          "date": "2026-11-25",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        }
+      ]
+    },
     "269": {
       "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-11-25",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "isCorrect": true,
+          "topic": "Financial Statement Analysis"
+        }
+      ]
+    },
+    "270": {
+      "attempts": 1,
+      "wrongCount": 1,
+      "lastIsCorrect": false,
+      "lastSelectedIndex": 2,
       "lastAnsweredDate": "2026-12-10",
       "history": [
         {
           "date": "2026-12-10",
+          "isCorrect": false,
+          "topic": "Financial Statement Analysis"
+        }
+      ]
+    },
+    "271": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-11-24",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "isCorrect": true,
+          "topic": "Financial Statement Analysis"
+        }
+      ]
+    },
+    "272": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
         }
@@ -9935,6 +10197,20 @@
         }
       ]
     },
+    "278": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-11-25",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "isCorrect": true,
+          "topic": "Financial Statement Analysis"
+        }
+      ]
+    },
     "279": {
       "attempts": 1,
       "wrongCount": 0,
@@ -9977,12 +10253,45 @@
         }
       ]
     },
-    "289": {
-      "attempts": 3,
+    "283": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "isCorrect": true,
+          "topic": "Financial Statement Analysis"
+        }
+      ]
+    },
+    "284": {
+      "attempts": 2,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "isCorrect": false,
+          "topic": "Financial Statement Analysis"
+        },
+        {
+          "date": "2026-12-07",
+          "isCorrect": true,
+          "topic": "Financial Statement Analysis"
+        }
+      ]
+    },
+    "289": {
+      "attempts": 2,
+      "wrongCount": 1,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-11-19",
       "history": [
         {
           "date": "2026-11-18",
@@ -9990,12 +10299,21 @@
           "topic": "Financial Statement Analysis"
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-11-19",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
-        },
+        }
+      ]
+    },
+    "294": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-11-25",
+      "history": [
         {
-          "date": "2026-12-10",
+          "date": "2026-11-25",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
         }
@@ -10026,6 +10344,123 @@
           "date": "2026-11-18",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
+        }
+      ]
+    },
+    "298": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        }
+      ]
+    },
+    "302": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        }
+      ]
+    },
+    "303": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-11-25",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        }
+      ]
+    },
+    "304": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-11-25",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        }
+      ]
+    },
+    "305": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-11-24",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        }
+      ]
+    },
+    "306": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-11-25",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        }
+      ]
+    },
+    "308": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-11-20",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        }
+      ]
+    },
+    "309": {
+      "attempts": 2,
+      "wrongCount": 1,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "isCorrect": false,
+          "topic": "Ethical and Professional Standards"
+        },
+        {
+          "date": "2026-12-09",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
         }
       ]
     },
@@ -10066,6 +10501,39 @@
       "history": [
         {
           "date": "2026-11-19",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        }
+      ]
+    },
+    "313": {
+      "attempts": 2,
+      "wrongCount": 1,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "isCorrect": false,
+          "topic": "Ethical and Professional Standards"
+        },
+        {
+          "date": "2026-12-07",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        }
+      ]
+    },
+    "315": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         }
@@ -10155,6 +10623,20 @@
         }
       ]
     },
+    "335": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "isCorrect": true,
+          "topic": "Financial Statement Analysis"
+        }
+      ]
+    },
     "337": {
       "attempts": 1,
       "wrongCount": 0,
@@ -10170,11 +10652,11 @@
       ]
     },
     "344": {
-      "attempts": 3,
+      "attempts": 2,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-12-07",
       "history": [
         {
           "date": "2026-11-19",
@@ -10182,50 +10664,35 @@
           "topic": "Financial Statement Analysis"
         },
         {
-          "date": "2026-12-08",
-          "isCorrect": true,
-          "topic": "Financial Statement Analysis"
-        },
-        {
-          "date": "2026-12-10",
+          "date": "2026-12-07",
           "isCorrect": true,
           "topic": "Financial Statement Analysis"
         }
       ]
     },
     "356": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-12-08",
       "history": [
         {
           "date": "2026-12-08",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-12-10",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
       ]
     },
     "357": {
-      "attempts": 2,
+      "attempts": 1,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-12-08",
       "history": [
         {
           "date": "2026-12-08",
-          "isCorrect": true,
-          "topic": "Quantitative Methods"
-        },
-        {
-          "date": "2026-12-10",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
@@ -10236,10 +10703,52 @@
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-11",
+      "lastAnsweredDate": "2026-12-09",
       "history": [
         {
-          "date": "2026-12-11",
+          "date": "2026-12-09",
+          "isCorrect": true,
+          "topic": "Quantitative Methods"
+        }
+      ]
+    },
+    "362": {
+      "attempts": 1,
+      "wrongCount": 1,
+      "lastIsCorrect": false,
+      "lastSelectedIndex": 0,
+      "lastAnsweredDate": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "isCorrect": false,
+          "topic": "Quantitative Methods"
+        }
+      ]
+    },
+    "363": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-10",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "isCorrect": true,
+          "topic": "Quantitative Methods"
+        }
+      ]
+    },
+    "366": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
           "isCorrect": true,
           "topic": "Quantitative Methods"
         }
@@ -10282,6 +10791,25 @@
       "history": [
         {
           "date": "2026-12-11",
+          "isCorrect": true,
+          "topic": "Economics"
+        }
+      ]
+    },
+    "383": {
+      "attempts": 2,
+      "wrongCount": 1,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-09",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "isCorrect": false,
+          "topic": "Economics"
+        },
+        {
+          "date": "2026-12-09",
           "isCorrect": true,
           "topic": "Economics"
         }
@@ -10340,5 +10868,5 @@
     "Economics__1": true,
     "Alternative Investments__2": true
   },
-  "lastUpdated": 1797013138829
+  "lastUpdated": 1796935705708
 }
