@@ -3424,8 +3424,8 @@
       }
     },
     "2026-12-12": {
-      "count": 61,
-      "correct": 38,
+      "count": 62,
+      "correct": 39,
       "answeredIds": [
         298,
         299,
@@ -3433,9 +3433,15 @@
         405,
         371,
         288,
-        329
+        329,
+        149
       ],
       "responses": {
+        "149": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1797084873224
+        },
         "288": {
           "selectedIndex": 0,
           "isCorrect": true,
@@ -4366,8 +4372,8 @@
     "149": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-06",
-      "timestamp": 1793978900849
+      "dateISO": "2026-12-12",
+      "timestamp": 1797084873224
     },
     "150": {
       "selectedIndex": 2,
@@ -8116,14 +8122,19 @@
       ]
     },
     "149": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-06",
+      "lastAnsweredDate": "2026-12-12",
       "history": [
         {
           "date": "2026-11-06",
+          "isCorrect": true,
+          "topic": "Corporate Finance"
+        },
+        {
+          "date": "2026-12-12",
           "isCorrect": true,
           "topic": "Corporate Finance"
         }
@@ -10531,5 +10542,5 @@
     "Alternative Investments__2": true,
     "Quantitative Methods__6": true
   },
-  "lastUpdated": 1797084846991
+  "lastUpdated": 1797084873224
 }
