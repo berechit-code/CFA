@@ -6894,5 +6894,85 @@
     "formula": "$\\alpha = P(\\text{Type I Error}) = P(\\text{Reject } H_0 \\mid H_0 \\text{ true})$",
     "trap": "Always evaluate error definitions relative to H0 being true or false.",
     "image": ""
+  },
+  {
+    "id": 432,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "Independent samples drawn from normally distributed populations exhibit: Sample A (n = 25, mean = 200, SD = 45) and Sample B (n = 18, mean = 185, SD = 60). Assuming equal underlying population variances with pooled variance estimate s_p^2 = 2,678.05, the t-test statistic to test equality of population means is closest to:",
+    "options": [
+      "1.90.",
+      "0.29.",
+      "0.94."
+    ],
+    "correctIndex": 2,
+    "explanation": "For two independent normal samples with unknown but equal variances, compute t = [(X̄_A − X̄_B) − 0] / √(s_p^2 / n_A + s_p^2 / n_B) = (200 − 185) / √(2,678.05 / 25 + 2,678.05 / 18) = 15 / √(107.122 + 148.781) = 15 / 15.997 ≈ 0.938 ≈ 0.94 (with df = 25 + 18 − 2 = 41).",
+    "formula": "$t = \\frac{(\\bar{X}_1 - \\bar{X}_2) - (\\mu_1 - \\mu_2)}{\\sqrt{\\frac{s_p^2}{n_1} + \\frac{s_p^2}{n_2}}} = \\frac{200 - 185}{\\sqrt{\\frac{2,678.05}{25} + \\frac{2,678.05}{18}}} = 0.94$",
+    "trap": "Option A (1.90) divides s_p^2 by total sample size (n1 + n2 = 43) instead of computing s_p^2/n1 + s_p^2/n2; Option B (0.29) divides by the simple average of the two standard deviations.",
+    "image": ""
+  },
+  {
+    "id": 433,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "Samples of size (n1, n2) are drawn from two independent normally distributed populations (X1, X2) with sample means (X̄1, X̄2), sample SDs (s1, s2), and unknown, unequal population variances (σ1^2 ≠ σ2^2). Which is the most appropriate test statistic for equality of the two population means?",
+    "options": [
+      "$t = \\frac{\\bar{d} - \\mu_{d0}}{s_{\\bar{d}}}$",
+      "$t = \\frac{(\\bar{X}_1 - \\bar{X}_2) - (\\mu_1 - \\mu_2)}{\\sqrt{\\frac{s_p^2}{n_1} + \\frac{s_p^2}{n_2}}}$",
+      "$t = \\frac{(\\bar{X}_1 - \\bar{X}_2) - (\\mu_1 - \\mu_2)}{\\sqrt{\\frac{s_1^2}{n_1} + \\frac{s_2^2}{n_2}}}$"
+    ],
+    "correctIndex": 2,
+    "explanation": "When two independent normal populations have unknown and UNEQUAL variances (σ1 ≠ σ2), do not pool the variances; instead use separate sample variances in the denominator: t = [(X̄1 − X̄2) − (μ1 − μ2)] / √(s1^2/n1 + s2^2/n2) with Welch–Satterthwaite degrees of freedom.",
+    "formula": "$t = \\frac{(\\bar{X}_1 - \\bar{X}_2) - (\\mu_1 - \\mu_2)}{\\sqrt{\\frac{s_1^2}{n_1} + \\frac{s_2^2}{n_2}}} \\quad (\\text{Independent, } \\sigma_1^2 \\neq \\sigma_2^2)$",
+    "trap": "You selected B (pooled variance s_p^2)! Pooling variances is ONLY valid when unknown population variances are assumed EQUAL (σ1^2 = σ2^2); when σ1 ≠ σ2, use s1^2/n1 + s2^2/n2.",
+    "image": ""
+  },
+  {
+    "id": 434,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "In hypothesis testing, which of the following best describes a Type II error?",
+    "options": [
+      "Rejecting a true null hypothesis",
+      "Rejecting a false null hypothesis",
+      "Failure to reject a false null hypothesis"
+    ],
+    "correctIndex": 2,
+    "explanation": "A Type II error (probability β) occurs when the null hypothesis is false in reality, yet the test fails to reject it. Rejecting a true null is a Type I error (α), and rejecting a false null is a correct decision (power = 1 − β).",
+    "formula": "Type II Error (β) = Fail to Reject False H0 | Power (1 − β) = Reject False H0",
+    "trap": "Never confuse Type II error with rejecting a false null—rejecting a false null is the exact goal of a high-powered test.",
+    "image": ""
+  },
+  {
+    "id": 435,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "A parametric test is most likely preferred to a non-parametric test when:",
+    "options": [
+      "the population is heavily skewed.",
+      "defined sets of assumptions are given.",
+      "the data are given in ratio or ordinal scale."
+    ],
+    "correctIndex": 1,
+    "explanation": "Parametric tests are preferred when the analyst tests population parameters whose distribution and model validity rest on a clear, satisfied set of assumptions (such as normality or large-sample CLT conditions), yielding higher statistical power than non-parametric tests.",
+    "formula": "Satisfied Distributional Assumptions → Parametric Test (Higher Power) | Heavy Skew / Ordinal Data → Non-Parametric Test",
+    "trap": "You selected A (heavily skewed)! Heavy skewness violates parametric normality assumptions (especially in smaller samples) and favors non-parametric procedures.",
+    "image": ""
+  },
+  {
+    "id": 436,
+    "topic": "Quantitative Methods",
+    "module": "Module 7: Estimation and Hypothesis Testing",
+    "question": "For a sample of 50 observations, in which of the following situations is a nonparametric test least likely to be appropriate? The data:",
+    "options": [
+      "contain outliers.",
+      "are given in ranks.",
+      "come from a population with a lognormal distribution."
+    ],
+    "correctIndex": 2,
+    "explanation": "Non-parametric tests are designed for ranked/ordinal data, severe outliers, or small samples where distributional assumptions fail. With a large sample (n = 50) from a lognormal population (which has finite variance), the Central Limit Theorem applies to the sample mean, so a parametric t- or z-test can be used and a non-parametric test is least needed.",
+    "formula": "Large Sample (n = 50) + Finite Variance (Lognormal) ⇒ CLT Holds ⇒ Parametric Test Preferred",
+    "trap": "You selected B (data given in ranks)! Ranked/ordinal data is one of the textbook reasons *to use* a non-parametric test, whereas a large sample (n = 50) from a lognormal distribution can be handled parametrically via the CLT.",
+    "image": ""
   }
 ]
