@@ -3651,8 +3651,8 @@
       }
     },
     "2026-12-12": {
-      "count": 14,
-      "correct": 12,
+      "count": 15,
+      "correct": 13,
       "answeredIds": [
         307,
         300,
@@ -3667,7 +3667,8 @@
         42,
         162,
         9,
-        385
+        385,
+        127
       ],
       "responses": {
         "9": {
@@ -3679,6 +3680,11 @@
           "selectedIndex": 1,
           "isCorrect": true,
           "timestamp": 1797065650710
+        },
+        "127": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1797065697675
         },
         "149": {
           "selectedIndex": 2,
@@ -4501,10 +4507,10 @@
       "timestamp": 1794080988465
     },
     "127": {
-      "selectedIndex": 2,
-      "isCorrect": false,
-      "dateISO": "2026-12-09",
-      "timestamp": 1796845720224
+      "selectedIndex": 0,
+      "isCorrect": true,
+      "dateISO": "2026-12-12",
+      "timestamp": 1797065697675
     },
     "128": {
       "selectedIndex": 2,
@@ -7909,11 +7915,11 @@
       ]
     },
     "127": {
-      "attempts": 7,
+      "attempts": 8,
       "wrongCount": 5,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-09",
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 0,
+      "lastAnsweredDate": "2026-12-12",
       "history": [
         {
           "date": "2026-11-13",
@@ -7948,6 +7954,11 @@
         {
           "date": "2026-12-09",
           "isCorrect": false,
+          "topic": "Portfolio Construction"
+        },
+        {
+          "date": "2026-12-12",
+          "isCorrect": true,
           "topic": "Portfolio Construction"
         }
       ]
@@ -11114,5 +11125,5 @@
     "Economics__1": true,
     "Alternative Investments__2": true
   },
-  "lastUpdated": 1797065683745
+  "lastUpdated": 1797065697675
 }
