@@ -3582,8 +3582,8 @@
       }
     },
     "2026-12-13": {
-      "count": 9,
-      "correct": 7,
+      "count": 10,
+      "correct": 8,
       "answeredIds": [
         268,
         306,
@@ -3593,7 +3593,8 @@
         336,
         271,
         150,
-        234
+        234,
+        235
       ],
       "responses": {
         "150": {
@@ -3605,6 +3606,11 @@
           "selectedIndex": 2,
           "isCorrect": true,
           "timestamp": 1797193861592
+        },
+        "235": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1797199545319
         },
         "268": {
           "selectedIndex": 1,
@@ -5052,8 +5058,8 @@
     "235": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-12-10",
-      "timestamp": 1796938974674
+      "dateISO": "2026-12-13",
+      "timestamp": 1797199545319
     },
     "236": {
       "selectedIndex": 2,
@@ -9781,11 +9787,11 @@
       ]
     },
     "235": {
-      "attempts": 2,
+      "attempts": 3,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-10",
+      "lastAnsweredDate": "2026-12-13",
       "history": [
         {
           "date": "2026-11-19",
@@ -9794,6 +9800,11 @@
         },
         {
           "date": "2026-12-10",
+          "isCorrect": true,
+          "topic": "Equities"
+        },
+        {
+          "date": "2026-12-13",
           "isCorrect": true,
           "topic": "Equities"
         }
@@ -11076,5 +11087,5 @@
     "Alternative Investments__2": true,
     "Quantitative Methods__6": true
   },
-  "lastUpdated": 1797193861592
+  "lastUpdated": 1797199545319
 }
