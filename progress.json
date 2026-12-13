@@ -3582,14 +3582,15 @@
       }
     },
     "2026-12-13": {
-      "count": 5,
-      "correct": 3,
+      "count": 6,
+      "correct": 4,
       "answeredIds": [
         268,
         306,
         424,
         411,
-        376
+        376,
+        336
       ],
       "responses": {
         "268": {
@@ -3601,6 +3602,11 @@
           "selectedIndex": 2,
           "isCorrect": true,
           "timestamp": 1797193445746
+        },
+        "336": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1797193674911
         },
         "376": {
           "selectedIndex": 0,
@@ -5384,6 +5390,12 @@
       "isCorrect": true,
       "dateISO": "2026-11-18",
       "timestamp": 1795035369636
+    },
+    "336": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-13",
+      "timestamp": 1797193674911
     },
     "337": {
       "selectedIndex": 2,
@@ -10629,6 +10641,20 @@
         }
       ]
     },
+    "336": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-13",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "isCorrect": true,
+          "topic": "Financial Statement Analysis"
+        }
+      ]
+    },
     "337": {
       "attempts": 1,
       "wrongCount": 0,
@@ -11002,5 +11028,5 @@
     "Alternative Investments__2": true,
     "Quantitative Methods__6": true
   },
-  "lastUpdated": 1797193637061
+  "lastUpdated": 1797193674911
 }
