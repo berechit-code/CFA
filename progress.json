@@ -3582,7 +3582,7 @@
       }
     },
     "2026-12-13": {
-      "count": 11,
+      "count": 12,
       "correct": 9,
       "answeredIds": [
         268,
@@ -3595,7 +3595,8 @@
         150,
         234,
         235,
-        42
+        42,
+        166
       ],
       "responses": {
         "42": {
@@ -3607,6 +3608,11 @@
           "selectedIndex": 2,
           "isCorrect": true,
           "timestamp": 1797193698078
+        },
+        "166": {
+          "selectedIndex": 2,
+          "isCorrect": false,
+          "timestamp": 1797199620668
         },
         "234": {
           "selectedIndex": 2,
@@ -4648,10 +4654,10 @@
       "timestamp": 1794563683457
     },
     "166": {
-      "selectedIndex": 0,
-      "isCorrect": true,
-      "dateISO": "2026-11-14",
-      "timestamp": 1794666993624
+      "selectedIndex": 2,
+      "isCorrect": false,
+      "dateISO": "2026-12-13",
+      "timestamp": 1797199620669
     },
     "167": {
       "selectedIndex": 0,
@@ -8722,11 +8728,11 @@
       ]
     },
     "166": {
-      "attempts": 2,
-      "wrongCount": 1,
-      "lastIsCorrect": true,
-      "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-14",
+      "attempts": 3,
+      "wrongCount": 2,
+      "lastIsCorrect": false,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-13",
       "history": [
         {
           "date": "2026-11-13",
@@ -8736,6 +8742,11 @@
         {
           "date": "2026-11-14",
           "isCorrect": true,
+          "topic": "Fixed Income"
+        },
+        {
+          "date": "2026-12-13",
+          "isCorrect": false,
           "topic": "Fixed Income"
         }
       ]
@@ -11098,5 +11109,5 @@
     "Alternative Investments__2": true,
     "Quantitative Methods__6": true
   },
-  "lastUpdated": 1797199589835
+  "lastUpdated": 1797199620669
 }
