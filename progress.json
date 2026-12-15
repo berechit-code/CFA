@@ -3710,8 +3710,8 @@
       }
     },
     "2026-12-15": {
-      "count": 23,
-      "correct": 17,
+      "count": 24,
+      "correct": 18,
       "answeredIds": [
         268,
         302,
@@ -3735,7 +3735,8 @@
         301,
         308,
         343,
-        291
+        291,
+        304
       ],
       "responses": {
         "42": {
@@ -3807,6 +3808,11 @@
           "selectedIndex": 1,
           "isCorrect": true,
           "timestamp": 1797371103209
+        },
+        "304": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1797371336159
         },
         "308": {
           "selectedIndex": 1,
@@ -5590,6 +5596,12 @@
       "isCorrect": true,
       "dateISO": "2026-12-15",
       "timestamp": 1797371103209
+    },
+    "304": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-15",
+      "timestamp": 1797371336159
     },
     "306": {
       "selectedIndex": 2,
@@ -10991,6 +11003,20 @@
         }
       ]
     },
+    "304": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        }
+      ]
+    },
     "306": {
       "attempts": 1,
       "wrongCount": 0,
@@ -11726,5 +11752,5 @@
     "Financial Statement Analysis__1": true,
     "Financial Statement Analysis__3": true
   },
-  "lastUpdated": 1797371320592
+  "lastUpdated": 1797371336159
 }
