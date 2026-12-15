@@ -7198,5 +7198,581 @@
     "formula": "$\\text{Diluted EPS} = \\frac{32,000,000}{4,500,000 + 75,000} = \\$6.99 \\quad (\\text{Bonds excluded: } \\$25.20 > \\$7.11)$",
     "trap": "Always rank and test each potentially dilutive security individually against Basic EPS before combining them—including anti-dilutive bonds inflates Diluted EPS to $7.19.",
     "image": ""
+  },
+  {
+    "id": 451,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Year-end share info: Common stock 250,000 shares ($1 dividend); Preferred Series A 12,000 shares (nonconvertible, cumulative, $4/share dividend); Preferred Series B 30,000 shares (convertible into 2.5 common shares each, $7.50/share dividend); Net income $1,000,000. Diluted EPS is closest to:",
+    "options": [
+      "$2.91.",
+      "$2.93.",
+      "$3.08."
+    ],
+    "correctIndex": 0,
+    "explanation": "Basic EPS = ($1,000,000 − $48,000 − $225,000) / 250,000 = $727,000 / 250,000 = $2.91. Testing Series B conversion: incremental EPS = $225,000 / (30,000 × 2.5) = $225,000 / 75,000 = $3.00 (> $2.91, anti-dilutive → exclude). Thus Diluted EPS = Basic EPS = $2.91.",
+    "formula": "$\\text{Basic EPS} = \\frac{1,000,000 - 48,000 - 225,000}{250,000} = \\$2.91 \\quad (\\text{Series B incremental EPS } \\$3.00 > \\$2.91 \\implies \\text{Anti-Dilutive})$",
+    "trap": "Always subtract cumulative preferred dividends (Series A = $48,000) regardless of conversion of Series B, and exclude anti-dilutive convertibles.",
+    "image": ""
+  },
+  {
+    "id": 452,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Mega Industries data: Net income $100M; Tax rate 25%; WASO 25M common shares; Convertible preferred shares 10M ($1.00/share dividend, each convertible into 0.5 common shares). The net difference between reported basic EPS and diluted EPS is closest to:",
+    "options": [
+      "$0.27.",
+      "$0.37.",
+      "$0.74."
+    ],
+    "correctIndex": 0,
+    "explanation": "Preferred dividends are paid out of after-tax income and are NOT tax-adjusted: Basic EPS = ($100M − $10M) / 25M = $3.60. Diluted EPS = $100M / (25M + 10M × 0.5) = $100M / 30M = $3.33. Net difference = $3.60 − $3.33 = $0.27.",
+    "formula": "$\\text{Basic EPS} - \\text{Diluted EPS} = \\frac{100 - 10}{25} - \\frac{100}{25 + 5} = \\$3.60 - \\$3.33 = \\$0.27$",
+    "trap": "You selected B ($0.37)! Preferred dividends are NOT tax-deductible—never multiply preferred dividends by (1 − t); the tax rate is a distractor here.",
+    "image": ""
+  },
+  {
+    "id": 453,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Fiscal year ended 31 Dec: Net income €3,000,000; Common shares 1 Jan = 3,500,000; Issued 1 April = 1,000,000; Convertible preferred shares = 400,000 (€1.00/share dividend, each convertible into 2 common shares). Reported diluted EPS is closest to:",
+    "options": [
+      "€0.51.",
+      "€0.57.",
+      "€0.59."
+    ],
+    "correctIndex": 2,
+    "explanation": "Time-weighted common shares = 3,500,000 + 1,000,000 × (9/12) = 4,250,000. Basic EPS = (€3,000,000 − €400,000) / 4,250,000 = €0.61. If preferred shares convert (+800,000 shares, €0 preferred dividend): Diluted EPS = €3,000,000 / (4,250,000 + 800,000) = €3,000,000 / 5,050,000 ≈ €0.59.",
+    "formula": "$\\text{Diluted EPS} = \\frac{3,000,000}{[3,500,000 + 1,000,000(9/12)] + 400,000(2)} = \\frac{3,000,000}{5,050,000} = €0.59$",
+    "trap": "You selected B (€0.57)! Never use ending share count (4,500,000)—always time-weight mid-year share issuances (1 April = 9/12 months).",
+    "image": ""
+  },
+  {
+    "id": 454,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Fiscal year ended 31 Dec: Net income €80,000; Common dividends paid €16,000; Preferred dividends paid €10,000; WASO 150,000; Ending common shares 130,000. Basic EPS is closest to:",
+    "options": [
+      "€0.36.",
+      "€0.47.",
+      "€0.54."
+    ],
+    "correctIndex": 1,
+    "explanation": "Basic EPS deducts only preferred dividends (not common dividends) from net income and divides by the weighted average number of common shares outstanding: (€80,000 − €10,000) / 150,000 = €70,000 / 150,000 ≈ €0.47.",
+    "formula": "$\\text{Basic EPS} = \\frac{\\text{Net Income} - \\text{Preferred Dividends}}{\\text{WASO}} = \\frac{€80,000 - €10,000}{150,000} = €0.47$",
+    "trap": "Common dividends (€16,000) are a distribution to common shareholders, never an expense or deduction in EPS.",
+    "image": ""
+  },
+  {
+    "id": 455,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Fiscal year ended 31 Dec: Net income €5,000,000; Common dividends paid €500,000; WASO 2,000,000; Convertible preferred shares 400,000 (€2/share dividend, each convertible into 6 common shares). Reported diluted EPS is closest to:",
+    "options": [
+      "€0.95.",
+      "€1.02.",
+      "€1.14."
+    ],
+    "correctIndex": 2,
+    "explanation": "Basic EPS = (€5,000,000 − €800,000) / 2,000,000 = €2.10. Under the if-converted method, convertible preferred stock eliminates the €800,000 preferred dividend (leaving full €5,000,000 in the numerator; common dividends are never subtracted) and adds 400,000 × 6 = 2,400,000 shares: €5,000,000 / 4,400,000 ≈ €1.14.",
+    "formula": "$\\text{Diluted EPS} = \\frac{€5,000,000}{2,000,000 + (400,000 \\times 6)} = \\frac{€5,000,000}{4,400,000} = €1.14$",
+    "trap": "You selected B (€1.02)! Common dividends (€500,000) are NEVER deducted from Net Income in either Basic or Diluted EPS.",
+    "image": ""
+  },
+  {
+    "id": 456,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Fiscal year ended 31 Dec: Net income $210,000; Common shares 1 Jan = 50,000; Common shares repurchased 1 April = 20,000; 2-for-1 stock split on 1 July. Basic EPS for the year is:",
+    "options": [
+      "$3.00.",
+      "$3.50.",
+      "$4.20."
+    ],
+    "correctIndex": 0,
+    "explanation": "Pre-split weighted average shares = (50,000 × 3/12) + (30,000 × 9/12) = 12,500 + 22,500 = 35,000. Apply the 2-for-1 split retroactively to 1 Jan: 35,000 × 2 = 70,000 shares. Basic EPS = $210,000 / 70,000 = $3.00.",
+    "formula": "$\\text{WASO} = \\left[50,000\\left(\\frac{3}{12}\\right) + 30,000\\left(\\frac{9}{12}\\right)\\right] \\times 2 = 70,000 \\implies \\text{Basic EPS} = \\frac{210,000}{70,000} = \\$3.00$",
+    "trap": "You selected B ($3.50)! Do not use year-end post-split shares (60,000)—weight the pre-split periods first (3 months at 50k + 9 months at 30k), then double the total.",
+    "image": ""
+  },
+  {
+    "id": 457,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Fiscal year ended 31 Dec: Net income $1,200,000; Common shares 1 Jan = 1,000,000; Issued 1 April = 100,000; $2,000,000 of 8% convertible bonds (convertible into 200,000 common shares); tax rate 30%. Diluted EPS is closest to:",
+    "options": [
+      "$1.01.",
+      "$1.03.",
+      "$1.07."
+    ],
+    "correctIndex": 1,
+    "explanation": "WASO = 1,000,000 × (3/12) + 1,100,000 × (9/12) = 1,075,000 (Basic EPS = $1.12). Bond incremental EPS = [$2,000,000 × 8% × (1 − 0.30)] / 200,000 = $112,000 / 200,000 = $0.56 (< $1.12, dilutive). Diluted EPS = ($1,200,000 + $112,000) / (1,075,000 + 200,000) = $1,312,000 / 1,275,000 ≈ $1.03.",
+    "formula": "$\\text{Diluted EPS} = \\frac{1,200,000 + 2,000,000(0.08)(1 - 0.30)}{1,075,000 + 200,000} = \\frac{1,312,000}{1,275,000} = \\$1.03$",
+    "trap": "Remember both adjustments for dilutive convertible debt: add back AFTER-TAX interest ($112,000, not pre-tax $160,000) and use time-weighted WASO (1,075,000).",
+    "image": ""
+  },
+  {
+    "id": 458,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Common-size income statements (% of revenue): Company X (COGS 65%, Admin 20%, R&D 0%, Adv 5%, Op Profit 10%); Company Y (COGS 50%, Admin 20%, R&D 5%, Adv 15%, Op Profit 10%); Company Z (COGS 30%, Admin 20%, R&D 30%, Adv 10%, Op Profit 10%). Which company most likely has a technically superior product?",
+    "options": [
+      "Company X",
+      "Company Y",
+      "Company Z"
+    ],
+    "correctIndex": 2,
+    "explanation": "Company Z invests heavily in R&D (30% of revenue vs. 0% and 5%) and commands a 70% gross margin (COGS of only 30%), signaling product differentiation and technical superiority.",
+    "formula": "High R&D % + High Gross Margin (100% − COGS %) ⇒ Product Differentiation & Technical Superiority",
+    "trap": "Equal operating margins (10%) can mask completely different cost structures and competitive strategies.",
+    "image": ""
+  },
+  {
+    "id": 459,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Oceanaqua Apparel (OA) common-size income statement (2013 → 2014 → 2015): Cost of Sales 59.5% → 62.5% → 64.3%; Gross Profit 40.5% → 37.5% → 35.7% (Industry Gross Margin: 40.7% → 39.1% → 38.4%); EBT 8.1% → 9.2% → 9.9%; Taxes 1.9% → 2.0% → 2.0%; Net Income 6.2% → 7.2% → 7.9% (Industry Net Margin: 6.1% → 6.8% → 7.1%). Which statement is most accurate?",
+    "options": [
+      "OA's effective tax rate has been holding steady at approximately 2%.",
+      "OA's revenues per dollar of sales costs are falling over the time period.",
+      "OA's profit margins indicate performance superior to the industry average."
+    ],
+    "correctIndex": 1,
+    "explanation": "OA's Cost of Sales rose from 59.5% to 64.3% of revenue, compressing its gross profit margin from 40.5% to 35.7%—meaning OA generates fewer dollars of revenue per dollar of cost of sales (and trails industry gross margin in all three years).",
+    "formula": "$\\text{Effective Tax Rate} = \\frac{\\text{Tax Expense}}{\\text{EBT}} \\quad (\\text{NOT } \\frac{\\text{Tax Expense}}{\\text{Revenue}})$",
+    "trap": "You selected A (2% effective tax rate)! On a common-size income statement, 2.0% is Taxes / Revenue; the effective tax rate is Taxes / EBT (2.0% / 9.9% = 20.2% in 2015).",
+    "image": ""
+  },
+  {
+    "id": 460,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Data ($M) for two peers: Company X (Sales 11.2, COGS 5.7, Admin 1.9, Interest 0.3, R&D 1.5) and Company Y (Sales 14.5, COGS 7.7, Admin 2.2, Interest 0.7, R&D 1.7). Which statement is most appropriate? Better margin performance will be reported by:",
+    "options": [
+      "Company Y at both the gross margin and operating margin levels.",
+      "Company Y at the gross margin level and Company X at the operating margin level.",
+      "Company X at the gross margin level and Company Y at the operating margin level."
+    ],
+    "correctIndex": 2,
+    "explanation": "Company X: Gross Margin = (11.2 − 5.7)/11.2 = 49.1% vs. Company Y: (14.5 − 7.7)/14.5 = 46.9% (X higher). Excluding interest expense, Operating Margin for X = (11.2 − 5.7 − 1.9 − 1.5)/11.2 = 2.1/11.2 = 18.8% vs. Company Y = (14.5 − 7.7 − 2.2 − 1.7)/14.5 = 2.9/14.5 = 20.0% (Y higher).",
+    "formula": "$\\text{Gross Margin} = \\frac{\\text{Sales} - \\text{COGS}}{\\text{Sales}} \\quad | \\quad \\text{Operating Margin} = \\frac{\\text{EBIT}}{\\text{Sales}} \\text{ (Exclude Interest)}$",
+    "trap": "You selected A! Always convert raw dollar figures to percentages of Sales (common-size) before comparing margins across firms of different sizes, and exclude interest expense from operating income.",
+    "image": ""
+  },
+  {
+    "id": 461,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Pinkerly Inc. (2018): Net income USD30M; Depreciation USD7M; Accounts receivable increased from USD15M to USD30M (+USD15M); Inventory decreased from USD16M to USD13M (−USD3M); Accounts payable increased from USD10M to USD20M (+USD10M). What are the total net adjustments to net income to derive operating cash flow?",
+    "options": [
+      "Add USD5 million",
+      "Add USD21 million",
+      "Subtract USD9 million"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under the indirect method: add non-cash depreciation (+USD7M), add the decrease in inventory (+USD3M), add the increase in accounts payable (+USD10M), and subtract the increase in accounts receivable (−USD15M). Net adjustments = +7 + 3 + 10 − 15 = +USD5 million.",
+    "formula": "$\\text{Net Adjustments} = +\\text{Depr } (7) + \\Delta\\text{Inv } (3) + \\Delta\\text{AP } (10) - \\Delta\\text{AR } (15) = +\\text{USD } 5\\text{M}$",
+    "trap": "You selected B (+USD21M)! Operating asset increases (AR +15M) are *uses* of cash (subtracted), whereas operating asset decreases (Inventory −3M) and operating liability increases (AP +10M) are *sources* of cash (added).",
+    "image": ""
+  },
+  {
+    "id": 462,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "When computing net cash flow from operating activities using the indirect method, an addition to net income is most likely to occur when there is a:",
+    "options": [
+      "gain on the sale of an asset.",
+      "loss on the retirement of debt.",
+      "decrease in a deferred tax liability."
+    ],
+    "correctIndex": 1,
+    "explanation": "Non-operating losses (such as a loss on debt retirement or asset sale) reduced net income without consuming operating cash, so they are added back to net income. Gains on asset sales and decreases in deferred tax liabilities are subtracted from net income.",
+    "formula": "Indirect CFO Adjustments: Add Non-Operating Losses (Debt Retirement / Asset Sale) | Subtract Non-Operating Gains & DTL Decreases",
+    "trap": "You selected A (gain on sale of an asset)! Gains inflated net income and belong to investing cash proceeds—so gains are *subtracted*, while losses are *added back*.",
+    "image": ""
+  },
+  {
+    "id": 463,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "2018 financial data (USD millions): Retained earnings rose from 120 to 145; Accounts receivable rose from 38 to 43; Inventory rose from 45 to 48; Accounts payable fell from 36 to 29; Cash dividends paid = 10 (financing); Depreciation = 25. Operating cash flow (USD millions) was closest to:",
+    "options": [
+      "25.",
+      "45.",
+      "75."
+    ],
+    "correctIndex": 1,
+    "explanation": "First recover Net Income = ΔRetained Earnings + Dividends = (145 − 120) + 10 = USD35M. Then adjust for non-cash items and working capital: CFO = 35 + 25 (Depreciation) − 5 (ΔAR) − 3 (ΔInventory) − 7 (ΔAP) = USD45 million.",
+    "formula": "$\\text{NI} = \\Delta\\text{RE} + \\text{Div} = 25 + 10 = 35 \\implies \\text{CFO} = 35 + 25 - 5 - 3 - 7 = \\text{USD } 45\\text{M}$",
+    "trap": "Do not forget to add back dividends paid (USD10M) to the change in retained earnings (USD25M) to obtain Net Income (USD35M).",
+    "image": ""
+  },
+  {
+    "id": 464,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Star Inc. (2018): Net income USD20M; Depreciation USD2M; Accounts receivable fell from USD25M to USD22M (−USD3M); Inventory rose from USD10M to USD14M (+USD4M); Accounts payable rose from USD8M to USD13M (+USD5M). What are the total net adjustments to net income to derive operating cash flow?",
+    "options": [
+      "Add USD2 million",
+      "Add USD6 million",
+      "Subtract USD6 million."
+    ],
+    "correctIndex": 1,
+    "explanation": "Adjustments to net income: add depreciation (+USD2M), add decrease in accounts receivable (+USD3M), add increase in accounts payable (+USD5M), and subtract increase in inventory (−USD4M). Net adjustments = +2 + 3 + 5 − 4 = +USD6 million.",
+    "formula": "$\\text{Net Adjustments} = +2\\text{ (Depr)} + 3\\text{ (AR decr)} + 5\\text{ (AP incr)} - 4\\text{ (Inv incr)} = +\\text{USD } 6\\text{M}$",
+    "trap": "A decrease in an operating asset (AR −3M) frees up cash (+3M), while an increase in an operating asset (Inventory +4M) ties up cash (−4M).",
+    "image": ""
+  },
+  {
+    "id": 465,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "In 2018 (US GAAP), a company made cash payments of USD6M for salaries, USD2M for interest, and USD4M for taxes. From 2017 to 2018: Revenue = USD37M (2018); COGS = USD16M (2018); Inventory rose from 36 to 40 (+4); Accounts receivable fell from 22 to 19 (−3); Accounts payable fell from 14 to 12 (−2). Operating cash flow for 2018 is closest to:",
+    "options": [
+      "USD6 million.",
+      "USD10 million.",
+      "USD14 million."
+    ],
+    "correctIndex": 0,
+    "explanation": "Direct method CFO: Cash received from customers = 37 + 3 (AR decrease) = USD40M. Cash paid to suppliers = 16 + 4 (Inventory increase) + 2 (AP decrease) = USD22M. Subtracting salaries (6), interest (2), and taxes (4): CFO = 40 − 22 − 6 − 2 − 4 = USD6 million.",
+    "formula": "$\\text{CFO} = (37 + 3) - (16 + 4 + 2) - 6 - 2 - 4 = 40 - 22 - 12 = \\text{USD } 6\\text{M}$",
+    "trap": "You selected B (USD10M)! Under US GAAP, cash paid for *interest* (USD2M) and *income taxes* (USD4M) are mandatory operating cash outflows—do not omit taxes (USD4M).",
+    "image": ""
+  },
+  {
+    "id": 466,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Green Glory Corp. reported COGS of USD80 million. Total assets increased by USD55 million (including a USD5 million increase in inventory), and total liabilities increased by USD45 million (including a USD2 million increase in accounts payable). Cash paid to suppliers is closest to:",
+    "options": [
+      "USD73 million.",
+      "USD77 million.",
+      "USD83 million."
+    ],
+    "correctIndex": 2,
+    "explanation": "Purchases = COGS + Increase in inventory = USD80M + USD5M = USD85M. Cash paid to suppliers = Purchases − Increase in accounts payable = USD85M − USD2M = USD83 million.",
+    "formula": "$\\text{Cash Paid to Suppliers} = \\text{COGS} + \\Delta\\text{Inventory} - \\Delta\\text{AP} = 80 + 5 - 2 = \\text{USD } 83\\text{M}$",
+    "trap": "You selected B (USD77M = 80 − 5 + 2)! You reversed both signs: an *increase* in inventory requires *more* purchases (+5), and an *increase* in AP means *less* cash paid (−2).",
+    "image": ""
+  },
+  {
+    "id": 467,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Purple Fleur S.A. reported COGS of USD75 million. Inventory declined by USD6 million and accounts payable increased by USD2 million. Cash paid to suppliers is closest to:",
+    "options": [
+      "USD67 million.",
+      "USD79 million.",
+      "USD83 million."
+    ],
+    "correctIndex": 0,
+    "explanation": "Purchases = COGS − Decrease in inventory = USD75M − USD6M = USD69M. Cash paid to suppliers = Purchases − Increase in accounts payable = USD69M − USD2M = USD67 million.",
+    "formula": "$\\text{Cash Paid to Suppliers} = \\text{COGS} - \\text{Decr. Inventory} - \\text{Incr. AP} = 75 - 6 - 2 = \\text{USD } 67\\text{M}$",
+    "trap": "Both drawing down inventory and stretching accounts payable reduce cash outflows to suppliers.",
+    "image": ""
+  },
+  {
+    "id": 468,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "White Flag reported salaries expense of USD20 million. Beginning salaries payable was USD3 million, and ending salaries payable was USD1 million. How much cash did the company pay in salaries?",
+    "options": [
+      "USD18 million",
+      "USD21 million",
+      "USD22 million"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cash paid for salaries = Salaries expense + Decrease in salaries payable = USD20M + (USD3M − USD1M) = USD22 million.",
+    "formula": "$\\text{Cash Paid for Salaries} = \\text{Salaries Expense} + \\text{Beg. Payable} - \\text{End. Payable} = 20 + 3 - 1 = \\text{USD } 22\\text{M}$",
+    "trap": "When an accrued liability decreases over the period, the firm paid off prior-period obligations in addition to current-period expense.",
+    "image": ""
+  },
+  {
+    "id": 469,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "2018 financial data (USD millions): Net sales 254.6; COGS 175.9; Accounts receivable fell from 73.2 to 68.3 (−4.9); Inventory rose from 39.0 to 47.8 (+8.8); Accounts payable rose from 20.3 to 22.9 (+2.6). In the direct format, cash received from customers and cash paid to suppliers are closest to:",
+    "options": [
+      "249.7 and 169.7",
+      "259.5 and 174.5",
+      "259.5 and 182.1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cash received from customers = Net sales + Decrease in AR = 254.6 + (73.2 − 68.3) = 259.5. Cash paid to suppliers = COGS + Increase in Inventory − Increase in AP = 175.9 + (47.8 − 39.0) − (22.9 − 20.3) = 175.9 + 8.8 − 2.6 = 182.1.",
+    "formula": "$\\text{Cash Rec.} = 254.6 + 4.9 = 259.5 \\quad | \\quad \\text{Cash Paid} = 175.9 + 8.8 - 2.6 = 182.1$",
+    "trap": "You selected B (259.5 and 174.5)! For cash paid to suppliers, an *increase* in inventory adds to COGS (+8.8) and an *increase* in AP subtracts (−2.6).",
+    "image": ""
+  },
+  {
+    "id": 470,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Golden Cumulus Corp. reported interest expense of USD19 million and tax expense of USD6 million. Interest payable increased by USD3 million, and taxes payable decreased by USD4 million. How much cash did the company pay for interest and taxes?",
+    "options": [
+      "USD22 million for interest and USD10 million for taxes",
+      "USD16 million for interest and USD2 million for taxes",
+      "USD16 million for interest and USD10 million for taxes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cash paid for interest = Interest expense − Increase in interest payable = USD19M − USD3M = USD16M. Cash paid for taxes = Tax expense + Decrease in taxes payable = USD6M + USD4M = USD10M.",
+    "formula": "$\\text{Interest Paid} = 19 - 3 = \\text{USD } 16\\text{M} \\quad | \\quad \\text{Taxes Paid} = 6 + 4 = \\text{USD } 10\\text{M}$",
+    "trap": "Liability increase reduces cash outflow relative to expense; liability decrease increases cash outflow relative to expense.",
+    "image": ""
+  },
+  {
+    "id": 471,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Sweetfall Inc. data: Revenue USD56,800; COGS USD27,264; Decrease in accounts receivable USD1,324; Decrease in inventory USD501; Increase in prepaid expense USD6; Increase in accounts payable USD1,063. Cash paid to suppliers is:",
+    "options": [
+      "USD25,700.",
+      "USD26,702.",
+      "USD27,826."
+    ],
+    "correctIndex": 0,
+    "explanation": "Cash paid to suppliers = COGS − Decrease in inventory − Increase in accounts payable = USD27,264 − USD501 − USD1,063 = USD25,700.",
+    "formula": "$\\text{Cash Paid to Suppliers} = 27,264 - 501 - 1,063 = \\text{USD } 25,700$",
+    "trap": "Prepaid expenses relate to other operating expenses (not inventory/COGS), so ignore prepaid expense changes when computing cash paid to suppliers.",
+    "image": ""
+  },
+  {
+    "id": 472,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Comparative data ($ thousands) for FY2013 vs. FY2012: 2013 Sales revenue = $100,000; Accounts receivable rose from $13,500 (2012) to $25,000 (2013); Cash fell from $25,000 to $21,122. Cash collected from customers in 2013 is closest to:",
+    "options": [
+      "$88,500.",
+      "$96,100.",
+      "$111,500."
+    ],
+    "correctIndex": 0,
+    "explanation": "Accounts receivable increased by $25,000 − $13,500 = $11,500, meaning $11,500 of 2013 credit sales remained uncollected at year-end. Cash collected from customers = $100,000 − $11,500 = $88,500 (in thousands).",
+    "formula": "$\\text{Cash Collected} = \\text{Sales} - \\Delta\\text{AR} = 100,000 - (25,000 - 13,500) = \\$88,500\\text{ thousand}$",
+    "trap": "You selected B ($96,100)! Never use the balance sheet change in Cash to compute cash collected from customers—use Sales minus the change in Accounts Receivable.",
+    "image": ""
+  },
+  {
+    "id": 473,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Annual data (£ millions): Beginning interest payable = 90.4; Cash paid for interest = 103.3; Ending interest payable = 84.5. Interest expense (in £ millions) for the year is closest to:",
+    "options": [
+      "£71.6.",
+      "£97.4.",
+      "£109.2."
+    ],
+    "correctIndex": 1,
+    "explanation": "Using the T-account identity: Beginning payable + Interest expense − Cash paid = Ending payable ⇒ 90.4 + Interest expense − 103.3 = 84.5 ⇒ Interest expense = 84.5 + 103.3 − 90.4 = £97.4 million.",
+    "formula": "$\\text{Interest Expense} = \\text{Cash Paid} + \\Delta\\text{Interest Payable} = 103.3 + (84.5 - 90.4) = £97.4\\text{M}$",
+    "trap": "You selected C (£109.2)! Because interest payable *decreased* by £5.9M (from 90.4 to 84.5), cash paid (£103.3M) exceeded interest expense (£97.4M).",
+    "image": ""
+  },
+  {
+    "id": 474,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Financial data (€ thousands): Current year COGS = 600; Inventory fell from 600 (prior) to 500 (current); Accounts payable fell from 400 (prior) to 200 (current); Accounts receivable fell from 900 to 400. Cash paid to suppliers (in € thousands) is closest to:",
+    "options": [
+      "€300.",
+      "€700.",
+      "€900."
+    ],
+    "correctIndex": 1,
+    "explanation": "Purchases = COGS − Decrease in inventory = 600 − (600 − 500) = €500k. Cash paid to suppliers = Purchases + Decrease in accounts payable = 500 + (400 − 200) = €700 thousand.",
+    "formula": "$\\text{Cash Paid to Suppliers} = 600 - 100 + 200 = €700\\text{ thousand}$",
+    "trap": "You selected C (€900)! Inventory *decreased* by €100k (reducing purchases below COGS), while AP *decreased* by €200k (increasing cash paid above purchases).",
+    "image": ""
+  },
+  {
+    "id": 475,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Financial data (£ millions): Year 2 Revenues = 2,100; Accounts receivable rose from 200 (Year 1) to 230 (Year 2); Cash rose from 50 to 70. Cash received from customers (in £ millions) in Year 2 is:",
+    "options": [
+      "2,070.",
+      "2,120.",
+      "2,130."
+    ],
+    "correctIndex": 0,
+    "explanation": "Cash received from customers = Revenues − Increase in accounts receivable = 2,100 − (230 − 200) = £2,070 million.",
+    "formula": "$\\text{Cash Received from Customers} = \\text{Revenues} - \\Delta\\text{AR} = 2,100 - 30 = £2,070\\text{M}$",
+    "trap": "Ignore the change in Cash when calculating individual direct-method operating cash flow lines.",
+    "image": ""
+  },
+  {
+    "id": 476,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "From Year 1 to Year 2, Accounts receivable rose from £1M to £3M (+£2M) and Accounts payable fell from £5M to £2M (−£3M). Based only on this information, if Year 2 net income is £3M and Year 1 ending cash is £10M, the Year 2 ending cash balance is:",
+    "options": [
+      "£8 million.",
+      "£12 million.",
+      "£18 million."
+    ],
+    "correctIndex": 0,
+    "explanation": "Net cash flow = Net income − Increase in AR − Decrease in AP = £3M − £2M − £3M = −£2M. Ending cash = £10M − £2M = £8 million.",
+    "formula": "$\\text{Ending Cash} = \\text{Beg. Cash} + \\text{NI} - \\Delta\\text{AR} + \\Delta\\text{AP} = 10 + 3 - 2 - 3 = £8\\text{M}$",
+    "trap": "You selected B (£12M)! An increase in AR (+£2M) is a *use* of cash (subtract £2M, do not add it).",
+    "image": ""
+  },
+  {
+    "id": 477,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Which of the following is most likely added back to net income when preparing a cash flow statement under the indirect method?",
+    "options": [
+      "Gain on sale of assets",
+      "Amortization of bond discount",
+      "Decrease in deferred tax liability"
+    ],
+    "correctIndex": 1,
+    "explanation": "Amortization of a bond discount increases reported interest expense above the cash coupon paid without any cash outflow—so it is a non-cash expense added back to net income under the indirect method.",
+    "formula": "Bond Discount Amortization ⇒ Interest Expense > Coupon Paid ⇒ Add Back to Net Income",
+    "trap": "Conversely, amortization of a bond *premium* reduces interest expense below the cash coupon paid and is *subtracted* from net income.",
+    "image": ""
+  },
+  {
+    "id": 478,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Company data ($ thousands): Net income = 10,000; Gain on debt retirement = 500; Decrease in working capital = 2,000. Cash flow from operating activities (in $ thousands) is:",
+    "options": [
+      "8,500.",
+      "11,500.",
+      "12,500."
+    ],
+    "correctIndex": 1,
+    "explanation": "A decrease in net working capital (operating assets minus operating liabilities) is a net source of cash (+2,000), while a non-operating gain on debt retirement is deducted (−500): CFO = 10,000 + 2,000 − 500 = $11,500 thousand.",
+    "formula": "$\\text{CFO} = \\text{NI} - \\Delta\\text{Working Capital} - \\text{Non-Operating Gains} = 10,000 + 2,000 - 500 = \\$11,500\\text{k}$",
+    "trap": "You selected A (8,500)! A *decrease* in net working capital releases cash (+2,000), whereas a *gain* on debt retirement must be subtracted (−500).",
+    "image": ""
+  },
+  {
+    "id": 479,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Company data (€ thousands): Net income = 143; Gain on sale of equipment = 20; Decrease in accounts receivable = 38. Cash flow from operating activities (in € thousands) is:",
+    "options": [
+      "85.",
+      "161.",
+      "201."
+    ],
+    "correctIndex": 1,
+    "explanation": "Subtract the non-operating gain on sale of equipment (−20) and add the decrease in accounts receivable (+38): CFO = 143 − 20 + 38 = €161 thousand.",
+    "formula": "$\\text{CFO} = 143 - 20 + 38 = €161\\text{ thousand}$",
+    "trap": "Gains on equipment disposal are removed from CFO (proceeds appear in CFI), and AR collections add to CFO.",
+    "image": ""
+  },
+  {
+    "id": 480,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Indirect cash flow & income statement data ($ millions): COGS = 12,831; Operating cash flow working capital lines show Change in inventory = (792) [a decrease in inventory, source of cash] and Change in accounts payable = 295 [an increase in AP, source of cash]. Under the direct method, cash paid to suppliers (in $ millions) is closest to:",
+    "options": [
+      "11,744.",
+      "12,334.",
+      "12,536."
+    ],
+    "correctIndex": 0,
+    "explanation": "On the indirect statement, positive signs (+792 from inventory decrease and +295 from AP increase; note the table label '(792)' vs. CFO total 2,520 + 1,178 + 62 + 295 + 792 − ... = 4,723 confirms inventory decreased by 792) both represent cash inflows/savings: Cash paid to suppliers = 12,831 − 792 − 295 = $11,744 million.",
+    "formula": "$\\text{Cash Paid to Suppliers} = 12,831 - 792 - 295 = \\$11,744\\text{M}$",
+    "trap": "Always cross-check the sign of working capital lines against the reported Operating Cash Flow total when converting an indirect statement to the direct method.",
+    "image": ""
+  },
+  {
+    "id": 481,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "2016 data ($ millions): Revenue = 26,430; Accounts receivable rose from 1,072 (2015) to 1,134 (2016). Under the direct method, cash received from customers (in $ millions) is closest to:",
+    "options": [
+      "25,296.",
+      "26,368.",
+      "26,492."
+    ],
+    "correctIndex": 1,
+    "explanation": "Accounts receivable increased by 1,134 − 1,072 = $62M. Cash received from customers = Revenue − Increase in AR = 26,430 − 62 = $26,368 million.",
+    "formula": "$\\text{Cash Received from Customers} = 26,430 - (1,134 - 1,072) = \\$26,368\\text{M}$",
+    "trap": "You selected A (25,296 = 26,430 − 1,134)! Always subtract the *change* in AR (Ending − Beginning = 62), never the entire ending AR balance (1,134).",
+    "image": ""
+  },
+  {
+    "id": 482,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Retailer data ($ thousands): COGS = 9,283; Rent expense = 1,275; Indirect CFO lines show Increase in inventory = 511, Decrease in prepaid expenses = (37), Decrease in accounts payable = (190). When converting to the direct method, 'Cash paid to suppliers' (in $ thousands) is closest to:",
+    "options": [
+      "8,582.",
+      "9,984.",
+      "11,222."
+    ],
+    "correctIndex": 1,
+    "explanation": "Cash paid to suppliers = COGS + Increase in inventory + Decrease in accounts payable = 9,283 + 511 + 190 = $9,984 thousand. Rent expense and prepaid expenses are excluded from supplier inventory payments.",
+    "formula": "$\\text{Cash Paid to Suppliers} = 9,283 + 511 + 190 = \\$9,984\\text{ thousand}$",
+    "trap": "Exclude rent and prepaid operating expenses when isolating cash paid to inventory suppliers.",
+    "image": ""
+  },
+  {
+    "id": 483,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "A company's cash flow statement reports: Operating activities — Cash received from customers £55,000k; Investing activities — Interest and dividends received £10,000k; Financing activities — Net repayment of revolving credit loan £12,000k. Which accounting standard and format did the company most likely use?",
+    "options": [
+      "IFRS, direct format",
+      "IFRS, indirect format",
+      "Either IFRS or US GAAP, direct format"
+    ],
+    "correctIndex": 0,
+    "explanation": "Showing gross operating cash receipts ('Cash received from customers') identifies the direct format. Classifying interest and dividends received under Investing activities is permitted under IFRS (operating or investing), whereas US GAAP mandates Operating classification.",
+    "formula": "Interest & Dividends Received in CFI ⇒ IFRS (US GAAP Requires CFO) | Gross Cash Lines ⇒ Direct Method",
+    "trap": "Under US GAAP, interest and dividends received MUST be classified in Operating cash flows—only IFRS allows Investing classification.",
+    "image": ""
+  },
+  {
+    "id": 484,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "Under IFRS, dividends received are least likely classified as which type of cash flow on the cash flow statement?",
+    "options": [
+      "Financing",
+      "Operating",
+      "Investing"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under IFRS, dividends received may be classified as either Operating or Investing cash flows (consistent with return on investment), but never as Financing cash flows (dividends *paid* may be Operating or Financing under IFRS).",
+    "formula": "IFRS Classification: Dividends Received = Operating or Investing | Dividends Paid = Operating or Financing",
+    "trap": "You selected B (Operating)! Do not confuse dividends *received* (Operating or Investing) with dividends *paid* (Operating or Financing).",
+    "image": ""
+  },
+  {
+    "id": 485,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "A company using IFRS reports its interest payments on long-term debt as a financing activity. If the company reported under US GAAP, the most likely effect would be a:",
+    "options": [
+      "higher cash flow from operations.",
+      "lower cash flow from investing activities.",
+      "higher cash flow from financing activities."
+    ],
+    "correctIndex": 2,
+    "explanation": "Under IFRS, interest paid can be reported in CFF (reducing CFF). Under US GAAP, interest paid must be reported as an operating outflow (CFO), removing the outflow from CFF—so CFF is higher and CFO is lower by the same amount.",
+    "formula": "Interest Paid: IFRS (CFO or CFF) → US GAAP (Mandatory CFO) ⇒ CFO ↓, CFF ↑",
+    "trap": "You selected A (higher CFO)! Moving an outflow (interest paid) *out* of CFF and *into* CFO reduces CFO and increases CFF.",
+    "image": ""
+  },
+  {
+    "id": 486,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 4: Analyzing Statements of Cash Flows I",
+    "question": "When a firm can choose where in the cash flow statement to classify interest received, which of the following choices is the most appropriate?",
+    "options": [
+      "As an operating activity under IFRS",
+      "As a financing activity under IFRS",
+      "As an investing activity under US GAAP"
+    ],
+    "correctIndex": 0,
+    "explanation": "IFRS gives firms the choice to classify interest received as either an Operating or Investing activity (never Financing), whereas US GAAP offers no choice and mandates Operating classification.",
+    "formula": "Interest Received: IFRS = Operating or Investing (Choice) | US GAAP = Operating Only (No Choice)",
+    "trap": "You selected B (Financing under IFRS)! Interest *received* is never a financing cash flow under either IFRS or US GAAP.",
+    "image": ""
   }
 ]
