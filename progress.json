@@ -3710,8 +3710,8 @@
       }
     },
     "2026-12-15": {
-      "count": 24,
-      "correct": 18,
+      "count": 25,
+      "correct": 19,
       "answeredIds": [
         268,
         302,
@@ -3736,7 +3736,8 @@
         308,
         343,
         291,
-        304
+        304,
+        458
       ],
       "responses": {
         "42": {
@@ -3858,6 +3859,11 @@
           "selectedIndex": 1,
           "isCorrect": false,
           "timestamp": 1797371065592
+        },
+        "458": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1797371361175
         }
       }
     },
@@ -5878,6 +5884,12 @@
       "isCorrect": false,
       "dateISO": "2026-12-15",
       "timestamp": 1797371065592
+    },
+    "458": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-15",
+      "timestamp": 1797371361175
     }
   },
   "questionStats": {
@@ -11695,6 +11707,20 @@
           "topic": "Quantitative Methods"
         }
       ]
+    },
+    "458": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-15",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "isCorrect": true,
+          "topic": "Financial Statement Analysis"
+        }
+      ]
     }
   },
   "questionEdits": {
@@ -11752,5 +11778,5 @@
     "Financial Statement Analysis__1": true,
     "Financial Statement Analysis__3": true
   },
-  "lastUpdated": 1797371336159
+  "lastUpdated": 1797371361175
 }
