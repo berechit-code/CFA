@@ -6974,5 +6974,229 @@
     "formula": "Large Sample (n = 50) + Finite Variance (Lognormal) ⇒ CLT Holds ⇒ Parametric Test Preferred",
     "trap": "You selected B (data given in ranks)! Ranked/ordinal data is one of the textbook reasons *to use* a non-parametric test, whereas a large sample (n = 50) from a lognormal distribution can be handled parametrically via the CLT.",
     "image": ""
+  },
+  {
+    "id": 437,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Fairplay reported for 2009 (its first year): Gross revenue USD1,000,000; Returns of goods sold USD100,000; Cash collected USD800,000; Cost of goods sold USD700,000. Under accrual accounting, how much net revenue would be reported on Fairplay’s 2009 income statement?",
+    "options": [
+      "USD200,000",
+      "USD900,000",
+      "USD1,000,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under accrual accounting, revenue is recognized when performance obligations are satisfied (regardless of cash collected), net of estimated or actual sales returns and allowances: USD1,000,000 − USD100,000 = USD900,000.",
+    "formula": "$\\text{Net Revenue} = \\text{Gross Revenue} - \\text{Sales Returns \\& Allowances} = 1,000,000 - 100,000 = \\text{USD } 900,000$",
+    "trap": "Ignore cash collected (USD800,000) under accrual accounting and do not deduct COGS (USD700,000) when computing net revenue (that yields gross profit).",
+    "image": ""
+  },
+  {
+    "id": 438,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Apex Consignment sells items online for owners on consignment, earning a 25% commission and returning unsold items after 90 days. In 2009, total sales price of items sold was EUR2,000,000 and commissions retained were EUR500,000. How much revenue should Apex report on its 2009 income statement?",
+    "options": [
+      "EUR500,000",
+      "EUR2,000,000",
+      "EUR1,500,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "In a consignment arrangement, the consignee acts as an agent rather than principal (it never takes inventory control or ownership risk). Under net revenue reporting for agents, Apex recognizes only its commission fee of EUR500,000.",
+    "formula": "Agent / Consignment Revenue = Net Commission Retained = EUR 500,000 (Principal = Gross Sales)",
+    "trap": "Always distinguish principal (gross revenue) from agent/consignment (net commission only).",
+    "image": ""
+  },
+  {
+    "id": 439,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "A company previously expensed the incremental costs of obtaining a contract. All else being equal, adopting the May 2014 IASB and FASB converged accounting standards on revenue recognition (IFRS 15 / ASC 606) makes the company’s profitability initially appear:",
+    "options": [
+      "lower.",
+      "unchanged.",
+      "higher."
+    ],
+    "correctIndex": 2,
+    "explanation": "Under IFRS 15 / ASC 606, incremental costs of obtaining a contract (such as sales commissions) and certain fulfillment costs are capitalized as an asset and amortized over the contract period rather than expensed immediately, lowering initial expenses and increasing initial profitability.",
+    "formula": "Capitalizing Contract Acquisition Costs (vs. Immediate Expensing) ⇒ Lower Initial Expense ⇒ Higher Initial Profitability",
+    "trap": "Capitalization defers expense recognition into future periods via amortization, boosting current-period net income.",
+    "image": ""
+  },
+  {
+    "id": 440,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "For 2009, Flamingo Products had net income of USD1,000,000. At 1 January 2009, there were 1,000,000 shares outstanding; on 1 July 2009, 100,000 new shares were issued for USD20/share; USD200,000 in common dividends were paid. What is Flamingo’s basic EPS for 2009?",
+    "options": [
+      "USD0.80",
+      "USD0.91",
+      "USD0.95"
+    ],
+    "correctIndex": 2,
+    "explanation": "Weighted average shares = (1,000,000 × 6/12) + (1,100,000 × 6/12) = 500,000 + 550,000 = 1,050,000. Common dividends are NOT subtracted from net income in basic EPS (only preferred dividends are). Basic EPS = USD1,000,000 / 1,050,000 ≈ USD0.95.",
+    "formula": "$\\text{Basic EPS} = \\frac{\\text{Net Income} - \\text{Preferred Dividends}}{\\text{WASO}} = \\frac{1,000,000}{1,000,000(0.5) + 1,100,000(0.5)} = \\text{USD } 0.95$",
+    "trap": "You selected B (USD0.91 = 1,000,000 / 1,100,000)! You forgot to time-weight the 100,000 shares issued on 1 July (6/12 of the year = 50,000 weighted shares).",
+    "image": ""
+  },
+  {
+    "id": 441,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "For its fiscal year-end, Sublyme Corporation reported net income of USD200 million and a weighted average of 50,000,000 common shares outstanding. There are 2,000,000 convertible preferred shares outstanding paying an annual dividend of USD5 each, convertible into 2 common shares each. Diluted EPS is closest to:",
+    "options": [
+      "USD3.52",
+      "USD3.65",
+      "USD3.70"
+    ],
+    "correctIndex": 2,
+    "explanation": "Basic EPS = (200M − 10M) / 50M = USD3.80. Using the if-converted method for convertible preferred stock: add back preferred dividends (2M × USD5 = USD10M) to the numerator (restoring full USD200M net income) and add 2M × 2 = 4M shares to the denominator: USD200M / 54M ≈ USD3.70 (< USD3.80, so dilutive).",
+    "formula": "$\\text{Diluted EPS} = \\frac{\\text{Net Income}}{\\text{WASO} + \\text{New Shares from Preferred Conversion}} = \\frac{200,000,000}{50,000,000 + 4,000,000} = \\text{USD } 3.70$",
+    "trap": "When convertible preferred stock is assumed converted, preferred dividends are eliminated (numerator becomes full Net Income, not Net Income − Preferred Dividends).",
+    "image": ""
+  },
+  {
+    "id": 442,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Calvan Water Corporation (CWC) reported net income of USD12 million, WASO of 2,000,000 common shares, USD800,000 in preferred dividends, and 100,000 options outstanding (exercise price USD20, average stock price USD25). CWC’s diluted EPS is closest to:",
+    "options": [
+      "USD5.33",
+      "USD5.54",
+      "USD5.94"
+    ],
+    "correctIndex": 1,
+    "explanation": "Treasury stock method: proceeds = 100,000 × USD20 = USD2,000,000; shares repurchased = USD2,000,000 / USD25 = 80,000; net incremental shares = 100,000 − 80,000 = 20,000. Diluted EPS = (USD12,000,000 − USD800,000) / 2,020,000 = USD11,200,000 / 2,020,000 ≈ USD5.54.",
+    "formula": "$\\Delta N = N_{\\text{opt}}\\left(1 - \\frac{X}{P_{\\text{avg}}}\\right) = 100,000\\left(1 - \\frac{20}{25}\\right) = 20,000 \\implies \\text{Diluted EPS} = \\frac{12.0\\text{M} - 0.8\\text{M}}{2.02\\text{M}} = \\text{USD } 5.54$",
+    "trap": "Do not forget to subtract preferred dividends (USD800,000) from net income—options do not eliminate preferred dividends.",
+    "image": ""
+  },
+  {
+    "id": 443,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Laurelli Builders (LB) reported for year-end 31 Dec: Common shares 1 Jan = 2,020,000; Stock dividend 1 June = 380,000 shares; Warrants outstanding 1 Jan = 500,000; Net income = USD3,350,000; Preferred dividends = USD430,000; Common dividends = USD240,000. Which statement is most accurate?",
+    "options": [
+      "LB’s basic EPS is USD1.12.",
+      "LB’s diluted EPS is equal to or less than its basic EPS.",
+      "The weighted average number of shares outstanding is 2,210,000."
+    ],
+    "correctIndex": 1,
+    "explanation": "By definition, diluted EPS can never exceed basic EPS (anti-dilutive securities are excluded), so diluted EPS ≤ basic EPS always holds. Note that stock dividends apply retroactively to 1 Jan, giving WASO = 2,020,000 + 380,000 = 2,400,000 and Basic EPS = (3,350,000 − 430,000)/2,400,000 = USD1.22.",
+    "formula": "$\\text{Diluted EPS} \\le \\text{Basic EPS Always} \\quad | \\quad \\text{Stock Dividends/Splits Apply Retroactively to Jan 1}$",
+    "trap": "Stock dividends and stock splits are NOT time-weighted from the issuance date—they are applied retroactively to the start of the earliest period shown.",
+    "image": ""
+  },
+  {
+    "id": 444,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Cell Services Inc. (CSI) had 1,000,000 average shares outstanding during all of 2009 and 10,000 options outstanding with an exercise price of USD10 each. The average stock price during 2009 was USD15. For diluted EPS, how many shares would be used in the denominator?",
+    "options": [
+      "1,003,333",
+      "1,006,667",
+      "1,010,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "Under the treasury stock method: option exercise brings in 10,000 × USD10 = USD100,000, which repurchases USD100,000 / USD15 = 6,667 shares. Net incremental shares = 10,000 − 6,667 = 3,333, giving a diluted denominator of 1,003,333.",
+    "formula": "$\\text{Denominator} = 1,000,000 + \\left(10,000 - \\frac{10,000 \\times 10}{15}\\right) = 1,000,000 + 3,333 = 1,003,333$",
+    "trap": "Option B (1,006,667) adds the repurchased shares (6,667) instead of the net incremental shares (3,333).",
+    "image": ""
+  },
+  {
+    "id": 445,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "A company sells a non-refundable, two-year service contract for €420. Based on historical patterns, the company expects to incur 25% of service costs in the first year of the contract and the remainder in the second year. The revenue recognized in the first year is closest to:",
+    "options": [
+      "€105.",
+      "€210.",
+      "€420."
+    ],
+    "correctIndex": 0,
+    "explanation": "For performance obligations satisfied over time, revenue is recognized in proportion to progress toward completion (input method based on expected costs incurred). With 25% of service effort/cost occurring in Year 1, Year 1 revenue = 25% × €420 = €105.",
+    "formula": "$\\text{Year 1 Revenue} = \\left(\\frac{\\text{Year 1 Service Costs}}{\\text{Total Expected Service Costs}}\\right) \\times \\text{Contract Price} = 0.25 \\times €420 = €105$",
+    "trap": "You selected C (€420)! Non-refundable upfront cash does NOT permit immediate revenue recognition when service obligations remain to be performed over two years.",
+    "image": ""
+  },
+  {
+    "id": 446,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Selected year-end data: Net income $200,000; Tax rate 15%; WASO 125,000 shares; $60,000 of 12% bonds convertible into 3,000 common shares. The diluted EPS of the company is closest to:",
+    "options": [
+      "$1.51.",
+      "$1.60.",
+      "$1.61."
+    ],
+    "correctIndex": 1,
+    "explanation": "Basic EPS = $200,000 / 125,000 = $1.60. Testing convertible bonds: after-tax interest saved = $60,000 × 12% × (1 − 0.15) = $6,120. If converted EPS = ($200,000 + $6,120) / (125,000 + 3,000) = $206,120 / 128,000 ≈ $1.61. Because $1.61 > $1.60, the bonds are anti-dilutive and excluded, leaving Diluted EPS = $1.60.",
+    "formula": "$\\text{Incremental EPS}_{\\text{bond}} = \\frac{60,000(0.12)(1 - 0.15)}{3,000} = \\$2.04 > \\text{Basic EPS } (\\$1.60) \\implies \\text{Anti-Dilutive} \\implies \\text{Diluted EPS} = \\$1.60$",
+    "trap": "You selected C ($1.61)! Always compare incremental EPS per converted share ($2.04) against Basic EPS ($1.60)—if higher, the security is anti-dilutive and MUST be excluded!",
+    "image": ""
+  },
+  {
+    "id": 447,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Current-year data: Net income $1,000,000; WASO 100,000 shares; 2,000 convertible preferred shares ($10 dividend/share, each convertible into 5 common shares); $80,000 of 8% convertible bonds ($100 par, each bond convertible into 25 common shares); tax rate 40%. Diluted EPS is closest to:",
+    "options": [
+      "$7.57.",
+      "$7.69.",
+      "$7.72."
+    ],
+    "correctIndex": 2,
+    "explanation": "Basic EPS = ($1,000,000 − $20,000) / 100,000 = $9.80. Preferred incremental EPS = $20,000 / 10,000 = $2.00 (< $9.80, dilutive). Bond incremental EPS = [$80,000 × 8% × (1 − 0.40)] / (800 × 25) = $3,840 / 20,000 = $0.192 (< $9.80, dilutive). Including both: ($1,000,000 + $3,840) / (100,000 + 10,000 + 20,000) = $1,003,840 / 130,000 ≈ $7.72.",
+    "formula": "$\\text{Diluted EPS} = \\frac{1,000,000 + 80,000(0.08)(1 - 0.40)}{100,000 + 10,000 + 20,000} = \\frac{1,003,840}{130,000} = \\$7.72$",
+    "trap": "You selected B ($7.69 = $1,000,000 / 130,000)! When convertible debt is assumed converted, you MUST add back the after-tax interest savings ($3,840) to the numerator.",
+    "image": ""
+  },
+  {
+    "id": 448,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Common equity data: Start-of-year shares 2,000,000; Stock options outstanding all year 100,000 (exercise price $5, average market price $20); Shares issued 1 April 300,000; Shares repurchased 1 July 100,000; Net income $5,000,000. Diluted EPS is closest to:",
+    "options": [
+      "$2.17.",
+      "$2.20.",
+      "$2.22."
+    ],
+    "correctIndex": 2,
+    "explanation": "Options incremental shares = 100,000 − ($500,000 / $20) = 75,000. Time-weighted WASO = 2,000,000 + 75,000 + 300,000 × (9/12) − 100,000 × (6/12) = 2,000,000 + 75,000 + 225,000 − 50,000 = 2,250,000. Diluted EPS = $5,000,000 / 2,250,000 ≈ $2.22.",
+    "formula": "$\\text{WASO}_{\\text{diluted}} = 2,000,000 + 75,000 + 300,000\\left(\\frac{9}{12}\\right) - 100,000\\left(\\frac{6}{12}\\right) = 2,250,000 \\implies \\frac{5,000,000}{2,250,000} = \\$2.22$",
+    "trap": "Remember to time-weight both new share issuances (+9/12) and share repurchases (−6/12), while applying the treasury stock method to in-the-money options.",
+    "image": ""
+  },
+  {
+    "id": 449,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Changes to common shares during 2012: 1 Jan = 180,000 shares; 1 June = 60,000 shares issued; 1 August = 2-for-1 stock split; 31 Dec = 480,000 shares. What is the weighted average number of shares outstanding for 2012 EPS?",
+    "options": [
+      "215,000.",
+      "315,000.",
+      "430,000."
+    ],
+    "correctIndex": 2,
+    "explanation": "Compute pre-split weighted average shares first: [180,000 × (5/12)] + [240,000 × (7/12)] = 75,000 + 140,000 = 215,000. Then apply the 2-for-1 stock split retroactively to the start of the year: 215,000 × 2 = 430,000.",
+    "formula": "$\\text{WASO} = \\left[180,000\\left(\\frac{5}{12}\\right) + 240,000\\left(\\frac{7}{12}\\right)\\right] \\times 2 = 215,000 \\times 2 = 430,000$",
+    "trap": "Never time-weight a stock split or stock dividend—multiply all prior pre-split share counts by the split factor.",
+    "image": ""
+  },
+  {
+    "id": 450,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 2: Analyzing Income Statements",
+    "question": "Current-year data: Net income $32M; WASO 4.5M shares; $15M of 12% convertible bonds (convertible into 50,000 shares); 200,000 options (exercise price $50, average market price $80); tax rate 30%. Diluted EPS is closest to:",
+    "options": [
+      "$6.81.",
+      "$6.99.",
+      "$7.19."
+    ],
+    "correctIndex": 1,
+    "explanation": "Basic EPS = $32M / 4.5M = $7.11. Convertible bonds incremental EPS = [$15M × 12% × (1 − 0.30)] / 50,000 = $1,260,000 / 50,000 = $25.20 (> $7.11, anti-dilutive → exclude). Options incremental shares = 200,000 − ($10M / $80) = 75,000. Diluted EPS = $32,000,000 / 4,575,000 ≈ $6.99.",
+    "formula": "$\\text{Diluted EPS} = \\frac{32,000,000}{4,500,000 + 75,000} = \\$6.99 \\quad (\\text{Bonds excluded: } \\$25.20 > \\$7.11)$",
+    "trap": "Always rank and test each potentially dilutive security individually against Basic EPS before combining them—including anti-dilutive bonds inflates Diluted EPS to $7.19.",
+    "image": ""
   }
 ]
