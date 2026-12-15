@@ -3710,8 +3710,8 @@
       }
     },
     "2026-12-15": {
-      "count": 7,
-      "correct": 5,
+      "count": 8,
+      "correct": 6,
       "answeredIds": [
         268,
         302,
@@ -3719,13 +3719,19 @@
         384,
         324,
         281,
-        157
+        157,
+        223
       ],
       "responses": {
         "157": {
           "selectedIndex": 1,
           "isCorrect": false,
           "timestamp": 1797370922310
+        },
+        "223": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1797370953243
         },
         "268": {
           "selectedIndex": 0,
@@ -5102,8 +5108,8 @@
     "223": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-11-16",
-      "timestamp": 1794859526999
+      "dateISO": "2026-12-15",
+      "timestamp": 1797370953243
     },
     "224": {
       "selectedIndex": 0,
@@ -9799,11 +9805,11 @@
       ]
     },
     "223": {
-      "attempts": 2,
+      "attempts": 3,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-16",
+      "lastAnsweredDate": "2026-12-15",
       "history": [
         {
           "date": "2026-11-15",
@@ -9812,6 +9818,11 @@
         },
         {
           "date": "2026-11-16",
+          "isCorrect": true,
+          "topic": "Equities"
+        },
+        {
+          "date": "2026-12-15",
           "isCorrect": true,
           "topic": "Equities"
         }
@@ -11425,5 +11436,5 @@
     "Financial Statement Analysis__1": true,
     "Financial Statement Analysis__3": true
   },
-  "lastUpdated": 1797370922310
+  "lastUpdated": 1797370953243
 }
