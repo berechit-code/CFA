@@ -4101,7 +4101,7 @@
       "responses": {}
     },
     "2026-12-16": {
-      "count": 14,
+      "count": 15,
       "correct": 11,
       "answeredIds": [
         317,
@@ -4117,7 +4117,8 @@
         42,
         47,
         68,
-        397
+        397,
+        127
       ],
       "responses": {
         "42": {
@@ -4134,6 +4135,11 @@
           "selectedIndex": 0,
           "isCorrect": true,
           "timestamp": 1797458335400
+        },
+        "127": {
+          "selectedIndex": 2,
+          "isCorrect": false,
+          "timestamp": 1797458350541
         },
         "157": {
           "selectedIndex": 2,
@@ -4951,10 +4957,10 @@
       "timestamp": 1794080988465
     },
     "127": {
-      "selectedIndex": 0,
-      "isCorrect": true,
-      "dateISO": "2026-12-12",
-      "timestamp": 1797065697675
+      "selectedIndex": 2,
+      "isCorrect": false,
+      "dateISO": "2026-12-16",
+      "timestamp": 1797458350541
     },
     "128": {
       "selectedIndex": 2,
@@ -8596,11 +8602,11 @@
       ]
     },
     "127": {
-      "attempts": 8,
-      "wrongCount": 5,
-      "lastIsCorrect": true,
-      "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-12-12",
+      "attempts": 9,
+      "wrongCount": 6,
+      "lastIsCorrect": false,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-16",
       "history": [
         {
           "date": "2026-11-13",
@@ -8640,6 +8646,11 @@
         {
           "date": "2026-12-12",
           "isCorrect": true,
+          "topic": "Portfolio Construction"
+        },
+        {
+          "date": "2026-12-16",
+          "isCorrect": false,
           "topic": "Portfolio Construction"
         }
       ]
@@ -12387,5 +12398,5 @@
     "Financial Statement Analysis__1": true,
     "Financial Statement Analysis__3": true
   },
-  "lastUpdated": 1797458341790
+  "lastUpdated": 1797458350541
 }
