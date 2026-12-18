@@ -8078,5 +8078,373 @@
     "formula": "Higher Geopolitical Risk ⇒ Higher Required Return (Higher Discount Rate) + Higher Portfolio Volatility",
     "trap": "Higher risk never reduces required compensation—investors demand a higher risk premium while enduring greater volatility.",
     "image": ""
+  },
+  {
+    "id": 506,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "When a central bank announces a decrease in its official policy rate, the desired impact is an increase in:",
+    "options": [
+      "investment.",
+      "interbank borrowing rates.",
+      "the national currency's value in exchange for other currencies."
+    ],
+    "correctIndex": 0,
+    "explanation": "Lowering the official policy rate reduces borrowing costs across the economy, stimulating investment (which moves inversely with interest rates). Interbank borrowing rates tend to fall rather than rise, and lower domestic rates generally put downward pressure on the currency.",
+    "formula": "Policy Rate ↓ ⇒ Borrowing Costs ↓ ⇒ Investment ↑ (Inverse Rate–Investment Relationship)",
+    "trap": "A rate cut aims to lower market/interbank rates and stimulate spending, not raise interbank rates or appreciate the currency.",
+    "image": ""
+  },
+  {
+    "id": 507,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "Which action is a central bank least likely to take if it wants to encourage businesses and households to borrow for investment and consumption purposes?",
+    "options": [
+      "Sell long-dated government securities",
+      "Purchase long-dated government treasuries",
+      "Purchase mortgage bonds or other securities"
+    ],
+    "correctIndex": 0,
+    "explanation": "To encourage borrowing and spending, the central bank wants an expansionary stance (buying securities to inject reserves and lower yields). Selling government securities drains bank reserves, shrinks the money supply, and pushes interest rates higher—working against borrowing.",
+    "formula": "Sell Securities ⇒ Bank Reserves ↓, Money Supply ↓, Interest Rates ↑ (Contractionary)",
+    "trap": "You selected B (Purchase long-dated government treasuries)! Buying bonds is *expansionary*; *selling* bonds drains reserves and is *contractionary*.",
+    "image": ""
+  },
+  {
+    "id": 508,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "A central bank's repeated open market purchases of government bonds:",
+    "options": [
+      "decreases the money supply.",
+      "is prohibited in most countries.",
+      "is consistent with an expansionary monetary policy."
+    ],
+    "correctIndex": 2,
+    "explanation": "Buying government bonds via open market operations credits commercial banks' reserves, increasing lending capacity and expanding the money supply—an expansionary monetary policy action.",
+    "formula": "Open Market Purchases ⇒ Bank Reserves ↑ ⇒ Money Supply ↑ (Expansionary Policy)",
+    "trap": "Open market *purchases* expand reserves and money supply; open market *sales* contract them.",
+    "image": ""
+  },
+  {
+    "id": 509,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "A prolonged period of an official interest rate very close to zero without an increase in economic growth most likely suggests:",
+    "options": [
+      "quantitative easing must be limited to be successful.",
+      "the effectiveness of monetary policy may be limited.",
+      "targeting reserve levels is more important than targeting interest rates."
+    ],
+    "correctIndex": 1,
+    "explanation": "When nominal policy rates sit near or slightly below zero without reviving economic growth, conventional interest-rate stimulus faces limits (such as the zero lower bound, weak credit demand, or liquidity constraints).",
+    "formula": "Policy Rate ≈ 0% + Sluggish Growth ⇒ Limits to Conventional Monetary Policy Effectiveness",
+    "trap": "You selected A! Near-zero rates failing to spark growth points to limitations on monetary policy effectiveness, not a rule that QE must be small.",
+    "image": ""
+  },
+  {
+    "id": 510,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "Raising the reserve requirement is most likely an example of which type of monetary policy?",
+    "options": [
+      "Neutral",
+      "Expansionary",
+      "Contractionary"
+    ],
+    "correctIndex": 2,
+    "explanation": "Increasing reserve requirements forces banks to hold a larger fraction of deposits as reserves rather than lending them out, slowing money supply growth—a contractionary policy.",
+    "formula": "Reserve Requirement ↑ ⇒ Money Multiplier / Lending Capacity ↓ ⇒ Money Supply Growth ↓ (Contractionary)",
+    "trap": "You selected A (Neutral)! Higher reserve requirements restrict credit creation and are *contractionary*.",
+    "image": ""
+  },
+  {
+    "id": 511,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "Which of the following is a limitation on the ability of central banks to stimulate growth in periods of deflation?",
+    "options": [
+      "Ricardian equivalence",
+      "Interaction of monetary and fiscal policy",
+      "Interest rates cannot fall significantly below zero"
+    ],
+    "correctIndex": 2,
+    "explanation": "During deflation, falling general prices push real interest rates up even when nominal rates are cut toward zero, and nominal rates cannot be pushed deeply negative without cash hoarding—constraining conventional rate cuts.",
+    "formula": "Deflation + Nominal Rate Floor (≈ 0%) ⇒ Real Rate = Nominal Rate − Inflation Remains Elevated",
+    "trap": "Nominal interest rates hit a practical lower bound near zero, limiting further conventional rate stimulus during deflation.",
+    "image": ""
+  },
+  {
+    "id": 512,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "The least likely limitation to the effectiveness of monetary policy is that central banks cannot:",
+    "options": [
+      "accurately determine the neutral rate of interest.",
+      "regulate the willingness of financial institutions to lend.",
+      "control amounts that economic agents deposit into banks."
+    ],
+    "correctIndex": 0,
+    "explanation": "While the neutral rate of interest is unobservable and estimated with error, central banks can still adjust policy rates and liquidity conditions effectively; by contrast, central banks cannot force banks to lend or dictate how much cash households/firms deposit.",
+    "formula": "Neutral Rate Estimation Uncertainty ≠ Direct Binding Constraint vs. Bank Lending & Depositor Cash Choices",
+    "trap": "You selected B! Central banks cannot compel banks to lend or control depositor cash holdings, whereas imprecise estimation of the neutral rate is the least likely of the listed options to limit policy.",
+    "image": ""
+  },
+  {
+    "id": 513,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "Quantitative easing, the purchase of government or private securities by the central banks from individuals or institutions, is an example of which monetary policy stance?",
+    "options": [
+      "Neutral",
+      "Expansionary",
+      "Contractionary"
+    ],
+    "correctIndex": 1,
+    "explanation": "Quantitative easing (QE) expands central bank asset purchases and reserves on a large scale to boost liquidity, lower yields, and stimulate aggregate demand—an expansionary stance.",
+    "formula": "Quantitative Easing (Large-Scale Asset Purchases) ⇒ Reserves & Liquidity ↑ (Expansionary)",
+    "trap": "QE is an unconventional *expansionary* tool, not neutral or contractionary.",
+    "image": ""
+  },
+  {
+    "id": 514,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "The primary monetary policy goal of most major central banks is best characterized as:",
+    "options": [
+      "maintaining price stability.",
+      "stimulating economic growth.",
+      "maintaining low interest rates."
+    ],
+    "correctIndex": 0,
+    "explanation": "Maintaining price stability (low, predictable inflation) is the primary/overriding objective explicitly recognized by most major central banks.",
+    "formula": "Primary Central Bank Mandate = Price Stability",
+    "trap": "You selected C (maintaining low interest rates)! Low rates are a tactical instrument in certain regimes, not the overarching mandate; price stability is primary.",
+    "image": ""
+  },
+  {
+    "id": 515,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "The main objective of most central banks is to maintain:",
+    "options": [
+      "price stability.",
+      "gold reserves.",
+      "an employment target."
+    ],
+    "correctIndex": 0,
+    "explanation": "Although central banks may manage reserves or consider employment/output goals, maintaining price stability is the primary objective most widely acknowledged.",
+    "formula": "Main Objective of Most Central Banks = Price Stability",
+    "trap": "Reserve management and employment/output objectives are secondary or mandate-specific compared with price stability.",
+    "image": ""
+  },
+  {
+    "id": 516,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "As an economy moves from the gold standard to a system of fiat currency, the role of the central bank most likely:",
+    "options": [
+      "becomes less crucial.",
+      "remains unchanged.",
+      "becomes more crucial."
+    ],
+    "correctIndex": 2,
+    "explanation": "Without a gold anchor constraining money supply, the central bank is the sole supplier and guardian of fiat currency value and public confidence—making its institutional role even more crucial.",
+    "formula": "Gold Standard → Fiat Currency ⇒ Central Bank Role Becomes More Crucial (Supplier & Anchor of Confidence)",
+    "trap": "Removing commodity convertibility increases—rather than reduces—reliance on central bank credibility and monetary discipline.",
+    "image": ""
+  },
+  {
+    "id": 517,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "In an effort to influence the economy, a central bank conducted open market activities by selling government bonds. This action implies that the central bank is most likely attempting to:",
+    "options": [
+      "contract the economy by reducing bank reserves.",
+      "expand the economy through a lower policy interest rate.",
+      "contract the economy through a lower policy interest rate."
+    ],
+    "correctIndex": 0,
+    "explanation": "Selling government bonds absorbs liquidity and reduces bank reserves, curbing bank lending and money growth—contractionary policy that tends to put upward (not downward) pressure on interest rates.",
+    "formula": "Open Market Bond Sales ⇒ Bank Reserves ↓ ⇒ Lending & Money Growth ↓ ⇒ Contractionary",
+    "trap": "You selected C! Contractionary tightening puts *upward* pressure on interest rates, not a lower interest rate.",
+    "image": ""
+  },
+  {
+    "id": 518,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "The tools used by central banks to implement monetary policy most likely include:",
+    "options": [
+      "transfer payments.",
+      "open market operations.",
+      "raising or lowering income taxes."
+    ],
+    "correctIndex": 1,
+    "explanation": "Primary monetary policy tools are open market operations, setting the official policy rate, and reserve requirements. Transfer payments and income taxes are fiscal policy tools.",
+    "formula": "Monetary Tools = Open Market Operations, Policy Rate, Reserve Requirements (vs. Fiscal = Taxes & Spending)",
+    "trap": "Taxes and transfer payments belong to *fiscal* policy (government/treasury), not *monetary* policy.",
+    "image": ""
+  },
+  {
+    "id": 519,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "Which of the following actions on the part of a central bank is most consistent with increasing the quantity of money?",
+    "options": [
+      "Increasing reserve requirements",
+      "Increasing the central bank policy rate",
+      "Purchasing securities on the open market"
+    ],
+    "correctIndex": 2,
+    "explanation": "Purchasing securities on the open market injects reserves into the banking system, expanding banks' capacity to lend and increasing the money supply. Raising reserve requirements or raising the policy rate tightens liquidity and reduces money growth.",
+    "formula": "Open Market Purchases ⇒ Bank Reserves ↑ ⇒ Bank Lending & Money Supply ↑",
+    "trap": "Higher reserve requirements or higher policy rates reduce lending and money growth.",
+    "image": ""
+  },
+  {
+    "id": 520,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "The transmission of a central bank's policy rate action through the economy ultimately affects:",
+    "options": [
+      "inflation.",
+      "total demand.",
+      "long-term interest rates."
+    ],
+    "correctIndex": 0,
+    "explanation": "Through market interest rates and aggregate (total) demand, monetary transmission ultimately works to influence inflation (the rate of price changes).",
+    "formula": "Policy Rate ⇒ Market Rates & Total Demand ⇒ Ultimate Impact on Inflation",
+    "trap": "You selected B (total demand)! Total demand and market interest rates are intermediate transmission channels; the ultimate target/outcome of monetary transmission is *inflation*.",
+    "image": ""
+  },
+  {
+    "id": 521,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "Quantitative easing addresses the monetary policy challenges most likely caused by:",
+    "options": [
+      "expected periods of deflation.",
+      "actions of bond market vigilantes.",
+      "inflationary demand shocks or supply shocks."
+    ],
+    "correctIndex": 0,
+    "explanation": "QE is deployed when policy rates are near zero and expected deflation threatens a liquidity trap. Inflationary shocks would be worsened by QE, and bond vigilantes react to credibility/policy concerns.",
+    "formula": "Zero Lower Bound + Expected Deflation / Liquidity Trap ⇒ Quantitative Easing",
+    "trap": "QE expands liquidity and is used against *deflation*, never to fight inflationary shocks.",
+    "image": ""
+  },
+  {
+    "id": 522,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "As a monetary policy tool, quantitative easing (QE) will most likely help revive an ailing economy in which of the following environments?",
+    "options": [
+      "Liquidity trap",
+      "Deflationary trap",
+      "Declining bank reserves and economic activity"
+    ],
+    "correctIndex": 2,
+    "explanation": "QE injects central bank reserves through large-scale asset purchases to stimulate bank lending, broad money growth, and real economic activity when reserves and activity are contracting.",
+    "formula": "QE ⇒ Reserves ↑ ⇒ Bank Lending & Broad Money ↑ ⇒ Real Economic Activity ↑",
+    "trap": "You selected A (Liquidity trap)! Per the curriculum logic here, QE operates by expanding reserves to revive lending and real activity when bank reserves and activity are declining.",
+    "image": ""
+  },
+  {
+    "id": 523,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "A developing country that maintains a fixed value for its currency relative to the US dollar is experiencing a decline in its economic activity, and its inflation rate falls below the level of inflation in the United States. The most likely result of the developing country's actions to maintain the fixed exchange rate target is that its:",
+    "options": [
+      "money supply will contract.",
+      "short-term interest rates will fall.",
+      "foreign exchange reserves will decrease."
+    ],
+    "correctIndex": 1,
+    "explanation": "Lower domestic inflation/activity creates upward pressure on the domestic currency relative to the USD. To defend the peg, the central bank sells domestic currency and buys USD (foreign exchange reserves), expanding the domestic money supply, increasing FX reserves, and pushing short-term interest rates down.",
+    "formula": "Defend Currency Peg Against Appreciation ⇒ Buy FX / Sell Domestic Currency ⇒ FX Reserves ↑, Money Supply ↑, Short Rates ↓",
+    "trap": "You selected A (money supply will contract)! Defending a peg against upward currency pressure requires *buying* foreign currency and *issuing* domestic currency, which *expands* the money supply and *lowers* short-term rates.",
+    "image": ""
+  },
+  {
+    "id": 524,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "If there is a policy rate of 3%, a real trend rate of growth in the underlying economy of 1%, and long-run expected inflation of 3%, then the central bank policy stance operating within a credible inflation-targeting regime is best described as:",
+    "options": [
+      "contractionary.",
+      "neutral.",
+      "expansionary."
+    ],
+    "correctIndex": 2,
+    "explanation": "Neutral policy rate = Real trend growth (1%) + Long-run expected inflation (3%) = 4%. Because the actual policy rate (3%) is below the neutral rate (4%), the stance is expansionary.",
+    "formula": "$\\text{Neutral Rate} = 1\\% + 3\\% = 4\\% \\quad | \\quad \\text{Policy Rate } (3\\%) < 4\\% \\implies \\text{Expansionary}$",
+    "trap": "Compare the policy rate against the *sum* of real trend growth and expected inflation (4%), not against inflation (3%) alone.",
+    "image": ""
+  },
+  {
+    "id": 525,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "The neutral policy rate is equal to:",
+    "options": [
+      "long-run expected inflation.",
+      "the real trend rate of growth of the underlying economy.",
+      "long-run expected inflation plus the real trend rate of growth of the underlying economy."
+    ],
+    "correctIndex": 2,
+    "explanation": "The neutral interest rate equals the real trend growth rate of the economy plus long-run expected inflation (or inflation target).",
+    "formula": "$\\text{Neutral Policy Rate} = \\text{Real Trend Growth Rate} + \\text{Long-Run Expected Inflation}$",
+    "trap": "Do not omit either component: the neutral rate combines *both* real trend growth and expected inflation.",
+    "image": ""
+  },
+  {
+    "id": 526,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "Given stable inflation, a tight fiscal policy accompanied by easy monetary policy will most likely:",
+    "options": [
+      "decrease the private sector share of GDP.",
+      "have no impact on the private sector share of GDP.",
+      "increase the private sector share of GDP."
+    ],
+    "correctIndex": 2,
+    "explanation": "Tight fiscal policy trims government spending/aggregate fiscal demand, while easy monetary policy lowers interest rates and stimulates private investment and consumption—increasing the private sector's share of GDP.",
+    "formula": "Tight Fiscal + Easy Monetary ⇒ Lower Rates & Private Stimulus ⇒ Private Sector Share of GDP ↑",
+    "trap": "You selected A! Parallel fiscal and monetary moves keep sector shares steadier, whereas tight fiscal + easy monetary shifts GDP composition toward the *private* sector.",
+    "image": ""
+  },
+  {
+    "id": 527,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "Assuming wages and prices are rigid, which of the following policy combinations most likely leads to the private sector increasing its share of GDP?",
+    "options": [
+      "Easy fiscal policy and tight monetary policy",
+      "Tight monetary policy and tight fiscal policy",
+      "Tight fiscal policy and easy monetary policy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pairing fiscal contraction with monetary expansion lowers interest rates and supports private-sector demand while reducing public-sector share, raising the private sector's share of GDP.",
+    "formula": "Tight Fiscal Policy + Easy Monetary Policy ⇒ Private Sector Share of GDP ↑",
+    "trap": "Easy fiscal + tight monetary pushes interest rates up and crowds out or weighs on private demand relative to government spending.",
+    "image": ""
+  },
+  {
+    "id": 528,
+    "topic": "Economics",
+    "module": "Module 4: Monetary Policy",
+    "question": "A decrease in taxes and an increase in interest rates most likely reflect:",
+    "options": [
+      "easy fiscal policy and tight monetary policy.",
+      "tight fiscal policy and easy monetary policy.",
+      "tight fiscal policy and tight monetary policy."
+    ],
+    "correctIndex": 0,
+    "explanation": "Cutting taxes is expansionary (easy) fiscal policy, while raising interest rates (via tighter money supply) is contractionary (tight) monetary policy.",
+    "formula": "Taxes ↓ ⇒ Easy Fiscal Policy | Interest Rates ↑ ⇒ Tight Monetary Policy",
+    "trap": "You selected C (tight fiscal and tight monetary)! A tax cut is *easy* fiscal policy, not tight fiscal policy.",
+    "image": ""
   }
 ]
