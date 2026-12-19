@@ -8446,5 +8446,341 @@
     "formula": "Taxes ↓ ⇒ Easy Fiscal Policy | Interest Rates ↑ ⇒ Tight Monetary Policy",
     "trap": "You selected C (tight fiscal and tight monetary)! A tax cut is *easy* fiscal policy, not tight fiscal policy.",
     "image": ""
+  },
+  {
+    "id": 529,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 9: Analysis of Income Taxes",
+    "question": "In the current year, Michaels Company has a carrying amount of USD3,500,000 and tax base of USD5,000,000 for accounts receivable. Michaels will most likely recognize:",
+    "options": [
+      "a deferred tax asset.",
+      "a deferred tax liability.",
+      "no deferred tax asset or liability."
+    ],
+    "correctIndex": 0,
+    "explanation": "For an asset, when Carrying Amount (USD3.5M) < Tax Base (USD5.0M), the temporary difference is deductible and creates a Deferred Tax Asset (DTA). A DTL arises when an asset's carrying amount exceeds its tax base.",
+    "formula": "Asset: $\\text{Carrying Amount} < \\text{Tax Base} \\implies \\text{Deductible Temporary Difference} \\implies \\text{DTA}$",
+    "trap": "Always check whether the item is an asset or a liability: for assets, Tax Base > Carrying Amount gives a DTA; for liabilities, Carrying Amount > Tax Base gives a DTA.",
+    "image": ""
+  },
+  {
+    "id": 530,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 9: Analysis of Income Taxes",
+    "question": "James Company has received USD500,000 of tax credits from the recent installation of solar panels that will directly reduce their taxes. Which of the following best describes these tax credits?",
+    "options": [
+      "Permanent difference",
+      "Taxable temporary difference",
+      "Deductible temporary difference"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tax credits for specific expenditures that directly reduce current taxes payable without reversing in future periods are permanent differences. They affect the effective tax rate but do not create deferred tax assets or liabilities.",
+    "formula": "Direct Tax Credit (Non-Reversing) $\\implies$ Permanent Difference (No DTA / DTL)",
+    "trap": "You selected C (Deductible temporary difference)! Tax credits that directly reduce taxes and never reverse are *permanent* differences—only *temporary* differences create DTAs or DTLs.",
+    "image": ""
+  },
+  {
+    "id": 531,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 9: Analysis of Income Taxes",
+    "question": "Samuels Corp. (tax rate 35%): In Year 3, equipment carrying amount is USD7,000 and tax base is USD5,714 (Year 2: USD8,000 vs USD7,143; Year 1: USD9,000 vs USD8,571). The company's deferred tax liability balance in Year 3 is closest to:",
+    "options": [
+      "USD450.",
+      "USD750.",
+      "USD900."
+    ],
+    "correctIndex": 0,
+    "explanation": "The balance sheet DTL at the end of Year 3 is based solely on the cumulative temporary difference as of Year 3: (USD7,000 − USD5,714) × 0.35 = USD1,286 × 0.35 ≈ USD450. Do not sum prior years' DTL balances.",
+    "formula": "$\\text{DTL}_{Y3} = (\\text{Carrying Amount}_{Y3} - \\text{Tax Base}_{Y3}) \\times t = (7,000 - 5,714) \\times 0.35 = \\text{USD } 450$",
+    "trap": "Because carrying amount and tax base are already cumulative balance sheet values, never add Year 1 or Year 2 DTL balances to Year 3.",
+    "image": ""
+  },
+  {
+    "id": 532,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 9: Analysis of Income Taxes",
+    "question": "Which of the following is added to income tax payable to determine the company's income tax expense as reported on the income statement?",
+    "options": [
+      "Deferred tax assets",
+      "Deferred tax liabilities",
+      "Changes in deferred tax assets and liabilities"
+    ],
+    "correctIndex": 2,
+    "explanation": "Income tax expense equals current income tax payable plus the net *change* in deferred tax liabilities minus the net *change* in deferred tax assets (i.e., adjusted for changes in DTAs and DTLs).",
+    "formula": "$\\text{Income Tax Expense} = \\text{Income Tax Payable} + \\Delta\\text{DTL} - \\Delta\\text{DTA}$",
+    "trap": "Use the *changes* in DTA/DTL over the period, never the ending balance sheet levels.",
+    "image": ""
+  },
+  {
+    "id": 533,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 9: Analysis of Income Taxes",
+    "question": "Jamison Corp. generates pretax profit of USD2,000,000 in the US (21% statutory rate), USD500,000 in the UK (19%), and USD750,000 in Australia (30%), with no other differences. Jamison's combined effective tax rate is closest to:",
+    "options": [
+      "21.0 percent.",
+      "22.8 percent.",
+      "23.3 percent."
+    ],
+    "correctIndex": 1,
+    "explanation": "Total taxes = (2,000,000 × 0.21) + (500,000 × 0.19) + (750,000 × 0.30) = 420,000 + 95,000 + 225,000 = USD740,000. Total pretax profit = USD3,250,000. Combined ETR = 740,000 / 3,250,000 ≈ 22.8%.",
+    "formula": "$\\text{ETR} = \\frac{420,000 + 95,000 + 225,000}{3,250,000} = 22.8\\%$",
+    "trap": "Always compute a profit-weighted average of statutory rates across jurisdictions, never a simple unweighted average (23.3%).",
+    "image": ""
+  },
+  {
+    "id": 534,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 9: Analysis of Income Taxes",
+    "question": "Which of the following statements about tax rates is correct?",
+    "options": [
+      "The effective tax rate is typically used for forecasting cash flows.",
+      "The cash tax rate is relevant for projecting earnings on the income statement.",
+      "A company's income tax expense equals the sum of current taxes plus the change in deferred tax assets and liabilities."
+    ],
+    "correctIndex": 2,
+    "explanation": "Income tax expense on the income statement equals current taxes payable adjusted for the changes in deferred tax assets and liabilities. For forecasting, the cash tax rate is used for cash flows, while the effective tax rate is used for income statement earnings.",
+    "formula": "Cash Tax Rate $\\to$ Forecast Cash Flows | Effective Tax Rate $\\to$ Forecast Earnings (Income Statement)",
+    "trap": "You selected A! Do not swap their uses: *cash tax rate* forecasts cash flows, whereas *effective tax rate* projects earnings.",
+    "image": ""
+  },
+  {
+    "id": 535,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 9: Analysis of Income Taxes",
+    "question": "Marcy Corp. (USD thousands): Total EBT — Y1: 144,863; Y2: 159,349; Y3: 175,284. Total Income Tax Provision (Current + Deferred) — Y1: 43,671; Y2: 41,634; Y3: 42,986. Marcy's effective tax rate was lowest in:",
+    "options": [
+      "Year 1.",
+      "Year 2.",
+      "Year 3."
+    ],
+    "correctIndex": 2,
+    "explanation": "Effective tax rate = Total tax provision / Total EBT: Y1 = 43,671 / 144,863 = 30.1%; Y2 = 41,634 / 159,349 = 26.1%; Y3 = 42,986 / 175,284 = 24.5%. Year 3 is the lowest.",
+    "formula": "$\\text{ETR}_{Y1}=30.1\\%,\\; \\text{ETR}_{Y2}=26.1\\%,\\; \\text{ETR}_{Y3}=24.5\\%$",
+    "trap": "Do not confuse lowest *dollar* tax provision (Year 2: 41,634) with lowest *effective tax rate* (Year 3: 24.5%).",
+    "image": ""
+  },
+  {
+    "id": 536,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 9: Analysis of Income Taxes",
+    "question": "Marcy Corp. (USD thousands): US EBT (Y1/Y2/Y3: 97,321 / 107,053 / 117,758) & US Current+Deferred Tax (Y1: 31,143−5,325; Y2: 34,257−6,002; Y3: 34,739−6,524). Foreign EBT (47,542 / 52,296 / 57,526) & Foreign Current+Deferred Tax (Y1: 17,591+262; Y2: 13,074+305; Y3: 14,382+389). Relative to foreign income, the US effective tax rate was:",
+    "options": [
+      "lower in each year presented.",
+      "higher in each year presented.",
+      "higher in some periods and lower in others."
+    ],
+    "correctIndex": 2,
+    "explanation": "Year 1: US = 26.5% vs Foreign = 37.6% (US lower). Year 2: US = 26.4% vs Foreign = 25.6% (US higher). Year 3: US = 24.0% vs Foreign = 25.7% (US lower).",
+    "formula": "Y1: 26.5% < 37.6% | Y2: 26.4% > 25.6% | Y3: 24.0% < 25.7%",
+    "trap": "Remember to include *both* current and deferred tax components for each jurisdiction before dividing by that jurisdiction's EBT.",
+    "image": ""
+  },
+  {
+    "id": 537,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 9: Analysis of Income Taxes",
+    "question": "Deductible temporary differences could arise when the:",
+    "options": [
+      "taxable income exceeds accounting profit.",
+      "carrying amount of an asset exceeds its tax base.",
+      "financial accounting income tax expense exceeds income taxes payable."
+    ],
+    "correctIndex": 0,
+    "explanation": "Deductible temporary differences create Deferred Tax Assets (DTAs), which arise when taxable income exceeds accounting profit (so taxes payable exceed income tax expense), or when an asset's tax base exceeds its carrying amount.",
+    "formula": "Taxable Income > Accounting Profit $\\implies$ Taxes Payable > Tax Expense $\\implies$ DTA (Deductible Temp. Diff.)",
+    "trap": "You selected C! When accounting tax expense exceeds taxes payable, you owe *more* tax later—that creates a *taxable* temporary difference (DTL), not a deductible one (DTA).",
+    "image": ""
+  },
+  {
+    "id": 538,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 9: Analysis of Income Taxes",
+    "question": "In the current year, a company increased its deferred tax asset by $500,000. During the year, the company most likely:",
+    "options": [
+      "became entitled to a $500,000 tax refund.",
+      "reported a lower accounting profit than taxable income.",
+      "had permanent differences between accounting profit and taxable income."
+    ],
+    "correctIndex": 1,
+    "explanation": "An increase in DTA occurs when current taxable income exceeds accounting profit due to temporary differences—meaning the firm paid more tax now than expensed on the income statement, with expected future tax benefits.",
+    "formula": "$\\Delta\\text{DTA} > 0 \\implies \\text{Accounting Profit} < \\text{Taxable Income}$ (Temporary Difference)",
+    "trap": "A DTA is not a direct cash tax refund (income tax receivable), and permanent differences never create DTAs.",
+    "image": ""
+  },
+  {
+    "id": 539,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 9: Analysis of Income Taxes",
+    "question": "Deferred tax assets could arise when:",
+    "options": [
+      "taxable income exceeds accounting profit.",
+      "the carrying amount of assets exceeds their tax base.",
+      "accounting income tax expense exceeds income taxes payable."
+    ],
+    "correctIndex": 0,
+    "explanation": "Deferred tax assets arise when taxable income exceeds accounting profit (causing income taxes payable to exceed accounting income tax expense), creating future deductible tax benefits.",
+    "formula": "DTA Arises When: Taxable Income > Accounting Profit $\\iff$ Taxes Payable > Income Tax Expense",
+    "trap": "You selected C! Keep the inequality straight: Taxes Payable > Tax Expense = DTA; Tax Expense > Taxes Payable = DTL.",
+    "image": ""
+  },
+  {
+    "id": 540,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 9: Analysis of Income Taxes",
+    "question": "US GAAP data (2014 → 2015): Deferred tax assets $800k → $1,000k; Deferred tax liabilities $700k → $600k; Valuation allowance $400k → $500k. The overall effect on 2015 net income from these changes is closest to a:",
+    "options": [
+      "$200,000 decrease.",
+      "$200,000 increase.",
+      "$300,000 increase."
+    ],
+    "correctIndex": 1,
+    "explanation": "DTA increase (+$200k) reduces tax expense (+$200k to NI); DTL decrease (−$100k) reduces tax expense (+$100k to NI); Valuation allowance increase (+$100k) increases tax expense (−$100k to NI). Net effect on NI = +$200k + $100k − $100k = +$200,000 increase.",
+    "formula": "$\\Delta\\text{NI} = +\\Delta\\text{DTA } (200\\text{k}) - \\Delta\\text{DTL } (-100\\text{k}) - \\Delta\\text{VA } (100\\text{k}) = +\\$200,000$",
+    "trap": "Do not overlook the valuation allowance: an increase in the valuation allowance reduces net DTA and *decreases* net income.",
+    "image": ""
+  },
+  {
+    "id": 541,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 9: Analysis of Income Taxes",
+    "question": "Under US GAAP, the recognition of a valuation allowance for deferred tax assets impacts:",
+    "options": [
+      "the effective tax rate only.",
+      "the statutory tax rate only.",
+      "both the effective tax rate and statutory tax rate."
+    ],
+    "correctIndex": 0,
+    "explanation": "Creating or increasing a valuation allowance reduces net DTAs and raises income tax expense in that period—increasing the reported effective tax rate (Income Tax Expense / Pretax Income). It has no effect on the legislated statutory tax rate.",
+    "formula": "Valuation Allowance ↑ $\\implies$ Tax Expense ↑ $\\implies$ Effective Tax Rate ↑ (Statutory Rate Unchanged)",
+    "trap": "Statutory tax rates are set by tax law, so company-level accounting allowances affect only the *effective* tax rate.",
+    "image": ""
+  },
+  {
+    "id": 542,
+    "topic": "Fixed Income",
+    "module": "Module 4: Fixed-Income Markets for Corporate Issuers",
+    "question": "Which of the following is a benefit to a bank that makes short-term loans and issues asset-backed commercial paper (ABCP)?",
+    "options": [
+      "The bank receives commercial paper when the ABCP is issued.",
+      "Capital costs are reduced by providing undrawn backup liquidity instead of holding the short-term loans to maturity.",
+      "The bank purchases a liquid, short-term note with interest and principal payments from a short-term loan portfolio to which it would otherwise not have direct access."
+    ],
+    "correctIndex": 1,
+    "explanation": "By moving short-term loans into an ABCP structure and providing undrawn backup liquidity instead of holding the loans on balance sheet to maturity, the bank lowers its regulatory capital costs. The bank receives cash (not commercial paper) at issuance; investors buy the short-term notes.",
+    "formula": "ABCP Conduit: Sell Loans + Undrawn Backup Liquidity $\\implies$ Lower Bank Capital Costs",
+    "trap": "Do not confuse the bank's benefit (cash received + lower capital costs) with the investor's benefit (buying a liquid, short-term note backed by loans).",
+    "image": ""
+  },
+  {
+    "id": 543,
+    "topic": "Fixed Income",
+    "module": "Module 4: Fixed-Income Markets for Corporate Issuers",
+    "question": "Ewing Corp. seeks short-term financing via a committed line of credit, but Sycamore Bank will offer only an uncommitted line of credit. Which statement best supports Sycamore's decision?",
+    "options": [
+      "Sycamore will receive an upfront commitment fee on the uncommitted line of credit.",
+      "Sycamore will require less bank capital for the uncommitted line than for the committed line of credit.",
+      "Sycamore can form a syndicate to reduce the amount of committed capital needed under an uncommitted line of credit."
+    ],
+    "correctIndex": 1,
+    "explanation": "Committed lines of credit require banks to hold more regulatory capital than uncommitted lines (though commitments under one year, typically 364 days, minimize that requirement). Upfront commitment fees and syndication apply to *committed* lines.",
+    "formula": "Uncommitted Line $\\implies$ Lower Bank Capital Requirement (No Upfront Commitment Fee)",
+    "trap": "Commitment fees and syndication to share capital requirements belong to *committed* lines of credit, not uncommitted ones.",
+    "image": ""
+  },
+  {
+    "id": 544,
+    "topic": "Fixed Income",
+    "module": "Module 4: Fixed-Income Markets for Corporate Issuers",
+    "question": "A 5-year US Treasury note trades at face value of USD50,000,000. The buyer takes delivery and pays USD50,000,000 at t = 0. Assuming a 45-day repo term (360-day year) and a repo rate of 0.375%, the repurchase price at maturity is closest to:",
+    "options": [
+      "USD50,015,625.",
+      "USD50,023,438.",
+      "USD50,187,500."
+    ],
+    "correctIndex": 1,
+    "explanation": "Repurchase price = USD50,000,000 × [1 + (0.00375 × 45/360)] = USD50,000,000 + USD23,437.50 ≈ USD50,023,438. Using 30 days gives USD50,015,625; omitting the 45/360 time fraction gives USD50,187,500.",
+    "formula": "$\\text{Repurchase Price} = 50,000,000 \\times \\left[1 + 0.00375 \\times \\frac{45}{360}\\right] = \\text{USD } 50,023,438$",
+    "trap": "You selected C (USD50,187,500)! Always scale the annualized repo rate by (repo term / 360) for money market/repo calculations.",
+    "image": ""
+  },
+  {
+    "id": 545,
+    "topic": "Fixed Income",
+    "module": "Module 4: Fixed-Income Markets for Corporate Issuers",
+    "question": "A transaction where a hedge fund enters into a repo by taking a short position in a security with a view that its price will decline relative to the price of another security held is best described as:",
+    "options": [
+      "a reverse repo.",
+      "a triparty repo.",
+      "financing the ownership of a security."
+    ],
+    "correctIndex": 0,
+    "explanation": "From the perspective of the security buyer / cash lender (who borrows the security to sell it short), the transaction is a reverse repurchase agreement (reverse repo). A triparty repo simply involves a third-party agent.",
+    "formula": "Cash Lender / Security Borrower Perspective = Reverse Repo",
+    "trap": "Repo = borrowing cash using a security as collateral; Reverse repo = lending cash / borrowing a security (e.g., to cover a short sale).",
+    "image": ""
+  },
+  {
+    "id": 546,
+    "topic": "Fixed Income",
+    "module": "Module 4: Fixed-Income Markets for Corporate Issuers",
+    "question": "Which of the following is NOT a reason why issuers elect to issue long-term debt as opposed to short-term debt?",
+    "options": [
+      "More stable funding for short-term activities",
+      "Lower interest rates for longer maturities for a given issuer",
+      "More stable funding for long-term needs, such as capital investments"
+    ],
+    "correctIndex": 1,
+    "explanation": "Under normal market conditions, longer maturities carry *higher* yields-to-maturity and *higher* credit spreads for a given issuer—not lower interest rates. Long-term debt is chosen for funding stability (for both long-term and short-term needs).",
+    "formula": "Longer Maturity (Normal Market) $\\implies$ Higher Yield & Higher Credit Spread (Not Lower Rates)",
+    "trap": "You selected C! Read the negative ('NOT a reason'): stable funding for long-term capital investments *is* a primary reason to issue long-term debt; lower interest rates is *not*.",
+    "image": ""
+  },
+  {
+    "id": 547,
+    "topic": "Fixed Income",
+    "module": "Module 4: Fixed-Income Markets for Corporate Issuers",
+    "question": "Which of the following statements about high yield is correct?",
+    "options": [
+      "High-yield investors benefit from higher bond prices as issuer-specific credit spreads fall, but in the case of callable debt, these gains are capped at the original purchase price.",
+      "Issuers in the high-yield market seek to retain financial flexibility by borrowing under leveraged loans with prepayment features or issuing bonds with contingency features.",
+      "Issuers who believe that their creditworthiness will decline frequently choose to issue callable debt, because the value of this contingency feature rises as a firm's borrowing costs rise."
+    ],
+    "correctIndex": 1,
+    "explanation": "High-yield issuers often preserve financial flexibility using prepayable leveraged loans or bonds with contingency features (such as call options). Callable bond upside is capped at the *call price* (not original purchase price), and issuers who expect creditworthiness to *improve* (borrowing costs to fall) favor callable debt.",
+    "formula": "Callable Bond Price Cap = Call Price | Call Option Value ↑ When Issuer Borrowing Costs ↓",
+    "trap": "Price appreciation on callable debt is capped at the *call price*, and the call feature becomes more valuable when borrowing costs *fall* (credit improves).",
+    "image": ""
+  },
+  {
+    "id": 548,
+    "topic": "Fixed Income",
+    "module": "Module 4: Fixed-Income Markets for Corporate Issuers",
+    "question": "Which of the following statements is most accurate? US commercial paper typically:",
+    "options": [
+      "requires the issuer to pledge collateral.",
+      "requires the issuer to have a backup line of credit.",
+      "has a maturity ranging from a few days up to two years."
+    ],
+    "correctIndex": 1,
+    "explanation": "US commercial paper is an unsecured short-term promissory note (no collateral pledged) with maturities typically ranging from a few days up to 270 days. Rating agencies generally require issuers to maintain a bank backup line of credit to mitigate rollover risk.",
+    "formula": "US Commercial Paper: Unsecured + Backup Line of Credit + Maturity $\\le$ 270 Days",
+    "trap": "You selected C (up to two years)! US commercial paper is exempt from SEC registration only up to *270 days*, not two years.",
+    "image": ""
+  },
+  {
+    "id": 549,
+    "topic": "Fixed Income",
+    "module": "Module 4: Fixed-Income Markets for Corporate Issuers",
+    "question": "In a repurchase agreement:",
+    "options": [
+      "only the lender of funds is exposed to credit risk.",
+      "credit risk is eliminated by using highly rated sovereign bonds as collateral.",
+      "the initial margin offers partial protection against changes in the market value of the collateral."
+    ],
+    "correctIndex": 2,
+    "explanation": "Both parties to a repo face counterparty credit risk, and even highly rated sovereign collateral does not eliminate credit risk completely. Initial margin (excess collateral relative to cash lent, i.e., haircut) provides partial protection against collateral value declines.",
+    "formula": "Initial Margin / Haircut = Excess Collateral $\\implies$ Partial Protection Against Collateral Price Drop",
+    "trap": "Collateral reduces—but never eliminates—credit risk, and *both* the cash lender and cash borrower bear counterparty risk.",
+    "image": ""
   }
 ]
