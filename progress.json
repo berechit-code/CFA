@@ -4241,11 +4241,12 @@
       "responses": {}
     },
     "2026-12-19": {
-      "count": 15,
-      "correct": 11,
+      "count": 16,
+      "correct": 12,
       "answeredIds": [
         314,
-        309
+        309,
+        426
       ],
       "responses": {
         "309": {
@@ -4257,6 +4258,11 @@
           "selectedIndex": 2,
           "isCorrect": true,
           "timestamp": 1797684680400
+        },
+        "426": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1797684705333
         }
       }
     }
@@ -6423,10 +6429,10 @@
       "timestamp": 1797199866285
     },
     "426": {
-      "selectedIndex": 1,
-      "isCorrect": false,
-      "dateISO": "2026-12-15",
-      "timestamp": 1797371065592
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-19",
+      "timestamp": 1797684705333
     },
     "458": {
       "selectedIndex": 2,
@@ -12657,15 +12663,20 @@
       ]
     },
     "426": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 1,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-15",
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-19",
       "history": [
         {
           "date": "2026-12-15",
           "isCorrect": false,
+          "topic": "Quantitative Methods"
+        },
+        {
+          "date": "2026-12-19",
+          "isCorrect": true,
           "topic": "Quantitative Methods"
         }
       ]
@@ -12753,5 +12764,5 @@
     "Derivatives__5": true,
     "Financial Statement Analysis__8": true
   },
-  "lastUpdated": 1797684689600
+  "lastUpdated": 1797684705333
 }
