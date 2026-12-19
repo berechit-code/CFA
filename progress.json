@@ -4241,10 +4241,18 @@
       "responses": {}
     },
     "2026-12-19": {
-      "count": 13,
-      "correct": 9,
-      "answeredIds": [],
-      "responses": {}
+      "count": 14,
+      "correct": 10,
+      "answeredIds": [
+        314
+      ],
+      "responses": {
+        "314": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1797684680400
+        }
+      }
     }
   },
   "answeredMap": {
@@ -6091,10 +6099,10 @@
       "timestamp": 1796633222385
     },
     "314": {
-      "selectedIndex": 1,
-      "isCorrect": false,
-      "dateISO": "2026-12-16",
-      "timestamp": 1797457191234
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-19",
+      "timestamp": 1797684680400
     },
     "315": {
       "selectedIndex": 1,
@@ -11836,15 +11844,20 @@
       ]
     },
     "314": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 1,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-16",
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-19",
       "history": [
         {
           "date": "2026-12-16",
           "isCorrect": false,
+          "topic": "Ethical and Professional Standards"
+        },
+        {
+          "date": "2026-12-19",
+          "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         }
       ]
@@ -12729,5 +12742,5 @@
     "Derivatives__5": true,
     "Financial Statement Analysis__8": true
   },
-  "lastUpdated": 1797684666789
+  "lastUpdated": 1797684680400
 }
