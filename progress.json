@@ -4303,7 +4303,7 @@
       }
     },
     "2026-12-20": {
-      "count": 94,
+      "count": 95,
       "correct": 63,
       "answeredIds": [
         313,
@@ -4381,7 +4381,8 @@
         381,
         331,
         562,
-        495
+        495,
+        484
       ],
       "responses": {
         "9": {
@@ -4598,6 +4599,11 @@
           "selectedIndex": 2,
           "isCorrect": false,
           "timestamp": 1797789902196
+        },
+        "484": {
+          "selectedIndex": 2,
+          "isCorrect": false,
+          "timestamp": 1797791692788
         },
         "485": {
           "selectedIndex": 1,
@@ -7143,6 +7149,12 @@
       "isCorrect": false,
       "dateISO": "2026-12-20",
       "timestamp": 1797789902196
+    },
+    "484": {
+      "selectedIndex": 2,
+      "isCorrect": false,
+      "dateISO": "2026-12-20",
+      "timestamp": 1797791692788
     },
     "485": {
       "selectedIndex": 1,
@@ -14164,6 +14176,20 @@
         }
       ]
     },
+    "484": {
+      "attempts": 1,
+      "wrongCount": 1,
+      "lastIsCorrect": false,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-20",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "isCorrect": false,
+          "topic": "Financial Statement Analysis"
+        }
+      ]
+    },
     "485": {
       "attempts": 1,
       "wrongCount": 1,
@@ -14717,5 +14743,5 @@
     "Fixed Income__4": true,
     "Fixed Income__6": true
   },
-  "lastUpdated": 1797791671239
+  "lastUpdated": 1797791692788
 }
