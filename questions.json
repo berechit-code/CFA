@@ -8910,5 +8910,165 @@
     "formula": "Quasi-Governmental / Agency Bonds ⇒ Repaid by Issuer / Project Cash Flows (Sovereign Support Secondary)",
     "trap": "You selected B (governmental body below national level)! Sub-national government bonds are *non-sovereign* bonds, whereas quasi-governmental bonds are issued by government *agencies*.",
     "image": ""
+  },
+  {
+    "id": 558,
+    "topic": "Fixed Income",
+    "module": "Module 7: Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "question": "A bond issued by RTR pays a quarterly coupon of 3.25%, has three years to maturity, and is currently trading at 97.28. The semiannual bond basis yield is closest to:",
+    "options": [
+      "1.055%.",
+      "2.121%.",
+      "4.242%."
+    ],
+    "correctIndex": 2,
+    "explanation": "First solve for the quarterly periodic yield (N=12, PMT=0.8125, PV=-97.28, FV=100) to get 1.0550% per quarter, or 4.2200% annualized (APR_4). Converting to a semiannual bond basis: (1 + 0.042200/4)^4 = (1 + APR_2/2)^2 gives APR_2 = 4.242%.",
+    "formula": "$\\left(1 + \\frac{\\text{APR}_4}{4}\\right)^4 = \\left(1 + \\frac{\\text{APR}_2}{2}\\right)^2 \\implies \\text{APR}_2 = 2\\left[(1.01055)^2 - 1\\right] = 4.242\\%$",
+    "trap": "You selected B (2.121%)! That is the *semiannual periodic* yield (APR_2 / 2), not the annualized semiannual bond basis yield (multiply by 2).",
+    "image": ""
+  },
+  {
+    "id": 559,
+    "topic": "Fixed Income",
+    "module": "Module 7: Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "question": "A 3-year, 2.25% annual coupon bond issued by QWE Company has a YTM of 2.707%. The 3-year swap rate is 1.840%, and government spot rates are 1Y: 0.899%, 2Y: 1.260%, 3Y: 1.904%. The G-spread (in basis points) for the QWE bond is closest to:",
+    "options": [
+      "80.",
+      "87.",
+      "135."
+    ],
+    "correctIndex": 0,
+    "explanation": "The G-spread is the yield spread over the benchmark government bond yield of the same maturity: 2.707% − 1.904% = 0.803% ≈ 80 bps. 87 bps is the I-spread (over the swap rate).",
+    "formula": "$\\text{G-spread} = \\text{YTM}_{\\text{corp}} - \\text{YTM}_{\\text{gov}} = 2.707\\% - 1.904\\% = 80.3\\text{ bps}$",
+    "trap": "You selected B (87 bps)! Do not confuse G-spread (vs. *Government* benchmark) with I-spread (vs. *Swap* rate).",
+    "image": ""
+  },
+  {
+    "id": 560,
+    "topic": "Fixed Income",
+    "module": "Module 7: Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "question": "For the same 3-year QWE Company bond (YTM = 2.707%, 2.25% annual coupon, 3-year swap rate = 1.840%, 3-year government rate = 1.904%), the I-spread (in basis points) is closest to:",
+    "options": [
+      "46.",
+      "80.",
+      "87."
+    ],
+    "correctIndex": 2,
+    "explanation": "The I-spread (interpolated spread) is the bond's yield-to-maturity minus the standard swap rate of the same currency and tenor: 2.707% − 1.840% = 0.867% ≈ 87 bps.",
+    "formula": "$\\text{I-spread} = \\text{YTM}_{\\text{corp}} - \\text{Swap Rate} = 2.707\\% - 1.840\\% = 86.7\\text{ bps}$",
+    "trap": "You selected A (46 bps)! That is YTM minus coupon rate (2.707% − 2.250%), not the spread over the swap curve.",
+    "image": ""
+  },
+  {
+    "id": 561,
+    "topic": "Fixed Income",
+    "module": "Module 7: Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "question": "If the price of the 3-year, 2.25% annual coupon QWE bond is 98.70% of par (government spot rates: 1Y: 0.899%, 2Y: 1.260%, 3Y: 1.904%), its Z-spread (in basis points) is closest to:",
+    "options": [
+      "80.",
+      "82.",
+      "87."
+    ],
+    "correctIndex": 1,
+    "explanation": "The Z-spread (zero-volatility spread) is the constant spread Z added to each maturity's government spot rate so that the discounted cash flows equal the bond price: 2.25/(1+0.00899+Z) + 2.25/(1+0.01260+Z)^2 + 102.25/(1+0.01904+Z)^3 = 98.70, yielding Z ≈ 0.0082 = 82 bps.",
+    "formula": "$98.70 = \\frac{2.25}{1.00899 + Z} + \\frac{2.25}{(1.01260 + Z)^2} + \\frac{102.25}{(1.01904 + Z)^3} \\implies Z \\approx 82\\text{ bps}$",
+    "trap": "Unlike G-spread (80 bps) and I-spread (87 bps), which compare YTM to a single maturity benchmark rate, the Z-spread is added constantly across the entire *spot curve*.",
+    "image": ""
+  },
+  {
+    "id": 562,
+    "topic": "Fixed Income",
+    "module": "Module 7: Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "question": "If a semi-annual pay bond has a yield-to-maturity of 7.5%, the yield-to-maturity based on quarterly compounding is closest to:",
+    "options": [
+      "7.30%.",
+      "7.43%.",
+      "7.57%."
+    ],
+    "correctIndex": 1,
+    "explanation": "Equate effective annual yields: (1 + 0.075/2)^2 = (1 + APR_4/4)^4 => 1.0375^(0.5) = 1 + APR_4/4 => APR_4 = 4 × (1.018577 − 1) = 7.43%.",
+    "formula": "$\\left(1 + \\frac{0.075}{2}\\right)^2 = \\left(1 + \\frac{\\text{APR}_4}{4}\\right)^4 \\implies \\text{APR}_4 = 7.43\\%$",
+    "trap": "More frequent compounding always requires a slightly *lower* stated APR to match the same effective annual yield (7.43% < 7.50%).",
+    "image": ""
+  },
+  {
+    "id": 563,
+    "topic": "Fixed Income",
+    "module": "Module 7: Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "question": "Consider a $100 par value bond with an 8% coupon paid annually, maturing in 20 years. If the bond currently sells for $96.47, the yield to maturity is closest to:",
+    "options": [
+      "7.41%.",
+      "8.29%.",
+      "8.37%."
+    ],
+    "correctIndex": 2,
+    "explanation": "Using TVM inputs (N=20, PV=-96.47, PMT=8, FV=100), CPT I/Y gives 8.37%. Because the bond trades at a discount, YTM (8.37%) exceeds both the coupon rate (8.00%) and the current yield ($8 / $96.47 = 8.29%).",
+    "formula": "Discount Bond: $\\text{YTM } (8.37\\%) > \\text{Current Yield } (8.29\\%) > \\text{Coupon Rate } (8.00\\%)$",
+    "trap": "You selected B (8.29%)! That is the *current yield* ($8/$96.47), which ignores the capital gain to par at maturity.",
+    "image": ""
+  },
+  {
+    "id": 564,
+    "topic": "Fixed Income",
+    "module": "Module 7: Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "question": "For a given currency and tenor, a bond's yield spread over the standard swap rate is best described as the:",
+    "options": [
+      "I-spread.",
+      "G-spread.",
+      "Z-spread."
+    ],
+    "correctIndex": 0,
+    "explanation": "The I-spread (interpolated spread) measures the yield spread of a bond over the standard swap rate in the same currency and tenor. G-spread is over the government bond yield; Z-spread is the constant spread over the spot curve.",
+    "formula": "I-spread = Spread over Swap Curve | G-spread = Spread over Gov. Bond | Z-spread = Constant Spread over Spot Curve",
+    "trap": "Remember the initials: **G**-spread = **G**overnment, **I**-spread = **I**nterest-rate swap (interpolated), **Z**-spread = **Z**ero-volatility spot curve.",
+    "image": ""
+  },
+  {
+    "id": 565,
+    "topic": "Fixed Income",
+    "module": "Module 7: Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "question": "The sum of the coupon payments over a year divided by the flat price of a bond is best defined as:",
+    "options": [
+      "true yield.",
+      "simple yield.",
+      "current yield."
+    ],
+    "correctIndex": 2,
+    "explanation": "Current yield (also called income or running yield) equals annual coupon payments divided by the bond's flat price. Simple yield adds straight-line amortization of the discount/premium, and true yield is IRR using exact calendar dates including holidays/weekends.",
+    "formula": "$\\text{Current Yield} = \\frac{\\text{Annual Coupon Payments}}{\\text{Flat Price}}$",
+    "trap": "You selected B (simple yield)! *Simple yield* includes straight-line amortization of the discount/premium to maturity; *current yield* is purely coupon / flat price.",
+    "image": ""
+  },
+  {
+    "id": 566,
+    "topic": "Fixed Income",
+    "module": "Module 7: Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "question": "Stellar Corp. issued $100 par value deferred coupon bonds with no coupons in Years 1–4, followed by 8% annual coupons in Years 5–10. If priced at $87.00, the yield to maturity is closest to:",
+    "options": [
+      "6.0%.",
+      "8.0%.",
+      "10.1%."
+    ],
+    "correctIndex": 0,
+    "explanation": "Solving 87.00 = sum(8/(1+r)^t for t=5..10) + 100/(1+r)^10 yields r ≈ 6.0%. Treating it as a regular 10-year coupon bond priced at $87 would wrongly inflate the YTM to 10.1%.",
+    "formula": "$87.00 = \\sum_{t=5}^{10} \\frac{8}{(1+r)^t} + \\frac{100}{(1+r)^{10}} \\implies r \\approx 6.0\\%$",
+    "trap": "Be sure to enter CF0 = -87, CF1..CF4 = 0, CF5..CF9 = 8, CF10 = 108 in the cash flow worksheet rather than using the TVM PMT key.",
+    "image": ""
+  },
+  {
+    "id": 567,
+    "topic": "Fixed Income",
+    "module": "Module 7: Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "question": "The factor least likely to influence the yield spread on an option-free, fixed-rate bond is a change in the:",
+    "options": [
+      "liquidity of the bond.",
+      "expected inflation rate.",
+      "credit risk of the issuer."
+    ],
+    "correctIndex": 1,
+    "explanation": "Expected inflation drives the risk-free *benchmark* yield (affecting both sovereign and corporate yields alike), rather than the *yield spread* above the benchmark. Issuer credit risk and bond liquidity directly affect the yield spread.",
+    "formula": "Bond YTM = Benchmark Rate (Expected Inflation, Real Rate) + Yield Spread (Credit Risk, Liquidity)",
+    "trap": "Macro factors like expected inflation shift the *benchmark* curve; issuer- and bond-specific factors (credit, liquidity) shift the *spread*.",
+    "image": ""
   }
 ]
