@@ -4324,9 +4324,9 @@
           "timestamp": 1797789740328
         },
         "215": {
-          "selectedIndex": 1,
-          "isCorrect": false,
-          "timestamp": 1797789765830
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1797789771029
         },
         "232": {
           "selectedIndex": 0,
@@ -5657,10 +5657,10 @@
       "timestamp": 1794775715058
     },
     "215": {
-      "selectedIndex": 1,
-      "isCorrect": false,
+      "selectedIndex": 2,
+      "isCorrect": true,
       "dateISO": "2026-12-20",
-      "timestamp": 1797789765830
+      "timestamp": 1797789771029
     },
     "216": {
       "selectedIndex": 2,
@@ -10548,10 +10548,10 @@
       ]
     },
     "215": {
-      "attempts": 6,
+      "attempts": 7,
       "wrongCount": 3,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 1,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
       "lastAnsweredDate": "2026-12-20",
       "history": [
         {
@@ -10582,6 +10582,11 @@
         {
           "date": "2026-12-20",
           "isCorrect": false,
+          "topic": "Equities"
+        },
+        {
+          "date": "2026-12-20",
+          "isCorrect": true,
           "topic": "Equities"
         }
       ]
@@ -13031,5 +13036,5 @@
     "Fixed Income__4": true,
     "Fixed Income__6": true
   },
-  "lastUpdated": 1797789765830
+  "lastUpdated": 1797789771029
 }
