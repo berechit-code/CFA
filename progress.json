@@ -4303,7 +4303,7 @@
       }
     },
     "2026-12-20": {
-      "count": 80,
+      "count": 81,
       "correct": 53,
       "answeredIds": [
         313,
@@ -4367,7 +4367,8 @@
         547,
         402,
         437,
-        436
+        436,
+        517
       ],
       "responses": {
         "9": {
@@ -4599,6 +4600,11 @@
           "selectedIndex": 2,
           "isCorrect": true,
           "timestamp": 1797791161692
+        },
+        "517": {
+          "selectedIndex": 1,
+          "isCorrect": false,
+          "timestamp": 1797791296224
         },
         "519": {
           "selectedIndex": 2,
@@ -7077,6 +7083,12 @@
       "isCorrect": true,
       "dateISO": "2026-12-20",
       "timestamp": 1797791161692
+    },
+    "517": {
+      "selectedIndex": 1,
+      "isCorrect": false,
+      "dateISO": "2026-12-20",
+      "timestamp": 1797791296224
     },
     "519": {
       "selectedIndex": 2,
@@ -14033,6 +14045,20 @@
         }
       ]
     },
+    "517": {
+      "attempts": 1,
+      "wrongCount": 1,
+      "lastIsCorrect": false,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-20",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "isCorrect": false,
+          "topic": "Economics"
+        }
+      ]
+    },
     "519": {
       "attempts": 1,
       "wrongCount": 0,
@@ -14343,5 +14369,5 @@
     "Fixed Income__4": true,
     "Fixed Income__6": true
   },
-  "lastUpdated": 1797791268425
+  "lastUpdated": 1797791296224
 }
