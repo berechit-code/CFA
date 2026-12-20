@@ -4303,8 +4303,8 @@
       }
     },
     "2026-12-20": {
-      "count": 33,
-      "correct": 21,
+      "count": 34,
+      "correct": 22,
       "answeredIds": [
         313,
         268,
@@ -4320,13 +4320,19 @@
         551,
         9,
         386,
-        131
+        131,
+        127
       ],
       "responses": {
         "9": {
           "selectedIndex": 0,
           "isCorrect": true,
           "timestamp": 1797789792630
+        },
+        "127": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1797789814839
         },
         "131": {
           "selectedIndex": 2,
@@ -5161,8 +5167,8 @@
     "127": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-12-12",
-      "timestamp": 1797084987654
+      "dateISO": "2026-12-20",
+      "timestamp": 1797789814839
     },
     "128": {
       "selectedIndex": 2,
@@ -9109,11 +9115,11 @@
       ]
     },
     "127": {
-      "attempts": 5,
+      "attempts": 6,
       "wrongCount": 2,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-12-12",
+      "lastAnsweredDate": "2026-12-20",
       "history": [
         {
           "date": "2026-11-13",
@@ -9137,6 +9143,11 @@
         },
         {
           "date": "2026-12-12",
+          "isCorrect": true,
+          "topic": "Portfolio Construction"
+        },
+        {
+          "date": "2026-12-20",
           "isCorrect": true,
           "topic": "Portfolio Construction"
         }
@@ -13136,5 +13147,5 @@
     "Fixed Income__4": true,
     "Fixed Income__6": true
   },
-  "lastUpdated": 1797789803296
+  "lastUpdated": 1797789814839
 }
