@@ -4310,9 +4310,9 @@
       ],
       "responses": {
         "313": {
-          "selectedIndex": 2,
-          "isCorrect": false,
-          "timestamp": 1797788678952
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1797788689384
         }
       }
     }
@@ -6155,10 +6155,10 @@
       "timestamp": 1795119712726
     },
     "313": {
-      "selectedIndex": 2,
-      "isCorrect": false,
+      "selectedIndex": 1,
+      "isCorrect": true,
       "dateISO": "2026-12-20",
-      "timestamp": 1797788678952
+      "timestamp": 1797788689384
     },
     "314": {
       "selectedIndex": 2,
@@ -11908,10 +11908,10 @@
       ]
     },
     "313": {
-      "attempts": 3,
+      "attempts": 4,
       "wrongCount": 2,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 2,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
       "lastAnsweredDate": "2026-12-20",
       "history": [
         {
@@ -11927,6 +11927,11 @@
         {
           "date": "2026-12-20",
           "isCorrect": false,
+          "topic": "Ethical and Professional Standards"
+        },
+        {
+          "date": "2026-12-20",
+          "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         }
       ]
@@ -12866,5 +12871,5 @@
     "Fixed Income__3": true,
     "Fixed Income__4": true
   },
-  "lastUpdated": 1797788678952
+  "lastUpdated": 1797788689384
 }
