@@ -4303,10 +4303,18 @@
       }
     },
     "2026-12-20": {
-      "count": 8,
+      "count": 9,
       "correct": 6,
-      "answeredIds": [],
-      "responses": {}
+      "answeredIds": [
+        313
+      ],
+      "responses": {
+        "313": {
+          "selectedIndex": 2,
+          "isCorrect": false,
+          "timestamp": 1797788678952
+        }
+      }
     }
   },
   "answeredMap": {
@@ -6147,10 +6155,10 @@
       "timestamp": 1795119712726
     },
     "313": {
-      "selectedIndex": 1,
-      "isCorrect": true,
-      "dateISO": "2026-12-07",
-      "timestamp": 1796633222385
+      "selectedIndex": 2,
+      "isCorrect": false,
+      "dateISO": "2026-12-20",
+      "timestamp": 1797788678952
     },
     "314": {
       "selectedIndex": 2,
@@ -11900,11 +11908,11 @@
       ]
     },
     "313": {
-      "attempts": 2,
-      "wrongCount": 1,
-      "lastIsCorrect": true,
-      "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-07",
+      "attempts": 3,
+      "wrongCount": 2,
+      "lastIsCorrect": false,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-20",
       "history": [
         {
           "date": "2026-11-25",
@@ -11914,6 +11922,11 @@
         {
           "date": "2026-12-07",
           "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        },
+        {
+          "date": "2026-12-20",
+          "isCorrect": false,
           "topic": "Ethical and Professional Standards"
         }
       ]
@@ -12853,5 +12866,5 @@
     "Fixed Income__3": true,
     "Fixed Income__4": true
   },
-  "lastUpdated": 1797788667200
+  "lastUpdated": 1797788678952
 }
