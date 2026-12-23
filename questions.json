@@ -9070,5 +9070,101 @@
     "formula": "Bond YTM = Benchmark Rate (Expected Inflation, Real Rate) + Yield Spread (Credit Risk, Liquidity)",
     "trap": "Macro factors like expected inflation shift the *benchmark* curve; issuer- and bond-specific factors (credit, liquidity) shift the *spread*.",
     "image": ""
+  },
+  {
+    "id": 568,
+    "topic": "Corporate Finance",
+    "module": "Module 7: Business Models",
+    "question": "The sequence of processes involved in the creation of a product, both within and external to a firm, including all the steps involved in producing a physical product and delivering it to the end customer, regardless of whether those steps are performed by a single firm, is referred to as the:",
+    "options": [
+      "value chain.",
+      "supply chain.",
+      "business model."
+    ],
+    "correctIndex": 1,
+    "explanation": "A company's supply chain is the entire network/system inside and outside the firm involved in producing a product or service and delivering it to the end customer. The value chain refers specifically to the systems and processes *within* a firm that create value for customers.",
+    "formula": "Supply Chain = Internal + External Steps to Produce & Deliver | Value Chain = Internal Value-Creating Processes",
+    "trap": "You selected A (value chain)! Think *supply* chain for external + internal end-to-end delivery; *value* chain for internal firm processes.",
+    "image": ""
+  },
+  {
+    "id": 569,
+    "topic": "Corporate Finance",
+    "module": "Module 7: Business Models",
+    "question": "The flow of finished goods from manufacturer to wholesaler, retailer, and finally to the end customer best describes a(n):",
+    "options": [
+      "direct sales strategy.",
+      "omnichannel strategy.",
+      "traditional channel strategy."
+    ],
+    "correctIndex": 2,
+    "explanation": "A traditional channel strategy moves finished goods sequentially through physical intermediaries—manufacturer → wholesaler → retailer → end customer—with the product bought and sold at each stage. Direct sales bypass intermediaries, and omnichannel combines digital and physical channels.",
+    "formula": "Traditional Channel: Manufacturer $\\to$ Wholesaler $\\to$ Retailer $\\to$ End Customer",
+    "trap": "Distinguish traditional (multi-stage intermediaries), direct (no intermediaries), and omnichannel (integrated online + in-store).",
+    "image": ""
+  },
+  {
+    "id": 570,
+    "topic": "Corporate Finance",
+    "module": "Module 7: Business Models",
+    "question": "Which of the following strategies is most common in business-to-business (B2B) markets where the universe of potential customers is relatively small and easily reached?",
+    "options": [
+      "Direct sales",
+      "Omnichannel",
+      "Traditional channel"
+    ],
+    "correctIndex": 0,
+    "explanation": "Direct sales is most common in B2B markets with a relatively small, identifiable, and easily reached universe of potential customers, where bypassing intermediaries allows dedicated relationship management.",
+    "formula": "Small, Targeted B2B Customer Base $\\implies$ Direct Sales Strategy",
+    "trap": "You selected B (omnichannel)! Omnichannel serves broad consumer retail blending digital and physical touchpoints; small B2B markets rely on *direct sales*.",
+    "image": ""
+  },
+  {
+    "id": 571,
+    "topic": "Corporate Finance",
+    "module": "Module 7: Business Models",
+    "question": "When analyzing a company, analysts should:",
+    "options": [
+      "ignore the company's business model.",
+      "develop their own understanding of the company's business model.",
+      "rely on management's description of the company's business model."
+    ],
+    "correctIndex": 1,
+    "explanation": "A clear grasp of the business model helps the analyst assess operations, strategy, customers, partners, risks, and financial profile—so analysts must independently develop their own understanding rather than uncritically relying on management's narrative.",
+    "formula": "Independent Analysis > Relying Solely on Management's Business Model Narrative",
+    "trap": "You selected C! Never rely uncritically on management's description—analysts should independently verify and form their own view.",
+    "image": ""
+  },
+  {
+    "id": 572,
+    "topic": "Corporate Finance",
+    "module": "Module 7: Business Models",
+    "question": "A pricing approach where a company simultaneously charges different prices to different customers based on purchase volume is best referred to as:",
+    "options": [
+      "tiered pricing.",
+      "bundled pricing.",
+      "dynamic pricing."
+    ],
+    "correctIndex": 0,
+    "explanation": "Tiered pricing charges different prices simultaneously to different buyers based on volume purchased. Bundled pricing combines multiple products/services into one package, and dynamic pricing varies prices over *time* (e.g., off-peak or surge pricing).",
+    "formula": "Tiered = Volume-Based | Bundled = Combined Products | Dynamic = Time-Based",
+    "trap": "Look at the driver: *volume* = tiered pricing; *time of purchase* = dynamic pricing; *multiple products together* = bundled pricing.",
+    "image": ""
+  },
+  {
+    "id": 573,
+    "topic": "Corporate Finance",
+    "module": "Module 7: Business Models",
+    "question": "Which best describes business growth that attracts more customers and merchants, contributing to further growth in the business?",
+    "options": [
+      "Crowdsourcing",
+      "A one-sided network",
+      "A multi-sided network"
+    ],
+    "correctIndex": 2,
+    "explanation": "A multi-sided (two-sided) network connects distinct user groups—such as customers and merchants—where growth on one side attracts more participants on the other side, creating compounding network effects. One-sided networks connect only one type of user, and crowdsourcing relies on user communities contributing directly to the product.",
+    "formula": "More Customers $\\leftrightarrow$ More Merchants $\\implies$ Multi-Sided Network Effects",
+    "trap": "Two distinct groups benefiting each other (buyers + sellers/merchants) = *multi-sided* network; a single user type interacting with peers = *one-sided* network.",
+    "image": ""
   }
 ]
