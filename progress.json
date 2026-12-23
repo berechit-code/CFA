@@ -4779,8 +4779,8 @@
       "responses": {}
     },
     "2026-12-23": {
-      "count": 9,
-      "correct": 8,
+      "count": 10,
+      "correct": 9,
       "answeredIds": [
         259,
         313,
@@ -4790,7 +4790,8 @@
         295,
         285,
         152,
-        215
+        215,
+        234
       ],
       "responses": {
         "152": {
@@ -4802,6 +4803,11 @@
           "selectedIndex": 2,
           "isCorrect": true,
           "timestamp": 1798053033229
+        },
+        "234": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1798053261341
         },
         "259": {
           "selectedIndex": 1,
@@ -6243,8 +6249,8 @@
     "234": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-12-13",
-      "timestamp": 1797193861592
+      "dateISO": "2026-12-23",
+      "timestamp": 1798053261341
     },
     "235": {
       "selectedIndex": 1,
@@ -11763,11 +11769,11 @@
       ]
     },
     "234": {
-      "attempts": 3,
+      "attempts": 4,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-13",
+      "lastAnsweredDate": "2026-12-23",
       "history": [
         {
           "date": "2026-11-18",
@@ -11781,6 +11787,11 @@
         },
         {
           "date": "2026-12-13",
+          "isCorrect": true,
+          "topic": "Equities"
+        },
+        {
+          "date": "2026-12-23",
           "isCorrect": true,
           "topic": "Equities"
         }
@@ -14841,5 +14852,5 @@
     "Fixed Income__4": true,
     "Fixed Income__6": true
   },
-  "lastUpdated": 1798053033229
+  "lastUpdated": 1798053261341
 }
