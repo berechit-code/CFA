@@ -4779,8 +4779,8 @@
       "responses": {}
     },
     "2026-12-23": {
-      "count": 14,
-      "correct": 13,
+      "count": 15,
+      "correct": 14,
       "answeredIds": [
         259,
         313,
@@ -4795,13 +4795,19 @@
         546,
         566,
         68,
-        398
+        398,
+        131
       ],
       "responses": {
         "68": {
           "selectedIndex": 0,
           "isCorrect": true,
           "timestamp": 1798053377805
+        },
+        "131": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1798053396823
         },
         "152": {
           "selectedIndex": 2,
@@ -5653,10 +5659,10 @@
       "timestamp": 1794222074693
     },
     "131": {
-      "selectedIndex": 2,
-      "isCorrect": false,
-      "dateISO": "2026-12-20",
-      "timestamp": 1797789803296
+      "selectedIndex": 0,
+      "isCorrect": true,
+      "dateISO": "2026-12-23",
+      "timestamp": 1798053396823
     },
     "132": {
       "selectedIndex": 2,
@@ -10088,11 +10094,11 @@
       ]
     },
     "131": {
-      "attempts": 4,
+      "attempts": 5,
       "wrongCount": 3,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-20",
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 0,
+      "lastAnsweredDate": "2026-12-23",
       "history": [
         {
           "date": "2026-11-13",
@@ -10112,6 +10118,11 @@
         {
           "date": "2026-12-20",
           "isCorrect": false,
+          "topic": "Portfolio Construction"
+        },
+        {
+          "date": "2026-12-23",
+          "isCorrect": true,
           "topic": "Portfolio Construction"
         }
       ]
@@ -14926,5 +14937,5 @@
     "Fixed Income__4": true,
     "Fixed Income__6": true
   },
-  "lastUpdated": 1798053385940
+  "lastUpdated": 1798053396823
 }
