@@ -4779,8 +4779,8 @@
       "responses": {}
     },
     "2026-12-23": {
-      "count": 13,
-      "correct": 12,
+      "count": 14,
+      "correct": 13,
       "answeredIds": [
         259,
         313,
@@ -4794,7 +4794,8 @@
         234,
         546,
         566,
-        68
+        68,
+        398
       ],
       "responses": {
         "68": {
@@ -4841,6 +4842,11 @@
           "selectedIndex": 0,
           "isCorrect": true,
           "timestamp": 1798052927035
+        },
+        "398": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1798053385940
         },
         "426": {
           "selectedIndex": 2,
@@ -7093,10 +7099,10 @@
       "timestamp": 1797458341790
     },
     "398": {
-      "selectedIndex": 1,
-      "isCorrect": false,
-      "dateISO": "2026-12-20",
-      "timestamp": 1797790622677
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-23",
+      "timestamp": 1798053385940
     },
     "399": {
       "selectedIndex": 0,
@@ -13956,15 +13962,20 @@
       ]
     },
     "398": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 1,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-20",
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-23",
       "history": [
         {
           "date": "2026-12-20",
           "isCorrect": false,
+          "topic": "Alternative Investments"
+        },
+        {
+          "date": "2026-12-23",
+          "isCorrect": true,
           "topic": "Alternative Investments"
         }
       ]
@@ -14915,5 +14926,5 @@
     "Fixed Income__4": true,
     "Fixed Income__6": true
   },
-  "lastUpdated": 1798053377805
+  "lastUpdated": 1798053385940
 }
