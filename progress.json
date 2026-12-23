@@ -4907,8 +4907,8 @@
       }
     },
     "2026-12-22": {
-      "count": 7,
-      "correct": 4,
+      "count": 20,
+      "correct": 14,
       "answeredIds": [],
       "responses": {}
     }
@@ -14999,5 +14999,5 @@
     "Fixed Income__6": true,
     "Corporate Finance__6": true
   },
-  "lastUpdated": 1798060337143
+  "lastUpdated": 1798060971842
 }
