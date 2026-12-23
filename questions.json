@@ -9166,5 +9166,213 @@
     "formula": "More Customers $\\leftrightarrow$ More Merchants $\\implies$ Multi-Sided Network Effects",
     "trap": "Two distinct groups benefiting each other (buyers + sellers/merchants) = *multi-sided* network; a single user type interacting with peers = *one-sided* network.",
     "image": ""
+  },
+  {
+    "id": 574,
+    "topic": "Corporate Finance",
+    "module": "Module 4: Working Capital and Liquidity",
+    "question": "An issuer changing its credit terms for customers from 2/10, net 30 to 2/10, net 40 will most likely experience:",
+    "options": [
+      "a pull on its liquidity.",
+      "a drag on its liquidity.",
+      "no change in its liquidity."
+    ],
+    "correctIndex": 1,
+    "explanation": "Lengthening the net payment window from 30 to 40 days slows cash inflows from customers, increasing accounts receivable and lengthening the cash conversion cycle—a drag on liquidity rather than a pull.",
+    "formula": "Longer Customer Credit Window $\\implies$ Slower Receipts / Higher AR $\\implies$ Drag on Liquidity",
+    "trap": "You selected A (a pull on its liquidity)! Slower cash collections from customers are a *drag* on liquidity; faster cash outflows or tighter credit lines are *pulls*.",
+    "image": ""
+  },
+  {
+    "id": 575,
+    "topic": "Corporate Finance",
+    "module": "Module 4: Working Capital and Liquidity",
+    "question": "Which of the following will most likely decrease an issuer's cash conversion cycle? An increase in its days:",
+    "options": [
+      "sales outstanding.",
+      "of inventory on hand.",
+      "payable outstanding."
+    ],
+    "correctIndex": 2,
+    "explanation": "Cash conversion cycle (CCC) = DOH + DSO − DPO. Increasing Days Payable Outstanding (DPO) delays cash outflows to suppliers and therefore shortens (decreases) the CCC, whereas higher DSO or DOH increases it.",
+    "formula": "$\\text{CCC} = \\text{DOH} + \\text{DSO} - \\text{DPO} \\implies \\text{DPO } \\uparrow \\implies \\text{CCC } \\downarrow$",
+    "trap": "DPO is *subtracted* in the CCC formula—paying suppliers later reduces the cash conversion cycle.",
+    "image": ""
+  },
+  {
+    "id": 576,
+    "topic": "Corporate Finance",
+    "module": "Module 4: Working Capital and Liquidity",
+    "question": "Balance sheet data: Issuer A (Cash 100, Mkt. Sec. 20, AR 300, Inv. 500, Prepaid 50, AP 400, Accrued 40); Issuer B (Cash 120, Mkt. Sec. 10, AR 300, Inv. 600, Prepaid 0, AP 500, Accrued 200); Issuer C (Cash 50, Mkt. Sec. 20, AR 200, Inv. 300, Prepaid 10, AP 300, Accrued 0). Which issuer is most liquid based on the quick ratio?",
+    "options": [
+      "Issuer A",
+      "Issuer B",
+      "Issuer C"
+    ],
+    "correctIndex": 0,
+    "explanation": "Quick ratio = (Cash + Marketable securities + Receivables) / Current liabilities (excluding inventory and prepaid expenses): Issuer A = (100+20+300)/(400+40) = 420/440 ≈ 0.95; Issuer B = (120+10+300)/(500+200) = 430/700 ≈ 0.61; Issuer C = (50+20+200)/(300+0) = 270/300 = 0.90. Issuer A is highest.",
+    "formula": "$\\text{Quick Ratio}_A = \\frac{100 + 20 + 300}{400 + 40} = 0.955 > \\text{Issuer C } (0.900) > \\text{Issuer B } (0.614)$",
+    "trap": "You selected B! Do not forget to include *all* current liabilities (such as accrued expenses) in the denominator and exclude inventory and prepaid expenses from the numerator.",
+    "image": ""
+  },
+  {
+    "id": 577,
+    "topic": "Corporate Finance",
+    "module": "Module 4: Working Capital and Liquidity",
+    "question": "An analyst is evaluating an issuer's liquidity and calculates a negative cash conversion cycle for the issuer in the most recent fiscal year. This result is:",
+    "options": [
+      "not feasible.",
+      "possible, because the issuer has sufficient cash and marketable securities on hand to support short-term needs.",
+      "possible, because the investment in inventory is returned quickly and the issuer takes advantage of vendor financing."
+    ],
+    "correctIndex": 2,
+    "explanation": "A negative CCC is feasible when DPO exceeds (DOH + DSO)—for instance, when inventory turns quickly, receivables are collected rapidly, and the firm collects cash from customers before paying suppliers (vendor financing). Cash balances do not enter CCC.",
+    "formula": "$\\text{CCC} < 0 \\iff \\text{DPO} > \\text{DOH} + \\text{DSO}$",
+    "trap": "You selected B! Cash and marketable securities are *not* part of the cash conversion cycle formula.",
+    "image": ""
+  },
+  {
+    "id": 578,
+    "topic": "Corporate Finance",
+    "module": "Module 4: Working Capital and Liquidity",
+    "question": "An issuer eliminated the prompt-payment discount it had offered to customers. This action most likely will:",
+    "options": [
+      "increase the issuer's liquidity.",
+      "decrease the issuer's liquidity.",
+      "not affect the issuer's liquidity."
+    ],
+    "correctIndex": 1,
+    "explanation": "Removing a prompt-payment discount removes customers' financial incentive to pay early, slowing collections and creating a drag that decreases the issuer's liquidity.",
+    "formula": "Eliminate Early-Payment Discount $\\implies$ Slower Collections $\\implies$ Lower Liquidity",
+    "trap": "Less incentive to pay early means customers tend to wait closer to the due date, tying up cash in receivables longer.",
+    "image": ""
+  },
+  {
+    "id": 579,
+    "topic": "Corporate Finance",
+    "module": "Module 4: Working Capital and Liquidity",
+    "question": "Which of the following is a secondary source of liquidity for a company?",
+    "options": [
+      "Trade credit",
+      "Bank line of credit",
+      "Bankruptcy protection and reorganization"
+    ],
+    "correctIndex": 2,
+    "explanation": "Filing for bankruptcy protection and reorganization is a secondary source of liquidity (often signaling distress and altering operations/capital structure), whereas trade credit and bank lines of credit are primary sources.",
+    "formula": "Secondary Liquidity ⇒ Asset Liquidation, Debt Renegotiation, Bankruptcy / Reorganization",
+    "trap": "You selected B (bank line of credit)! Bank credit lines and trade credit are *primary* sources of liquidity.",
+    "image": ""
+  },
+  {
+    "id": 580,
+    "topic": "Corporate Finance",
+    "module": "Module 4: Working Capital and Liquidity",
+    "question": "Which of the following is most likely a secondary source of liquidity?",
+    "options": [
+      "Trade credit",
+      "Bank line of credit",
+      "Inventory liquidation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Liquidating inventory (or other assets) is a secondary source of liquidity because it can disrupt normal operations or incur valuation losses; trade credit and bank lines of credit are primary sources.",
+    "formula": "Inventory Liquidation = Secondary Source of Liquidity",
+    "trap": "Primary sources do not disrupt normal operations; selling off operating inventory to raise emergency cash is a *secondary* source.",
+    "image": ""
+  },
+  {
+    "id": 581,
+    "topic": "Corporate Finance",
+    "module": "Module 4: Working Capital and Liquidity",
+    "question": "As of Dec 31 (£k): Cash 200, AR 350, Inventory 1,250; AP 300, Taxes payable 200, Installment loan of 600 due in 3 equal annual payments starting June 30. Industry current ratio is 3.2. Compared with the industry, the firm's liquidity is best described as being:",
+    "options": [
+      "higher.",
+      "equivalent.",
+      "lower."
+    ],
+    "correctIndex": 2,
+    "explanation": "Current assets = 200 + 350 + 1,250 = £1,800k. Current liabilities = AP (300) + Taxes payable (200) + first annual loan installment due within 12 months (200) = £700k. Current ratio = 1,800 / 700 ≈ 2.6, which is below the industry average of 3.2 (lower liquidity).",
+    "formula": "$\\text{Current Ratio} = \\frac{200 + 350 + 1,250}{300 + 200 + 200} = \\frac{1,800}{700} \\approx 2.6 < 3.2$",
+    "trap": "Include the current portion of long-term debt (one-third of £600k = £200k due within a year) and taxes payable in current liabilities.",
+    "image": ""
+  },
+  {
+    "id": 582,
+    "topic": "Corporate Finance",
+    "module": "Module 4: Working Capital and Liquidity",
+    "question": "With respect to liquidity management, which of the following activities most likely provides access to a primary source of liquidity?",
+    "options": [
+      "Liquidating obsolete assets",
+      "Creating an effective cash management system",
+      "Negotiating new debt contracts that delay principal repayment"
+    ],
+    "correctIndex": 1,
+    "explanation": "Effective cash management (centralizing/streamlining collections and disbursements) improves access to readily available cash—a primary source of liquidity—without impairing normal operations. Asset liquidation and debt restructuring are secondary liquidity responses.",
+    "formula": "Effective Cash Management System $\\implies$ Primary Source of Liquidity",
+    "trap": "Restructuring debt or liquidating assets are secondary measures, often associated with financial strain or operational change.",
+    "image": ""
+  },
+  {
+    "id": 583,
+    "topic": "Corporate Finance",
+    "module": "Module 4: Working Capital and Liquidity",
+    "question": "Which of the following statements about sources of liquidity is most accurate?",
+    "options": [
+      "Filing for bankruptcy is considered a secondary source of liquidity",
+      "Secondary sources of liquidity have a lower cost than primary sources of liquidity",
+      "Using a primary source of liquidity impacts the financial and operating positions of a company"
+    ],
+    "correctIndex": 0,
+    "explanation": "Filing for bankruptcy protection and reorganization is a secondary source of liquidity. Secondary sources generally carry higher costs and potential operational/financial disruption than primary sources.",
+    "formula": "Bankruptcy Protection & Reorganization = Secondary Source of Liquidity",
+    "trap": "You selected C! *Secondary* sources—not primary sources—typically alter a firm's financial and operating position and carry higher costs.",
+    "image": ""
+  },
+  {
+    "id": 584,
+    "topic": "Corporate Finance",
+    "module": "Module 4: Working Capital and Liquidity",
+    "question": "Which of the following is an example of a secondary source of liquidity for a company?",
+    "options": [
+      "Short-term funds",
+      "Liquidating assets",
+      "Effective cash management"
+    ],
+    "correctIndex": 1,
+    "explanation": "Liquidating assets is a secondary source of liquidity, whereas short-term funds (cash, marketable securities, bank credit lines, trade credit) and effective cash management are primary sources.",
+    "formula": "Liquidating Assets = Secondary Source of Liquidity",
+    "trap": "Short-term funds and cash management belong to *primary* liquidity sources.",
+    "image": ""
+  },
+  {
+    "id": 585,
+    "topic": "Corporate Finance",
+    "module": "Module 4: Working Capital and Liquidity",
+    "question": "Which of the following is a pull on a company's liquidity?",
+    "options": [
+      "Obsolete inventory",
+      "Reduced credit limits",
+      "Uncollected receivables"
+    ],
+    "correctIndex": 1,
+    "explanation": "A pull on liquidity occurs when disbursements happen sooner or trade credit is constrained—such as suppliers reducing credit limits—forcing cash outlays before cash is collected. Obsolete inventory and uncollected receivables are *drags* on liquidity.",
+    "formula": "Reduced Credit Limits (or Early Payments) $\\implies$ Pull on Liquidity",
+    "trap": "You selected C (uncollected receivables)! Slow collections / uncollected receivables and obsolete inventory are *drags* on liquidity; tighter trade credit limits are *pulls*.",
+    "image": ""
+  },
+  {
+    "id": 586,
+    "topic": "Corporate Finance",
+    "module": "Module 4: Working Capital and Liquidity",
+    "question": "Which of the following is best categorized as a drag on liquidity?",
+    "options": [
+      "Insufficient credit lines",
+      "Uncollected receivables",
+      "Early payments to vendors"
+    ],
+    "correctIndex": 1,
+    "explanation": "Uncollected receivables slow cash receipts and tie up working capital, making them a classic drag on liquidity. Insufficient credit lines and paying vendors early are pulls on liquidity.",
+    "formula": "Uncollected Receivables / Obsolete Inventory $\\implies$ Drag on Liquidity",
+    "trap": "Early payments to vendors and constrained credit lines are *pulls* (outflow/credit pressures), whereas delayed receipts are *drags*.",
+    "image": ""
   }
 ]
