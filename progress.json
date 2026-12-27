@@ -4945,8 +4945,8 @@
       }
     },
     "2026-12-27": {
-      "count": 12,
-      "correct": 12,
+      "count": 14,
+      "correct": 14,
       "answeredIds": [
         111,
         255,
@@ -4959,9 +4959,16 @@
         234,
         219,
         563,
-        549
+        549,
+        9,
+        398
       ],
       "responses": {
+        "9": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1798366668051
+        },
         "111": {
           "selectedIndex": 2,
           "isCorrect": true,
@@ -4996,6 +5003,11 @@
           "selectedIndex": 0,
           "isCorrect": true,
           "timestamp": 1798366053276
+        },
+        "398": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1798366673360
         },
         "436": {
           "selectedIndex": 2,
@@ -5077,8 +5089,8 @@
     "9": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-12-12",
-      "timestamp": 1797065678221
+      "dateISO": "2026-12-27",
+      "timestamp": 1798366668051
     },
     "10": {
       "selectedIndex": 1,
@@ -7253,10 +7265,10 @@
       "timestamp": 1797458341790
     },
     "398": {
-      "selectedIndex": 1,
-      "isCorrect": false,
-      "dateISO": "2026-12-20",
-      "timestamp": 1797790622677
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-27",
+      "timestamp": 1798366673360
     },
     "399": {
       "selectedIndex": 0,
@@ -7797,11 +7809,11 @@
       ]
     },
     "9": {
-      "attempts": 8,
+      "attempts": 9,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-12-12",
+      "lastAnsweredDate": "2026-12-27",
       "history": [
         {
           "date": "2026-10-23",
@@ -7840,6 +7852,11 @@
         },
         {
           "date": "2026-12-12",
+          "isCorrect": true,
+          "topic": "Derivatives"
+        },
+        {
+          "date": "2026-12-27",
           "isCorrect": true,
           "topic": "Derivatives"
         }
@@ -13844,15 +13861,20 @@
       ]
     },
     "398": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 1,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-20",
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-27",
       "history": [
         {
           "date": "2026-12-20",
           "isCorrect": false,
+          "topic": "Alternative Investments"
+        },
+        {
+          "date": "2026-12-27",
+          "isCorrect": true,
           "topic": "Alternative Investments"
         }
       ]
@@ -14862,5 +14884,5 @@
     "Corporate Finance__6": true,
     "Corporate Finance__3": true
   },
-  "lastUpdated": 1798366665589
+  "lastUpdated": 1798366673360
 }
