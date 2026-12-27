@@ -4945,7 +4945,7 @@
       }
     },
     "2026-12-27": {
-      "count": 19,
+      "count": 20,
       "correct": 19,
       "answeredIds": [
         111,
@@ -4966,7 +4966,8 @@
         138,
         523,
         290,
-        295
+        295,
+        339
       ],
       "responses": {
         "9": {
@@ -5018,6 +5019,11 @@
           "selectedIndex": 0,
           "isCorrect": true,
           "timestamp": 1798366139771
+        },
+        "339": {
+          "selectedIndex": 2,
+          "isCorrect": false,
+          "timestamp": 1798366840118
         },
         "343": {
           "selectedIndex": 2,
@@ -7067,10 +7073,10 @@
       "timestamp": 1797791179576
     },
     "339": {
-      "selectedIndex": 0,
+      "selectedIndex": 2,
       "isCorrect": false,
-      "dateISO": "2026-12-20",
-      "timestamp": 1797790066262
+      "dateISO": "2026-12-27",
+      "timestamp": 1798366840118
     },
     "343": {
       "selectedIndex": 2,
@@ -13319,14 +13325,19 @@
       ]
     },
     "339": {
-      "attempts": 1,
-      "wrongCount": 1,
+      "attempts": 2,
+      "wrongCount": 2,
       "lastIsCorrect": false,
-      "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-12-20",
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-27",
       "history": [
         {
           "date": "2026-12-20",
+          "isCorrect": false,
+          "topic": "Financial Statement Analysis"
+        },
+        {
+          "date": "2026-12-27",
           "isCorrect": false,
           "topic": "Financial Statement Analysis"
         }
@@ -14939,5 +14950,5 @@
     "Corporate Finance__6": true,
     "Corporate Finance__3": true
   },
-  "lastUpdated": 1798366713833
+  "lastUpdated": 1798366840118
 }
