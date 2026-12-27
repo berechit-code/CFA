@@ -4945,8 +4945,8 @@
       }
     },
     "2026-12-27": {
-      "count": 16,
-      "correct": 16,
+      "count": 17,
+      "correct": 17,
       "answeredIds": [
         111,
         255,
@@ -4963,7 +4963,8 @@
         9,
         398,
         127,
-        138
+        138,
+        523
       ],
       "responses": {
         "9": {
@@ -5030,6 +5031,11 @@
           "selectedIndex": 0,
           "isCorrect": true,
           "timestamp": 1798366119133
+        },
+        "523": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1798366706543
         },
         "549": {
           "selectedIndex": 2,
@@ -7523,10 +7529,10 @@
       "timestamp": 1797790902428
     },
     "523": {
-      "selectedIndex": 0,
-      "isCorrect": false,
-      "dateISO": "2026-12-20",
-      "timestamp": 1797791029461
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-27",
+      "timestamp": 1798366706543
     },
     "525": {
       "selectedIndex": 2,
@@ -14487,15 +14493,20 @@
       ]
     },
     "523": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 1,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-12-20",
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-27",
       "history": [
         {
           "date": "2026-12-20",
           "isCorrect": false,
+          "topic": "Economics"
+        },
+        {
+          "date": "2026-12-27",
+          "isCorrect": true,
           "topic": "Economics"
         }
       ]
@@ -14906,5 +14917,5 @@
     "Corporate Finance__6": true,
     "Corporate Finance__3": true
   },
-  "lastUpdated": 1798366693182
+  "lastUpdated": 1798366706543
 }
