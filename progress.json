@@ -4945,8 +4945,8 @@
       }
     },
     "2026-12-27": {
-      "count": 10,
-      "correct": 10,
+      "count": 11,
+      "correct": 11,
       "answeredIds": [
         111,
         255,
@@ -4957,7 +4957,8 @@
         343,
         569,
         234,
-        219
+        219,
+        563
       ],
       "responses": {
         "111": {
@@ -5004,6 +5005,11 @@
           "selectedIndex": 0,
           "isCorrect": true,
           "timestamp": 1798366119133
+        },
+        "563": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1798366631786
         },
         "569": {
           "selectedIndex": 2,
@@ -7593,6 +7599,12 @@
       "isCorrect": true,
       "dateISO": "2026-12-20",
       "timestamp": 1797791506340
+    },
+    "563": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-27",
+      "timestamp": 1798366631786
     },
     "565": {
       "selectedIndex": 2,
@@ -14675,6 +14687,20 @@
         }
       ]
     },
+    "563": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-27",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "isCorrect": true,
+          "topic": "Fixed Income"
+        }
+      ]
+    },
     "565": {
       "attempts": 1,
       "wrongCount": 0,
@@ -14805,5 +14831,5 @@
     "Corporate Finance__6": true,
     "Corporate Finance__3": true
   },
-  "lastUpdated": 1798366620185
+  "lastUpdated": 1798366631786
 }
