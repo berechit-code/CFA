@@ -5021,9 +5021,9 @@
           "timestamp": 1798366139771
         },
         "339": {
-          "selectedIndex": 2,
-          "isCorrect": false,
-          "timestamp": 1798366840118
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1798366879713
         },
         "343": {
           "selectedIndex": 2,
@@ -7073,10 +7073,10 @@
       "timestamp": 1797791179576
     },
     "339": {
-      "selectedIndex": 2,
-      "isCorrect": false,
+      "selectedIndex": 1,
+      "isCorrect": true,
       "dateISO": "2026-12-27",
-      "timestamp": 1798366840118
+      "timestamp": 1798366879713
     },
     "343": {
       "selectedIndex": 2,
@@ -13325,10 +13325,10 @@
       ]
     },
     "339": {
-      "attempts": 2,
+      "attempts": 3,
       "wrongCount": 2,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 2,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
       "lastAnsweredDate": "2026-12-27",
       "history": [
         {
@@ -13339,6 +13339,11 @@
         {
           "date": "2026-12-27",
           "isCorrect": false,
+          "topic": "Financial Statement Analysis"
+        },
+        {
+          "date": "2026-12-27",
+          "isCorrect": true,
           "topic": "Financial Statement Analysis"
         }
       ]
@@ -14950,5 +14955,5 @@
     "Corporate Finance__6": true,
     "Corporate Finance__3": true
   },
-  "lastUpdated": 1798366840118
+  "lastUpdated": 1798366879713
 }
