@@ -4945,8 +4945,8 @@
       }
     },
     "2026-12-27": {
-      "count": 14,
-      "correct": 14,
+      "count": 15,
+      "correct": 15,
       "answeredIds": [
         111,
         255,
@@ -4961,7 +4961,8 @@
         563,
         549,
         9,
-        398
+        398,
+        127
       ],
       "responses": {
         "9": {
@@ -4973,6 +4974,11 @@
           "selectedIndex": 2,
           "isCorrect": true,
           "timestamp": 1798366023636
+        },
+        "127": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1798366684028
         },
         "219": {
           "selectedIndex": 1,
@@ -5795,10 +5801,10 @@
       "timestamp": 1794080988465
     },
     "127": {
-      "selectedIndex": 2,
-      "isCorrect": false,
-      "dateISO": "2026-12-16",
-      "timestamp": 1797458350541
+      "selectedIndex": 0,
+      "isCorrect": true,
+      "dateISO": "2026-12-27",
+      "timestamp": 1798366684028
     },
     "128": {
       "selectedIndex": 2,
@@ -9911,11 +9917,11 @@
       ]
     },
     "127": {
-      "attempts": 9,
+      "attempts": 10,
       "wrongCount": 6,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-16",
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 0,
+      "lastAnsweredDate": "2026-12-27",
       "history": [
         {
           "date": "2026-11-13",
@@ -9960,6 +9966,11 @@
         {
           "date": "2026-12-16",
           "isCorrect": false,
+          "topic": "Portfolio Construction"
+        },
+        {
+          "date": "2026-12-27",
+          "isCorrect": true,
           "topic": "Portfolio Construction"
         }
       ]
@@ -14884,5 +14895,5 @@
     "Corporate Finance__6": true,
     "Corporate Finance__3": true
   },
-  "lastUpdated": 1798366673360
+  "lastUpdated": 1798366684028
 }
