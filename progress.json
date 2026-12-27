@@ -5009,7 +5009,7 @@
         "563": {
           "selectedIndex": 2,
           "isCorrect": true,
-          "timestamp": 1798366631786
+          "timestamp": 1798366654487
         },
         "569": {
           "selectedIndex": 2,
@@ -7604,7 +7604,7 @@
       "selectedIndex": 2,
       "isCorrect": true,
       "dateISO": "2026-12-27",
-      "timestamp": 1798366631786
+      "timestamp": 1798366654487
     },
     "565": {
       "selectedIndex": 2,
@@ -14688,12 +14688,17 @@
       ]
     },
     "563": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 0,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
       "lastAnsweredDate": "2026-12-27",
       "history": [
+        {
+          "date": "2026-12-27",
+          "isCorrect": true,
+          "topic": "Fixed Income"
+        },
         {
           "date": "2026-12-27",
           "isCorrect": true,
@@ -14831,5 +14836,5 @@
     "Corporate Finance__6": true,
     "Corporate Finance__3": true
   },
-  "lastUpdated": 1798366631786
+  "lastUpdated": 1798366654487
 }
