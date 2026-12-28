@@ -5041,7 +5041,7 @@
       }
     },
     "2026-12-28": {
-      "count": 30,
+      "count": 31,
       "correct": 14,
       "answeredIds": [
         259,
@@ -5058,13 +5058,19 @@
         561,
         591,
         392,
-        131
+        131,
+        146
       ],
       "responses": {
         "131": {
           "selectedIndex": 0,
           "isCorrect": true,
           "timestamp": 1798477386402
+        },
+        "146": {
+          "selectedIndex": 2,
+          "isCorrect": false,
+          "timestamp": 1798477398768
         },
         "220": {
           "selectedIndex": 2,
@@ -6017,10 +6023,10 @@
       "timestamp": 1794430016505
     },
     "146": {
-      "selectedIndex": 1,
-      "isCorrect": true,
-      "dateISO": "2026-11-11",
-      "timestamp": 1794430034865
+      "selectedIndex": 2,
+      "isCorrect": false,
+      "dateISO": "2026-12-28",
+      "timestamp": 1798477398769
     },
     "147": {
       "selectedIndex": 0,
@@ -10691,15 +10697,20 @@
       ]
     },
     "146": {
-      "attempts": 1,
-      "wrongCount": 0,
-      "lastIsCorrect": true,
-      "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-11-11",
+      "attempts": 2,
+      "wrongCount": 1,
+      "lastIsCorrect": false,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-28",
       "history": [
         {
           "date": "2026-11-11",
           "isCorrect": true,
+          "topic": "Portfolio Construction"
+        },
+        {
+          "date": "2026-12-28",
+          "isCorrect": false,
           "topic": "Portfolio Construction"
         }
       ]
@@ -15553,5 +15564,5 @@
     "Corporate Finance__3": true,
     "Derivatives__0": true
   },
-  "lastUpdated": 1798477386402
+  "lastUpdated": 1798477398769
 }
