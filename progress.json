@@ -5039,6 +5039,12 @@
           "timestamp": 1798222966225
         }
       }
+    },
+    "2026-12-28": {
+      "count": 0,
+      "correct": 0,
+      "answeredIds": [],
+      "responses": {}
     }
   },
   "answeredMap": {
@@ -15306,7 +15312,8 @@
     "Fixed Income__4": true,
     "Fixed Income__6": true,
     "Corporate Finance__6": true,
-    "Corporate Finance__3": true
+    "Corporate Finance__3": true,
+    "Derivatives__0": true
   },
-  "lastUpdated": 1798223517785
+  "lastUpdated": 1798476761341
 }
