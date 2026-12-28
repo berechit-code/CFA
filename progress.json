@@ -5041,8 +5041,8 @@
       }
     },
     "2026-12-28": {
-      "count": 41,
-      "correct": 21,
+      "count": 42,
+      "correct": 22,
       "answeredIds": [
         259,
         313,
@@ -5069,7 +5069,8 @@
         415,
         542,
         474,
-        515
+        515,
+        594
       ],
       "responses": {
         "131": {
@@ -5201,6 +5202,11 @@
           "selectedIndex": 1,
           "isCorrect": true,
           "timestamp": 1798477360520
+        },
+        "594": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1798478421200
         }
       }
     },
@@ -7905,6 +7911,12 @@
       "isCorrect": true,
       "dateISO": "2026-12-28",
       "timestamp": 1798477360520
+    },
+    "594": {
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-28",
+      "timestamp": 1798478421200
     }
   },
   "questionStats": {
@@ -15703,6 +15715,20 @@
           "topic": "Derivatives"
         }
       ]
+    },
+    "594": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-28",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "isCorrect": true,
+          "topic": "Derivatives"
+        }
+      ]
     }
   },
   "questionEdits": {
@@ -15779,5 +15805,5 @@
     "Corporate Finance__3": true,
     "Derivatives__0": true
   },
-  "lastUpdated": 1798478414216
+  "lastUpdated": 1798478421200
 }
