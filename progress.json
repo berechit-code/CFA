@@ -5041,11 +5041,12 @@
       }
     },
     "2026-12-28": {
-      "count": 17,
-      "correct": 5,
+      "count": 18,
+      "correct": 6,
       "answeredIds": [
         259,
-        313
+        313,
+        418
       ],
       "responses": {
         "259": {
@@ -5057,6 +5058,11 @@
           "selectedIndex": 1,
           "isCorrect": true,
           "timestamp": 1798476835037
+        },
+        "418": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1798476871186
         }
       }
     },
@@ -7367,10 +7373,10 @@
       "timestamp": 1797371046342
     },
     "418": {
-      "selectedIndex": 2,
-      "isCorrect": false,
-      "dateISO": "2026-12-25",
-      "timestamp": 1798222810477
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-28",
+      "timestamp": 1798476871187
     },
     "421": {
       "selectedIndex": 0,
@@ -14446,15 +14452,20 @@
       ]
     },
     "418": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 1,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-25",
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-28",
       "history": [
         {
           "date": "2026-12-25",
           "isCorrect": false,
+          "topic": "Quantitative Methods"
+        },
+        {
+          "date": "2026-12-28",
+          "isCorrect": true,
           "topic": "Quantitative Methods"
         }
       ]
@@ -15345,5 +15356,5 @@
     "Corporate Finance__3": true,
     "Derivatives__0": true
   },
-  "lastUpdated": 1798476835037
+  "lastUpdated": 1798476871187
 }
