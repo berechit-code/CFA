@@ -5041,16 +5041,22 @@
       }
     },
     "2026-12-28": {
-      "count": 16,
-      "correct": 4,
+      "count": 17,
+      "correct": 5,
       "answeredIds": [
-        259
+        259,
+        313
       ],
       "responses": {
         "259": {
           "selectedIndex": 1,
           "isCorrect": true,
           "timestamp": 1798476827454
+        },
+        "313": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1798476835037
         }
       }
     },
@@ -6931,8 +6937,8 @@
     "313": {
       "selectedIndex": 1,
       "isCorrect": true,
-      "dateISO": "2026-12-25",
-      "timestamp": 1798196801545
+      "dateISO": "2026-12-28",
+      "timestamp": 1798476835037
     },
     "314": {
       "selectedIndex": 2,
@@ -13287,11 +13293,11 @@
       ]
     },
     "313": {
-      "attempts": 5,
+      "attempts": 6,
       "wrongCount": 2,
       "lastIsCorrect": true,
       "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-25",
+      "lastAnsweredDate": "2026-12-28",
       "history": [
         {
           "date": "2026-11-25",
@@ -13315,6 +13321,11 @@
         },
         {
           "date": "2026-12-25",
+          "isCorrect": true,
+          "topic": "Ethical and Professional Standards"
+        },
+        {
+          "date": "2026-12-28",
           "isCorrect": true,
           "topic": "Ethical and Professional Standards"
         }
@@ -15334,5 +15345,5 @@
     "Corporate Finance__3": true,
     "Derivatives__0": true
   },
-  "lastUpdated": 1798476827454
+  "lastUpdated": 1798476835037
 }
