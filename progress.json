@@ -5041,8 +5041,8 @@
       }
     },
     "2026-12-28": {
-      "count": 22,
-      "correct": 7,
+      "count": 23,
+      "correct": 8,
       "answeredIds": [
         259,
         313,
@@ -5050,7 +5050,8 @@
         409,
         507,
         484,
-        485
+        485,
+        577
       ],
       "responses": {
         "259": {
@@ -5087,6 +5088,11 @@
           "selectedIndex": 0,
           "isCorrect": true,
           "timestamp": 1798477019669
+        },
+        "577": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1798477137236
         }
       }
     },
@@ -7731,6 +7737,12 @@
       "isCorrect": true,
       "dateISO": "2026-12-25",
       "timestamp": 1798222966226
+    },
+    "577": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-28",
+      "timestamp": 1798477137236
     }
   },
   "questionStats": {
@@ -15344,6 +15356,20 @@
           "topic": "Corporate Finance"
         }
       ]
+    },
+    "577": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-28",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "isCorrect": true,
+          "topic": "Corporate Finance"
+        }
+      ]
     }
   },
   "questionEdits": {
@@ -15420,5 +15446,5 @@
     "Corporate Finance__3": true,
     "Derivatives__0": true
   },
-  "lastUpdated": 1798477097320
+  "lastUpdated": 1798477137236
 }
