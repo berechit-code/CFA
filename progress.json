@@ -5229,13 +5229,14 @@
       }
     },
     "2026-12-29": {
-      "count": 4,
-      "correct": 4,
+      "count": 5,
+      "correct": 5,
       "answeredIds": [
         309,
         262,
         409,
-        432
+        432,
+        517
       ],
       "responses": {
         "262": {
@@ -5257,6 +5258,11 @@
           "selectedIndex": 2,
           "isCorrect": true,
           "timestamp": 1798579634491
+        },
+        "517": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1798579762374
         }
       }
     }
@@ -7789,10 +7795,10 @@
       "timestamp": 1797791161692
     },
     "517": {
-      "selectedIndex": 1,
-      "isCorrect": false,
-      "dateISO": "2026-12-20",
-      "timestamp": 1797791296224
+      "selectedIndex": 0,
+      "isCorrect": true,
+      "dateISO": "2026-12-29",
+      "timestamp": 1798579762374
     },
     "519": {
       "selectedIndex": 2,
@@ -14979,15 +14985,20 @@
       ]
     },
     "517": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 1,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 1,
-      "lastAnsweredDate": "2026-12-20",
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 0,
+      "lastAnsweredDate": "2026-12-29",
       "history": [
         {
           "date": "2026-12-20",
           "isCorrect": false,
+          "topic": "Economics"
+        },
+        {
+          "date": "2026-12-29",
+          "isCorrect": true,
           "topic": "Economics"
         }
       ]
@@ -15554,5 +15565,5 @@
     "Corporate Finance__3": true,
     "Derivatives__0": true
   },
-  "lastUpdated": 1798579634491
+  "lastUpdated": 1798579762374
 }
