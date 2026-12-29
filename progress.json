@@ -5229,8 +5229,8 @@
       }
     },
     "2026-12-29": {
-      "count": 8,
-      "correct": 8,
+      "count": 9,
+      "correct": 9,
       "answeredIds": [
         309,
         262,
@@ -5239,9 +5239,15 @@
         517,
         285,
         330,
-        583
+        583,
+        232
       ],
       "responses": {
+        "232": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1798579854096
+        },
         "262": {
           "selectedIndex": 2,
           "isCorrect": true,
@@ -6675,8 +6681,8 @@
     "232": {
       "selectedIndex": 0,
       "isCorrect": true,
-      "dateISO": "2026-11-15",
-      "timestamp": 1794775463790
+      "dateISO": "2026-12-29",
+      "timestamp": 1798579854096
     },
     "233": {
       "selectedIndex": 2,
@@ -12059,11 +12065,11 @@
       ]
     },
     "232": {
-      "attempts": 2,
+      "attempts": 3,
       "wrongCount": 1,
       "lastIsCorrect": true,
       "lastSelectedIndex": 0,
-      "lastAnsweredDate": "2026-11-15",
+      "lastAnsweredDate": "2026-12-29",
       "history": [
         {
           "date": "2026-11-15",
@@ -12072,6 +12078,11 @@
         },
         {
           "date": "2026-11-15",
+          "isCorrect": true,
+          "topic": "Equities"
+        },
+        {
+          "date": "2026-12-29",
           "isCorrect": true,
           "topic": "Equities"
         }
@@ -15613,5 +15624,5 @@
     "Corporate Finance__3": true,
     "Derivatives__0": true
   },
-  "lastUpdated": 1798579831092
+  "lastUpdated": 1798579854096
 }
