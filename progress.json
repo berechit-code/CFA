@@ -5229,8 +5229,8 @@
       }
     },
     "2026-12-29": {
-      "count": 11,
-      "correct": 11,
+      "count": 12,
+      "correct": 12,
       "answeredIds": [
         309,
         262,
@@ -5242,7 +5242,8 @@
         583,
         232,
         195,
-        561
+        561,
+        542
       ],
       "responses": {
         "195": {
@@ -5289,6 +5290,11 @@
           "selectedIndex": 0,
           "isCorrect": true,
           "timestamp": 1798579762374
+        },
+        "542": {
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "timestamp": 1798579958177
         },
         "561": {
           "selectedIndex": 1,
@@ -7879,10 +7885,10 @@
       "timestamp": 1797791060909
     },
     "542": {
-      "selectedIndex": 2,
-      "isCorrect": false,
-      "dateISO": "2026-12-28",
-      "timestamp": 1798478335316
+      "selectedIndex": 1,
+      "isCorrect": true,
+      "dateISO": "2026-12-29",
+      "timestamp": 1798579958177
     },
     "543": {
       "selectedIndex": 1,
@@ -15169,15 +15175,20 @@
       ]
     },
     "542": {
-      "attempts": 1,
+      "attempts": 2,
       "wrongCount": 1,
-      "lastIsCorrect": false,
-      "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-12-28",
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 1,
+      "lastAnsweredDate": "2026-12-29",
       "history": [
         {
           "date": "2026-12-28",
           "isCorrect": false,
+          "topic": "Fixed Income"
+        },
+        {
+          "date": "2026-12-29",
+          "isCorrect": true,
           "topic": "Fixed Income"
         }
       ]
@@ -15646,5 +15657,5 @@
     "Corporate Finance__3": true,
     "Derivatives__0": true
   },
-  "lastUpdated": 1798579924244
+  "lastUpdated": 1798579958177
 }
