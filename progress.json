@@ -5223,8 +5223,8 @@
       "responses": {}
     },
     "2026-12-31": {
-      "count": 36,
-      "correct": 22,
+      "count": 37,
+      "correct": 23,
       "answeredIds": [
         617,
         608,
@@ -5238,7 +5238,8 @@
         195,
         561,
         542,
-        592
+        592,
+        395
       ],
       "responses": {
         "195": {
@@ -5250,6 +5251,11 @@
           "selectedIndex": 1,
           "isCorrect": true,
           "timestamp": 1798723511206
+        },
+        "395": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1798723632289
         },
         "409": {
           "selectedIndex": 2,
@@ -7547,6 +7553,12 @@
       "isCorrect": true,
       "dateISO": "2026-12-20",
       "timestamp": 1797790578679
+    },
+    "395": {
+      "selectedIndex": 0,
+      "isCorrect": true,
+      "dateISO": "2026-12-31",
+      "timestamp": 1798723632289
     },
     "396": {
       "selectedIndex": 0,
@@ -14691,6 +14703,20 @@
         }
       ]
     },
+    "395": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 0,
+      "lastAnsweredDate": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "isCorrect": true,
+          "topic": "Alternative Investments"
+        }
+      ]
+    },
     "396": {
       "attempts": 1,
       "wrongCount": 0,
@@ -16074,5 +16100,5 @@
     "Fixed Income__7": false,
     "Financial Statement Analysis__7": true
   },
-  "lastUpdated": 1798723626023
+  "lastUpdated": 1798723632289
 }
