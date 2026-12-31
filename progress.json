@@ -5223,8 +5223,8 @@
       "responses": {}
     },
     "2026-12-31": {
-      "count": 35,
-      "correct": 21,
+      "count": 36,
+      "correct": 22,
       "answeredIds": [
         617,
         608,
@@ -5237,7 +5237,8 @@
         223,
         195,
         561,
-        542
+        542,
+        592
       ],
       "responses": {
         "195": {
@@ -5289,6 +5290,11 @@
           "selectedIndex": 2,
           "isCorrect": false,
           "timestamp": 1798723495539
+        },
+        "592": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1798723626023
         },
         "608": {
           "selectedIndex": 1,
@@ -8015,6 +8021,12 @@
       "isCorrect": true,
       "dateISO": "2026-12-28",
       "timestamp": 1798477360520
+    },
+    "592": {
+      "selectedIndex": 2,
+      "isCorrect": true,
+      "dateISO": "2026-12-31",
+      "timestamp": 1798723626023
     },
     "594": {
       "selectedIndex": 1,
@@ -15915,6 +15927,20 @@
         }
       ]
     },
+    "592": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 2,
+      "lastAnsweredDate": "2026-12-31",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "isCorrect": true,
+          "topic": "Derivatives"
+        }
+      ]
+    },
     "594": {
       "attempts": 1,
       "wrongCount": 0,
@@ -16048,5 +16074,5 @@
     "Fixed Income__7": false,
     "Financial Statement Analysis__7": true
   },
-  "lastUpdated": 1798723616339
+  "lastUpdated": 1798723626023
 }
