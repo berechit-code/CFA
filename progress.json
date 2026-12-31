@@ -5223,8 +5223,8 @@
       "responses": {}
     },
     "2026-12-31": {
-      "count": 50,
-      "correct": 34,
+      "count": 51,
+      "correct": 35,
       "answeredIds": [
         617,
         608,
@@ -5252,7 +5252,8 @@
         436,
         485,
         517,
-        343
+        343,
+        202
       ],
       "responses": {
         "131": {
@@ -5269,6 +5270,11 @@
           "selectedIndex": 0,
           "isCorrect": true,
           "timestamp": 1798723521490
+        },
+        "202": {
+          "selectedIndex": 2,
+          "isCorrect": true,
+          "timestamp": 1798724287436
         },
         "223": {
           "selectedIndex": 1,
@@ -6603,8 +6609,8 @@
     "202": {
       "selectedIndex": 2,
       "isCorrect": true,
-      "dateISO": "2026-11-16",
-      "timestamp": 1794859421532
+      "dateISO": "2026-12-31",
+      "timestamp": 1798724287436
     },
     "203": {
       "selectedIndex": 1,
@@ -12017,11 +12023,11 @@
       ]
     },
     "202": {
-      "attempts": 3,
+      "attempts": 4,
       "wrongCount": 2,
       "lastIsCorrect": true,
       "lastSelectedIndex": 2,
-      "lastAnsweredDate": "2026-11-16",
+      "lastAnsweredDate": "2026-12-31",
       "history": [
         {
           "date": "2026-11-14",
@@ -12035,6 +12041,11 @@
         },
         {
           "date": "2026-11-16",
+          "isCorrect": true,
+          "topic": "Alternative Investments"
+        },
+        {
+          "date": "2026-12-31",
           "isCorrect": true,
           "topic": "Alternative Investments"
         }
@@ -16288,5 +16299,5 @@
     "Fixed Income__7": false,
     "Financial Statement Analysis__7": true
   },
-  "lastUpdated": 1798724253436
+  "lastUpdated": 1798724287436
 }
