@@ -5483,13 +5483,14 @@
       "responses": {}
     },
     "2027-01-01": {
-      "count": 29,
-      "correct": 20,
+      "count": 30,
+      "correct": 21,
       "answeredIds": [
         605,
         602,
         414,
-        403
+        403,
+        506
       ],
       "responses": {
         "403": {
@@ -5501,6 +5502,11 @@
           "selectedIndex": 1,
           "isCorrect": true,
           "timestamp": 1798827334259
+        },
+        "506": {
+          "selectedIndex": 0,
+          "isCorrect": true,
+          "timestamp": 1798827399892
         },
         "602": {
           "selectedIndex": 1,
@@ -8041,6 +8047,12 @@
       "isCorrect": true,
       "dateISO": "2026-12-20",
       "timestamp": 1797791388941
+    },
+    "506": {
+      "selectedIndex": 0,
+      "isCorrect": true,
+      "dateISO": "2027-01-01",
+      "timestamp": 1798827399892
     },
     "507": {
       "selectedIndex": 0,
@@ -15801,6 +15813,20 @@
         }
       ]
     },
+    "506": {
+      "attempts": 1,
+      "wrongCount": 0,
+      "lastIsCorrect": true,
+      "lastSelectedIndex": 0,
+      "lastAnsweredDate": "2027-01-01",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "isCorrect": true,
+          "topic": "Economics"
+        }
+      ]
+    },
     "507": {
       "attempts": 4,
       "wrongCount": 2,
@@ -16546,5 +16572,5 @@
     "Financial Statement Analysis__7": true,
     "Financial Statement Analysis__11": true
   },
-  "lastUpdated": 1798827386126
+  "lastUpdated": 1798827399892
 }
