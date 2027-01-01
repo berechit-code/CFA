@@ -9374,5 +9374,997 @@
     "formula": "Uncollected Receivables / Obsolete Inventory $\\implies$ Drag on Liquidity",
     "trap": "Early payments to vendors and constrained credit lines are *pulls* (outflow/credit pressures), whereas delayed receipts are *drags*.",
     "image": ""
+  },
+  {
+    "id": 587,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "Montau AG (Frankfurt, Germany) agrees today to sell a laser cutting machine to Jeon Inc. (Seoul, Korea) for KRW650,000,000, payable in 75 days on delivery. Why should Montau AG consider a derivative rather than a spot market transaction to manage its financial risk?",
+    "options": [
+      "Montau AG is selling a machine at a contract price in KRW and incurs costs based in EUR.",
+      "Montau AG faces a 75-day timing difference between the commercial contract date and the delivery date when it is paid in KRW.",
+      "Montau AG is unable to sell KRW today in order to offset the contract price of machinery delivered to Jeon Inc."
+    ],
+    "correctIndex": 1,
+    "explanation": "A 75-day timing difference separates the contract date from the delivery/payment date. Selling KRW on the spot market at delivery exposes Montau to unfavorable KRW/EUR movements over those 75 days, whereas a derivative locks in the KRW/EUR forward rate today for settlement in 75 days.",
+    "formula": "Timing Difference (75 Days) ⇒ Spot FX Risk ⇒ Forward/Derivative Hedge Locks In Future Rate Today",
+    "trap": "Having EUR costs and KRW revenue creates currency exposure, but it is specifically the *75-day timing difference* that makes a derivative preferable to a spot transaction.",
+    "image": ""
+  },
+  {
+    "id": 588,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "Which type of derivative and underlying are best suited to hedge Montau AG's financial risk of receiving KRW650,000,000 in 75 days while incurring costs in EUR?",
+    "options": [
+      "A firm commitment derivative with currency as the underlying, specifically the sale of KRW at a fixed EUR price.",
+      "A contingent claim derivative with the price of the machine as the underlying.",
+      "A contingent claim derivative with currency as the underlying, specifically the sale of EUR at a fixed KRW price."
+    ],
+    "correctIndex": 0,
+    "explanation": "Montau needs a firm commitment derivative (fixed predetermined exchange at settlement) with currency as the underlying, specifically selling KRW at a fixed EUR price in 75 days to offset the KRW650,000,000 receivable.",
+    "formula": "Long KRW Receivable ⇒ Hedge With Short KRW / Long EUR Firm Commitment (Forward)",
+    "trap": "You selected C! Selling EUR at a fixed KRW price hedges the *opposite* direction of Montau's exposure—Montau is *receiving* KRW and needs to *sell* KRW for EUR.",
+    "image": ""
+  },
+  {
+    "id": 589,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "In the hedge diagram for Montau AG's KRW650,000,000 export contract, what are the correct labels for A (Montau's derivative counterparty), B (inflow to Montau from counterparty), and C (outflow from Montau to counterparty)?",
+    "options": [
+      "A: Financial intermediary, B: KRW650,000,000, C: Fixed EUR amount",
+      "A: Jeon Inc., B: KRW650,000,000, C: Fixed EUR amount",
+      "A: Financial intermediary, B: Fixed EUR amount, C: KRW650,000,000"
+    ],
+    "correctIndex": 2,
+    "explanation": "Montau enters the OTC forward with a financial intermediary (dealer), delivers the KRW650,000,000 received from Jeon Inc. to the intermediary, and receives a fixed EUR amount in return.",
+    "formula": "Montau AG ──(KRW650M)──> Financial Intermediary ──(Fixed EUR)──> Montau AG",
+    "trap": "You selected A! Keep the cash flow directions straight: Montau *pays* KRW650M to the financial intermediary and *receives* the fixed EUR amount.",
+    "image": ""
+  },
+  {
+    "id": 590,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "Which statement about the most appropriate derivative market to hedge Montau AG's KRW650,000,000 / 75-day export contract is most accurate?",
+    "options": [
+      "The OTC market is most appropriate because it can customize the contract to match Montau's desired risk exposure profile.",
+      "The ETD market is most appropriate because it offers a standardized and transparent contract matching Montau's exposure.",
+      "Both ETD and OTC markets are equally appropriate, so Montau should simply pick the best price."
+    ],
+    "correctIndex": 0,
+    "explanation": "Because Montau requires a non-standard contract size (KRW650M) and exact maturity (75 days), the OTC market is most appropriate due to its ability to customize terms.",
+    "formula": "Non-Standard Size & Maturity ⇒ OTC Market (Customizable)",
+    "trap": "ETD contracts are standardized and rarely match exact corporate hedging amounts or settlement dates.",
+    "image": ""
+  },
+  {
+    "id": 591,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "If Montau enters into a centrally cleared derivative contract on the OTC market, which statement about credit risk is most likely correct?",
+    "options": [
+      "Montau faces credit risk that its counterparty may not fulfill its contractual obligation.",
+      "Montau poses a credit risk to its counterparty because it may fail to fulfill its contractual obligation.",
+      "Montau poses a credit risk to another end user holding the opposite position."
+    ],
+    "correctIndex": 1,
+    "explanation": "In a centrally cleared OTC contract, the central counterparty (CCP) steps in between counterparties, takes measures to ensure it can fulfill its obligations, and assumes credit risk from individual participants—meaning Montau poses credit risk to the CCP if it defaults.",
+    "formula": "Centrally Cleared OTC: CCP Guarantees Settlement ⇒ End User Poses Credit Risk to CCP",
+    "trap": "You selected A! With a CCP acting as central guarantor, credit risk shifts so that Montau *poses* credit risk to the CCP rather than bearing bilateral default risk.",
+    "image": ""
+  },
+  {
+    "id": 592,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "A derivative can best be described as a financial instrument that:",
+    "options": [
+      "passes through the underlying asset's returns.",
+      "duplicates the underlying asset's performance.",
+      "transforms the underlying asset's performance."
+    ],
+    "correctIndex": 2,
+    "explanation": "Derivatives typically transform the performance/payoff profile of an underlying asset (e.g., via leverage, hedging, or asymmetric option payoffs), rather than simply passing through or duplicating its returns.",
+    "formula": "Derivative Core Function = Transforms Underlying Asset's Performance",
+    "trap": "You selected B (duplicates)! Mutual funds/ETFs pass through or duplicate returns; derivatives *transform* performance.",
+    "image": ""
+  },
+  {
+    "id": 593,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "Which of the following derivative contracts is best described as a contingent claim?",
+    "options": [
+      "A swap contract",
+      "A forward contract",
+      "An option contract"
+    ],
+    "correctIndex": 2,
+    "explanation": "An option is the primary contingent claim because one counterparty (the buyer) has the right—but not the obligation—to determine whether and when settlement occurs. Forwards, futures, and swaps are firm commitments.",
+    "formula": "Contingent Claim = Options (Right, Not Obligation) | Firm Commitment = Forwards, Futures, Swaps",
+    "trap": "You selected A (swap contract)! Swaps, forwards, and futures are all *firm commitments* (mandatory settlement).",
+    "image": ""
+  },
+  {
+    "id": 594,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "Which of the following most likely has an embedded derivative in its structure?",
+    "options": [
+      "A put option",
+      "A callable bond",
+      "A futures contract"
+    ],
+    "correctIndex": 1,
+    "explanation": "An embedded derivative is built into an underlying security, such as a callable, puttable, or convertible bond. Put options and futures contracts are stand-alone derivatives.",
+    "formula": "Embedded Derivative = Inside Another Security (Callable / Puttable / Convertible Bond)",
+    "trap": "You selected C (futures contract)! Futures and standalone put options are distinct, *stand-alone* derivative contracts.",
+    "image": ""
+  },
+  {
+    "id": 595,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "Three portfolios contain a company's stock plus a derivative on it: (1) Stock + short futures; (2) Stock + short call option; (3) Stock + short warrant. Which portfolio contains a derivative acting as a firm commitment to hedge the stock?",
+    "options": [
+      "Portfolio 1.",
+      "Portfolio 2.",
+      "Portfolio 3."
+    ],
+    "correctIndex": 0,
+    "explanation": "A short futures position hedges long stock exposure and is a firm commitment. Options and warrants are contingent claims, not firm commitments.",
+    "formula": "Long Stock + Short Futures = Firm Commitment Hedge",
+    "trap": "You selected C (short warrant)! A warrant is a type of *option*, making it a contingent claim rather than a firm commitment.",
+    "image": ""
+  },
+  {
+    "id": 596,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "Which of the following derivatives is least likely to be classified as a contingent claim?",
+    "options": [
+      "A futures contract",
+      "A call option contract",
+      "A credit default swap"
+    ],
+    "correctIndex": 0,
+    "explanation": "A futures contract is a forward (firm) commitment requiring settlement by both parties. Call options and credit default swaps (CDS) are contingent claims whose payoffs depend on an event/exercise.",
+    "formula": "Futures = Firm Commitment | Call Option & CDS = Contingent Claims",
+    "trap": "You selected C (CDS)! Despite having 'swap' in its name, a *credit default swap* is classified as a **contingent claim** because payment is triggered by a credit event.",
+    "image": ""
+  },
+  {
+    "id": 597,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "In contrast to over-the-counter options, futures contracts most likely:",
+    "options": [
+      "are not exposed to default risk.",
+      "are private, customized transactions.",
+      "represent a right rather than a commitment."
+    ],
+    "correctIndex": 0,
+    "explanation": "Futures contracts are standardized, exchange-traded commitments cleared through a clearinghouse, eliminating bilateral default risk compared with OTC options. They are public/standardized (not private/customized) and represent commitments (not rights).",
+    "formula": "Futures (ETD) ⇒ Standardized + Exchange-Cleared (No Bilateral Default Risk) + Commitment",
+    "trap": "You selected B! *OTC* options are private and customized; *futures* are standardized exchange-traded contracts.",
+    "image": ""
+  },
+  {
+    "id": 598,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "Which of these is best classified as a forward commitment?",
+    "options": [
+      "A call option",
+      "A convertible bond",
+      "A swap agreement"
+    ],
+    "correctIndex": 2,
+    "explanation": "A swap agreement is equivalent to a series of forward contracts, making it a forward (firm) commitment. Call options are contingent claims, and convertible bonds contain embedded options.",
+    "formula": "Forward Commitments = Forwards, Futures, Swaps",
+    "trap": "Do not confuse standard interest-rate/currency *swaps* (forward commitments) with *credit default swaps* (contingent claims).",
+    "image": ""
+  },
+  {
+    "id": 599,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "Compared to over-the-counter derivatives, exchange-traded derivatives:",
+    "options": [
+      "are less standardized.",
+      "provide less transparency.",
+      "have lower transaction costs."
+    ],
+    "correctIndex": 2,
+    "explanation": "Exchange-traded derivatives (ETDs) are more standardized, more transparent, more liquid, and generally have lower trading/transaction costs than customized OTC derivatives.",
+    "formula": "ETD vs OTC: Higher Standardization, Higher Transparency, Lower Transaction Costs",
+    "trap": "OTC offers customization and privacy; ETD offers standardization, transparency, and lower costs.",
+    "image": ""
+  },
+  {
+    "id": 600,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "In the over-the-counter derivatives market, most transactions occur between end users and:",
+    "options": [
+      "dealers.",
+      "other end users.",
+      "a central counterparty."
+    ],
+    "correctIndex": 0,
+    "explanation": "In the OTC market, end users typically enter contracts with dealers (financial intermediaries such as commercial or investment banks), not directly with other end users. A CCP handles clearing and settlement after execution.",
+    "formula": "OTC Execution: End User $\\leftrightarrow$ Dealer (Financial Intermediary); CCP = Clearing/Settlement",
+    "trap": "You selected B (other end users)! End users almost always transact with *dealers* (financial intermediaries) in OTC markets.",
+    "image": ""
+  },
+  {
+    "id": 601,
+    "topic": "Derivatives",
+    "module": "Module 1: Derivative Instrument and Derivative Market Features",
+    "question": "An end user seeking to hedge a specific underlying exposure having non-standard size and settlement dates would most likely trade on a(n):",
+    "options": [
+      "futures market.",
+      "over-the-counter derivative market.",
+      "exchange-traded derivative market."
+    ],
+    "correctIndex": 1,
+    "explanation": "OTC derivative contracts can be tailored to exact non-standard notional sizes, underlying specifications, and settlement dates—unlike standardized futures/ETD markets.",
+    "formula": "Non-Standard Size / Maturity ⇒ Over-the-Counter (OTC) Derivative Market",
+    "trap": "ETD/futures markets set rigid standardized terms for liquidity and cannot easily match bespoke corporate hedging needs.",
+    "image": ""
+  },
+  {
+    "id": 602,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "An investment management firm is hired by ETV Corporation for a public offering. Investment banking asks the brokerage unit head to change ETV's rating from 'sell' to 'buy.' According to the Standards, the brokerage unit head would be permitted to:",
+    "options": [
+      "increase the recommendation by no more than one increment (to 'hold').",
+      "place the company on a restricted list and give only factual information about the company.",
+      "assign a new analyst to decide whether the stock deserves a higher rating."
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Standard I(B) Independence and Objectivity, members must resist pressure to alter recommendations for investment banking or commercial reasons. Placing the issuer on a restricted list and limiting dissemination to factual information removes the appearance of bias.",
+    "formula": "Standard I(B) ⇒ Refuse Rating Pressure; Restricted List + Factual Info Only",
+    "trap": "You selected C! Reassigning the stock to a different analyst does not resolve the underlying investment banking conflict of interest.",
+    "image": ""
+  },
+  {
+    "id": 603,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Grey recommends a long-term US Treasury bond mutual fund and states: (I) 'Payment of the bonds is guaranteed by the US government; therefore, default risk is virtually zero.' (II) 'If you invest in the mutual fund, you will earn a 10% rate of return each year for the next several years based on historical performance.' Did Grey violate the Code and Standards?",
+    "options": [
+      "Neither statement violated the Code and Standards.",
+      "Only statement I violated the Code and Standards.",
+      "Only statement II violated the Code and Standards."
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Standard I(C) Misrepresentation, statement I accurately describes sovereign backing, whereas statement II guarantees a specific future return on a mutual fund—stating an opinion/projection as a certainty.",
+    "formula": "Standard I(C) ⇒ Do Not Guarantee Specific Returns on Volatile / Market Investments",
+    "trap": "Historical returns or subjective expectations cannot be presented as guaranteed future returns.",
+    "image": ""
+  },
+  {
+    "id": 604,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Which of the following is a correct statement of a member's or candidate's duty under the Code and Standards?",
+    "options": [
+      "In the absence of specific applicable law or other regulatory requirements, the Code and Standards govern the member's or candidate's actions.",
+      "A member or candidate is required to comply only with applicable local laws, rules, or customs, even when the Code and Standards impose a higher duty.",
+      "A member or candidate trading in a market with no local law prohibiting insider trading may trade on material nonpublic information."
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Standard I(A) Knowledge of the Law, members and candidates must comply with the stricter requirement—either applicable law or the Code and Standards—and when no local law governs or local law is less strict, the Code and Standards govern.",
+    "formula": "Standard I(A) ⇒ Follow Stricter Rule: Max(Applicable Law, Code & Standards)",
+    "trap": "Absence of local regulation or a weaker local rule never excuses a breach of the Code and Standards.",
+    "image": ""
+  },
+  {
+    "id": 605,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Ward is visiting Evans Industries' headquarters to write a research report on Evans stock. Evans offers to pay all of Ward's travel, hotel, and meal expenses. Which action is best under the Code and Standards?",
+    "options": [
+      "Accept the expense-paid trip and write an objective report.",
+      "Pay for all travel expenses, including meals and incidental items.",
+      "Accept the expense-paid trip, but disclose the value of the services in the report."
+    ],
+    "correctIndex": 1,
+    "explanation": "Under Standard I(B) Independence and Objectivity, the best practice is to avoid conflicts of interest and the appearance of bias altogether by paying one's own travel, lodging, and meal expenses rather than merely disclosing issuer-paid perks.",
+    "formula": "Standard I(B) ⇒ Avoid Conflicts / Appearance of Bias (Self-Fund Travel, Hotel & Meals)",
+    "trap": "You selected C! Disclosing issuer-paid travel/meals is less protective than avoiding the conflict by paying your own expenses.",
+    "image": ""
+  },
+  {
+    "id": 606,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Michelieu tells a prospect that his equity clients averaged >26% annually over 3 years. That average is technically true only because one client ignored Michelieu's advice, bought a penny stock, and had a huge gain; without it, average gain was 8% per year. Has Michelieu violated the Standards?",
+    "options": [
+      "No, because Michelieu is not promising 26% in the future.",
+      "No, because the statement is technically true.",
+      "Yes, because the statement misrepresents Michelieu's track record."
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Standard I(C) Misrepresentation, presenting a technically true average that is materially distorted by an outlier trade made against the adviser's advice misrepresents the adviser's actual performance record.",
+    "formula": "Standard I(C) ⇒ Fair, Accurate & Complete Performance Presentation (No Materially Misleading Averages)",
+    "trap": "A statement can be literally true yet still violate Standard I(C) if omitting context makes it misleading.",
+    "image": ""
+  },
+  {
+    "id": 607,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Long is invited to keynote a conference hosted by an external manager his pension fund uses. The manager offers to pay Long's conference/travel costs, waive registration for 3 colleagues, and host a post-conference luxury golf outing. Which action is least likely to violate Standard I(B)?",
+    "options": [
+      "Long may accept only the offer to have his conference-related expenses paid by the host firm.",
+      "Long may accept paid conference expenses and attend the golf outing at the host firm's expense.",
+      "Long may accept the entire package of incentives offered to speak at the conference."
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Standard I(B) Independence and Objectivity, accepting only reasonable conference-related expenses tied directly to speaking is least likely to impair objectivity, whereas free passes for extra staff and recreational golf outings look like inducements tied to the business relationship.",
+    "formula": "Standard I(B) ⇒ Limit to Direct Engagement Expenses; Self-Pay Extra Passes & Recreation/Golf",
+    "trap": "Recreational outings and extra team registrations risk creating improper inducements in an existing manager-client relationship.",
+    "image": ""
+  },
+  {
+    "id": 608,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "A central bank fines a commercial bank for violating statutory loan-loss provisioning rules on three large loans. Buffet, CFA, chairs the bank's audit committee that set the non-compliant provisioning policy. Gatabaki, CFA, is the external auditor who randomly samples loans under international auditing standards. Who most likely violated the Standards?",
+    "options": [
+      "Both",
+      "Buffet",
+      "Gatabaki"
+    ],
+    "correctIndex": 1,
+    "explanation": "Buffet chaired the audit committee responsible for establishing the provisioning policy that violated central bank regulations, violating Standard I(A) / Professionalism. Gatabaki followed standard random audit sampling with no indication she knowingly facilitated or overlooked a known breach.",
+    "formula": "Standard I(A) ⇒ Policy-Setter Behind Non-Compliant Rule Violates; Random Auditor Without Knowledge Does Not",
+    "trap": "You selected C! Sampling a subset of loans and missing a few non-compliant files does not by itself constitute a violation by the external auditor.",
+    "image": ""
+  },
+  {
+    "id": 609,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "CFA Institute asks a member for client information in support of a professional conduct investigation. Applicable law strictly prohibits disclosing client information. If the member discloses the client information, has the member most likely violated the Standards?",
+    "options": [
+      "No",
+      "Yes, the Standard relating to fair dealing",
+      "Yes, the Standard relating to knowledge of the law"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Standard III(E) Preservation of Confidentiality, members cooperate with PCP investigations only 'when permissible under applicable law.' Because applicable law forbids disclosure here, disclosing client data violates Standard I(A) Knowledge of the Law.",
+    "formula": "Standard III(E) & I(A) ⇒ PCP Cooperation Applies Only When Permitted by Applicable Law",
+    "trap": "You selected A! Applicable law always takes precedence over CFA Institute investigation requests when disclosure is legally prohibited.",
+    "image": ""
+  },
+  {
+    "id": 610,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Chin, CFA, favors minimal regulation and works in a jurisdiction where local law has minimal requirements and does not prohibit insider trading. Which action is most consistent with the CFA Institute Standards?",
+    "options": [
+      "Follow the CFA Code and Standards",
+      "Disclose her political advocacy to clients",
+      "Continue her current investment strategy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standard I(A) Knowledge of the Law requires adhering to the stricter standard—here the Code and Standards—even when local laws are permissive or silent (such as on trading material nonpublic information, also governed by Standard II(A)).",
+    "formula": "Standard I(A) ⇒ Code & Standards Apply Even When Local Law Is Permissive / Silent",
+    "trap": "Disclosing political beliefs does not excuse trading on material nonpublic information or following lax local rules.",
+    "image": ""
+  },
+  {
+    "id": 611,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Kope, CFA, knows colleague Bose no longer pays CFA membership dues yet repeatedly tells clients in meetings that she and all team members are CFA charterholders. To comply with the Standards, Kope should:",
+    "options": [
+      "only dissociate himself from activities involving Bose.",
+      "only report Bose's conduct to the fund's compliance department.",
+      "dissociate himself from activities involving Bose and report Bose's conduct to the fund's compliance department."
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Standard I(A) Knowledge of the Law, members must not knowingly participate or assist in violations (including staying silent while false claims are made to clients) and must both dissociate from the activity and report the misconduct internally to compliance.",
+    "formula": "Standard I(A) ⇒ Do Not Assist via Silence ⇒ Dissociate + Report to Compliance",
+    "trap": "Doing only one of the two (only dissociating or only reporting) is incomplete when continuing to participate in client meetings where false credentials are stated.",
+    "image": ""
+  },
+  {
+    "id": 612,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Sato, CFA, runs an equity RFP for a college trust and selects Capital Investments based on its strong track record after friend Peters, CFA, introduces them. Shortly afterward, Peters takes a lucrative job at Capital Investments. Who violated the Standards?",
+    "options": [
+      "Both violated Standards",
+      "Peters violated Standards",
+      "Neither violated Standards"
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Standard I(B), neither Sato nor Peters violated the Standards: the manager selection was merit-based on performance, and there is no evidence of a quid pro quo or improper inducement tied to Peters later joining Capital.",
+    "formula": "Standard I(B) ⇒ Merit-Based Selection + Subsequent Job Move Without Quid Pro Quo = No Violation",
+    "trap": "Friendship or a later career move does not automatically prove a violation of independence and objectivity without evidence of bias or improper inducement.",
+    "image": ""
+  },
+  {
+    "id": 613,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Mining analyst Kumar is invited by Cerberus Mining (listed in London, HQ in Johannesburg) to tour remote South African mines and attend a wildlife safari. Kumar plans to visit other mines in Namibia and Botswana afterward. To avoid violating Standard I(B), Kumar should accept only:",
+    "options": [
+      "ground transportation to Kruger National Park.",
+      "economy-class round-trip ticket from London to Johannesburg.",
+      "flights on a private airplane to the remote mining sites in South Africa."
+    ],
+    "correctIndex": 2,
+    "explanation": "Under Standard I(B) Independence and Objectivity, accepting private transport to remote mines where commercial/standard travel is impractical is appropriate, whereas long-haul flights (especially on a multi-country trip) and leisure safaris should be paid by the analyst/firm.",
+    "formula": "Standard I(B) ⇒ Remote Site Access OK; Long-Haul / Multi-Stop Travel & Leisure Safari Self-Funded",
+    "trap": "You selected A! Recreational safari transport is leisure/entertainment and should be paid for by the analyst, not the covered company.",
+    "image": ""
+  },
+  {
+    "id": 614,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Zapata, CFA, promises investors up to 12% annual returns via non-investment-grade fixed income. Yields fall, no investments are made, and clients receive 100% of their principal back. Zapata most likely violated the Standards because of:",
+    "options": [
+      "return of capital.",
+      "promised returns.",
+      "investment mandate."
+    ],
+    "correctIndex": 1,
+    "explanation": "Returning original principal is not a violation, but promising/guaranteeing high returns on market/fixed-income investments violates Standard I(C) Misrepresentation.",
+    "formula": "Standard I(C) ⇒ Promising / Guaranteeing Specific Returns Violates Even If Principal Is Returned",
+    "trap": "Returning principal avoids principal loss, but promising specific returns on market instruments still breaches Standard I(C).",
+    "image": ""
+  },
+  {
+    "id": 615,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Jones, CFA, markets a fund holding liquid and illiquid assets without a benchmark and switches valuation firms solely because the new firm is known for giving higher valuations to illiquid assets. Jones most likely violated Misrepresentation [Standard I(C)]:",
+    "options": [
+      "only by switching valuation firms.",
+      "only by marketing performance without a benchmark.",
+      "both by switching valuation firms and by marketing performance without a benchmark."
+    ],
+    "correctIndex": 0,
+    "explanation": "Standard I(C) prohibits switching valuation providers solely to obtain higher marks. By contrast, omitting a benchmark is not automatically a violation when a strategy spans diverse liquid and illiquid assets without a single natural benchmark.",
+    "formula": "Standard I(C) ⇒ Switching Pricers Solely for Higher Marks = Violation; No Benchmark for Diverse Assets = OK",
+    "trap": "You selected C! Diversity across liquid and illiquid holdings can justify omitting a benchmark; shopping for higher valuations does not.",
+    "image": ""
+  },
+  {
+    "id": 616,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "According to the Standard relating to misrepresentation [Standard I(C)], a member must:",
+    "options": [
+      "acknowledge the sources of materials used in his research reports.",
+      "change a security pricing provider solely to obtain higher valuations for clients.",
+      "refrain from providing clients with information on products with built-in guarantees."
+    ],
+    "correctIndex": 0,
+    "explanation": "Standard I(C) prohibits plagiarism and requires attributing ideas, data, and materials not originated by the member. Changing pricers solely for higher marks is prohibited, and factual disclosure of built-in product guarantees is permitted.",
+    "formula": "Standard I(C) ⇒ Attribute External Sources / Avoid Plagiarism",
+    "trap": "Proper citation/attribution is mandatory under Standard I(C) whenever incorporating external research or ideas.",
+    "image": ""
+  },
+  {
+    "id": 617,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Erobo, CFA, is GP on a real estate project capped at 15% above budget (earning a 20% equity stake if within budget). Late in construction, lighting costs (5% of budget) jump >50%, lowering expected ROI below 35% while keeping total project cost within the 15% cap. Erobo does not notify LPs of the cost spike. Did Erobo violate the Standards?",
+    "options": [
+      "No",
+      "Yes, because returns are lower than expected by the Partners",
+      "Yes, because he did not disclose the increased costs to his Partners"
+    ],
+    "correctIndex": 0,
+    "explanation": "No return was guaranteed, and the lighting cost increase did not breach the agreed 15% overall budget variance contingency—so omitting a line-item update within the agreed budget tolerance does not violate the Code and Standards.",
+    "formula": "Within Agreed 15% Budget Variance & No Guaranteed Return ⇒ No Violation",
+    "trap": "You selected C! A component cost increase that stays inside the agreed overall budget contingency is not an undisclosed breach of terms.",
+    "image": ""
+  },
+  {
+    "id": 618,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Birch, CFA, distributes tax-advantaged product brochures showing a high yield based on a maximum tax rate, knowing her clients' actual tax rates yield much less, without adding context. Birch most likely violated:",
+    "options": [
+      "fair dealing only.",
+      "misrepresentation only.",
+      "both fair dealing and misrepresentation."
+    ],
+    "correctIndex": 1,
+    "explanation": "Distributing marketing material with an inflated tax-equivalent yield that misleads clients given their actual tax rates—without necessary context—violates Standard I(C) Misrepresentation, not Standard III(B) Fair Dealing (as no client is discriminated against in dissemination).",
+    "formula": "Standard I(C) ⇒ Misleading Tax-Equivalent Yield Without Context = Misrepresentation (Not Fair Dealing)",
+    "trap": "Fair dealing concerns equitable/non-discriminatory dissemination and treatment, whereas misleading yield presentation is misrepresentation.",
+    "image": ""
+  },
+  {
+    "id": 619,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Lopez, CFA, builds a complex valuation model at OneWorld (owned by OneWorld), then leaves to start his own firm using a simplified model he had built before joining OneWorld, enhancing it over 6 months with similar features. Sanchez, CFA, stays at OneWorld and continues using the complex model. Whose conduct conforms to the Standards?",
+    "options": [
+      "Lopez but not Sanchez",
+      "Sanchez but not Lopez",
+      "Both Lopez and Sanchez"
+    ],
+    "correctIndex": 2,
+    "explanation": "OneWorld owns the model built during employment (so Sanchez may keep using it), while Lopez leaves that proprietary model behind and builds from his prior pre-employment model using general skills/expertise—conforming to Standard I(C) and Standard IV(A).",
+    "formula": "Employer Owns Work Product; General Skills & Pre-Existing Tools May Be Used Post-Departure",
+    "trap": "General analytical know-how is not confidential employer property, provided the former employer's proprietary files/code are not taken.",
+    "image": ""
+  },
+  {
+    "id": 620,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Ng, a Level I candidate, defaults on a tuition loan after high wedding costs, takes a microfinance loan to clear it plus parent medical bills, loses her job after taking leave for her parent's illness, defaults on the second loan, and files personal bankruptcy. Do the defaults/bankruptcy violate Standard I(D) Misconduct?",
+    "options": [
+      "No.",
+      "Yes, with regard to the first loan default.",
+      "Yes, with regard to the second loan default."
+    ],
+    "correctIndex": 0,
+    "explanation": "Under Standard I(D) Misconduct, personal bankruptcy and financial distress caused by personal choices or unfortunate life events (illness, job loss) do not violate the standard absent dishonesty, fraud, deceit, or conduct reflecting adversely on professional integrity/competence.",
+    "formula": "Standard I(D) ⇒ Personal Bankruptcy Without Fraud / Dishonesty / Deceit = Not a Violation",
+    "trap": "Poor personal budgeting or medical/family hardship leading to bankruptcy is not misconduct under Standard I(D) without fraud or deceit.",
+    "image": ""
+  },
+  {
+    "id": 621,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Joon, CFA, works in client services and short-sells stocks in his personal account without disadvantaging clients. A sharp market rally forces him into personal bankruptcy. Has Joon violated the Standards?",
+    "options": [
+      "No",
+      "Yes, the Standard relating to misconduct",
+      "Yes, the Standard relating to loyalty, prudence, and care"
+    ],
+    "correctIndex": 0,
+    "explanation": "A bad personal short trade resulting in personal bankruptcy—without fraud, deceit, or harm/disadvantage to clients—violates neither Standard I(D) Misconduct nor Standard III(A) Loyalty, Prudence, and Care.",
+    "formula": "Personal Trading Loss & Bankruptcy Without Client Harm or Fraud ⇒ No Violation of I(D) or III(A)",
+    "trap": "Losing money on a personal investment and declaring personal bankruptcy is not automatically a breach of Standard I(D) or III(A).",
+    "image": ""
+  },
+  {
+    "id": 622,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "Fischer, CFA, declares personal bankruptcy due to medical bills and is arrested for trespassing during a peaceful weekend climate protest (civil disobedience). Has Fischer violated the Standards?",
+    "options": [
+      "No",
+      "Yes, she has violated the Standard relating to misconduct",
+      "Yes, she has violated the Standard relating to loyalty, prudence and care"
+    ],
+    "correctIndex": 0,
+    "explanation": "Personal bankruptcy from medical expenses and peaceful civil disobedience/trespassing do not involve dishonesty, fraud, or deceit, nor do they impair client loyalty under Standard III(A) or professional integrity/competence under Standard I(D).",
+    "formula": "Medical Bankruptcy + Peaceful Civil Disobedience (No Fraud / Client Harm) ⇒ No Violation",
+    "trap": "Civil disobedience tied to personal beliefs generally does not violate Standard I(D) unless it reflects dishonesty, fraud, or lack of competence.",
+    "image": ""
+  },
+  {
+    "id": 623,
+    "topic": "Ethical and Professional Standards",
+    "module": "Module 3: Guidance for Standard I: Professionalism",
+    "question": "A member claims a professional designation she has not earned. This action most likely violates the Standard(s) relating to:",
+    "options": [
+      "loyalty only.",
+      "misconduct only.",
+      "both loyalty and misconduct."
+    ],
+    "correctIndex": 2,
+    "explanation": "Claiming an unearned designation is dishonest/deceptive and harms professional reputation under Standard I(D) Misconduct, while also exposing the employer to reputational/legal harm under Standard IV(A) Loyalty.",
+    "formula": "Unearned Designation ⇒ Violates Standard I(D) (Misconduct) AND Standard IV(A) (Loyalty)",
+    "trap": "You selected B! Claiming a false credential breaches *both* Standard I(D) (dishonesty/misconduct) and Standard IV(A) (harming employer loyalty).",
+    "image": ""
+  },
+  {
+    "id": 624,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Archway Technologies' two main competitors are located in different countries with significantly different tax structures. Which metric should an analyst use to assess Archway's 5-year historic profitability relative to its peers?",
+    "options": [
+      "Current ratio",
+      "Operating margin",
+      "Return on invested capital"
+    ],
+    "correctIndex": 1,
+    "explanation": "Operating (EBIT) margin is a pre-tax profitability metric, making it ideal for comparing peers operating under different tax regimes. ROIC is after-tax, and the current ratio measures liquidity rather than profitability.",
+    "formula": "Cross-Border Peer Comparison (Different Tax Rates) ⇒ Use Pre-Tax Metric (Operating / EBIT Margin)",
+    "trap": "ROIC is after-tax and gets distorted when peers face different statutory tax rates.",
+    "image": ""
+  },
+  {
+    "id": 625,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "In Porter's Five Forces analysis of Archway: high customer switching costs, 60% market share (two rivals at 15% each), commodity inputs with many suppliers, specialized non-standardized product, and high fixed entry costs. Archway's ability to:",
+    "options": [
+      "pass along price increases is high.",
+      "demand lower input prices from suppliers is low.",
+      "generate above-average returns on invested capital is low."
+    ],
+    "correctIndex": 0,
+    "explanation": "All five forces are favorable (low threat of substitutes, low buyer power, low supplier power, high barriers to entry, dominant share), giving Archway strong pricing power to pass along price increases and earn above-average ROIC.",
+    "formula": "Favorable Five Forces ⇒ High Pricing Power + Above-Average ROIC",
+    "trap": "Many suppliers of basic commodities implies *low* supplier power—so Archway's power to demand lower input prices is *high*, not low.",
+    "image": ""
+  },
+  {
+    "id": 626,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Given Archway's favorable Porter's Five Forces profile and 60% dominant market share, operating profit margins over the forecast horizon are least likely to:",
+    "options": [
+      "decrease.",
+      "remain constant.",
+      "increase."
+    ],
+    "correctIndex": 0,
+    "explanation": "High entry barriers, low supplier and buyer bargaining power, high switching costs, and dominant market share support margins remaining stable or expanding—making a margin decrease least likely.",
+    "formula": "Strong Competitive Moat ⇒ Margins Least Likely to Decrease",
+    "trap": "Always check whether the question asks for *most* or *least* likely.",
+    "image": ""
+  },
+  {
+    "id": 627,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "In 2019 Archway's COGS was 30% of sales. For 2020, assume average selling price +5.00%, volume −3.00%, and COGS inflation +8.00%. Archway's forecasted 2020 gross profit margin is closest to:",
+    "options": [
+      "62.7 percent.",
+      "67.0 percent.",
+      "69.1 percent."
+    ],
+    "correctIndex": 2,
+    "explanation": "Using base revenue = 100 and base COGS = 30: Rev_2020 = 100 × 1.05 × 0.97 = 101.85. COGS_2020 = 30 × 1.08 × 0.97 = 31.428. Gross profit = 101.85 − 31.428 = 70.422. GM = 70.422 / 101.85 = 69.14% ≈ 69.1%.",
+    "formula": "$\\text{Rev}=100(1.05)(0.97)=101.85;\\;\\text{COGS}=30(1.08)(0.97)=31.43 \\implies \\text{GM}=\\frac{70.42}{101.85}=69.14\\%$",
+    "trap": "Apply volume growth (0.97) to *both* revenue and COGS, alongside their respective price/cost inflation rates.",
+    "image": ""
+  },
+  {
+    "id": 628,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "An analyst forecasts Archway's working capital accounts using the company's own historical efficiency ratios. This approach is best classified as a:",
+    "options": [
+      "hybrid approach.",
+      "top-down approach.",
+      "bottom-up approach."
+    ],
+    "correctIndex": 2,
+    "explanation": "A bottom-up approach starts at the company or segment level—such as using a firm's historical efficiency ratios to project working capital accounts.",
+    "formula": "Bottom-Up = Starts at Company / Unit Level (Historical Ratios, Volume × Price)",
+    "trap": "Top-down starts with macroeconomic variables (GDP, inflation) and industry market share.",
+    "image": ""
+  },
+  {
+    "id": 629,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "An analyst estimates terminal value using Archway's 5-year average P/E multiple. If an adverse technological development is expected to occur beyond the forecast horizon, what change should be made to the terminal value calculation?",
+    "options": [
+      "Increase the required return.",
+      "Decrease the perpetual growth rate.",
+      "Decrease the price-to-earnings multiple."
+    ],
+    "correctIndex": 2,
+    "explanation": "Because the analyst is using a *multiples-based* terminal value (P/E), lower long-run growth or profitability prospects beyond the horizon should be reflected by applying a discount (decreasing the P/E multiple).",
+    "formula": "Adverse Post-Horizon Shock (Multiples Approach) ⇒ Decrease Target Exit Multiple (P/E)",
+    "trap": "Decreasing the perpetual growth rate or increasing required return applies directly to a DCF/Gordon growth terminal value, not a P/E multiple.",
+    "image": ""
+  },
+  {
+    "id": 630,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "If the luxury electronic auto equipment industry is subject to rapid technological changes and market share shifts, how should an analyst best adapt their financial modeling approach?",
+    "options": [
+      "Examine base rates",
+      "Forecast multiple scenarios",
+      "Speak to analysts who hold diverse opinions on the stock"
+    ],
+    "correctIndex": 1,
+    "explanation": "When uncertainty is high and potential outcomes vary widely (rapid tech disruption and share shifts), building a single point forecast is inadequate; the analyst should forecast multiple scenarios.",
+    "formula": "High Uncertainty / Disruption ⇒ Forecast Multiple Scenarios",
+    "trap": "Single-point forecasts miss structural shifts when industries face rapid technological change.",
+    "image": ""
+  },
+  {
+    "id": 631,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Omikroon is the market leader in petrol scooters with strong branding and high entry costs, but small, inexpensive, imported petrol-fueled motorcycles could replace them. Which Porter's Five Forces factor will have the greatest impact on Omikroon's petrol scooter pricing power?",
+    "options": [
+      "Rivalry",
+      "Threat of substitutes",
+      "Threat of new entrants"
+    ],
+    "correctIndex": 1,
+    "explanation": "Small, inexpensive imported motorcycles represent a *substitute* product for petrol scooters, directly threatening Omikroon's pricing power under Threat of Substitutes.",
+    "formula": "Different Product Serving Same Need (Motorcycles vs Scooters) ⇒ Threat of Substitutes",
+    "trap": "You selected A (Rivalry)! Competing *scooter* makers are rivalry; inexpensive *motorcycles* are substitutes.",
+    "image": ""
+  },
+  {
+    "id": 632,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Return on invested capital (ROIC), used to assess Omikroon's performance, incorporates:",
+    "options": [
+      "the degree of financial leverage.",
+      "operating liabilities relative to operating assets.",
+      "the firm's competitiveness relative to companies in other tax regimes."
+    ],
+    "correctIndex": 1,
+    "explanation": "ROIC = NOPAT / Invested Capital, where Invested Capital = Operating Assets − Operating Liabilities. It therefore incorporates operating liabilities relative to operating assets, and excludes financial leverage.",
+    "formula": "$\\text{ROIC} = \\frac{\\text{NOPAT}}{\\text{Operating Assets} - \\text{Operating Liabilities}}$",
+    "trap": "ROIC is unlevered (independent of financing mix) and after-tax (so not ideal across differing tax regimes).",
+    "image": ""
+  },
+  {
+    "id": 633,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Omikroon launches the first electric scooter at year-end 2019; competing electric scooters arrive in 2021; electric scooters are not substitutes for petrol scooters; R&D continues in 2020–2021. Omikroon's electric scooter *gross profit margin* in 2021 is most likely to be affected by:",
+    "options": [
+      "competition.",
+      "research costs.",
+      "cannibalization by petrol scooters."
+    ],
+    "correctIndex": 0,
+    "explanation": "R&D (research costs) is an operating expense *below* gross profit. By contrast, competing electric scooters entering in 2021 create pricing pressure that directly affects revenue and *gross profit margin*.",
+    "formula": "Gross Margin = (Sales − COGS) / Sales | R&D Is Below Gross Profit (Operating Expense)",
+    "trap": "You selected B (research costs)! R&D reduces *operating* margin, not *gross* profit margin.",
+    "image": ""
+  },
+  {
+    "id": 634,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Which factor best justifies a 5-year forecast horizon for Omikroon: (1) fund portfolio turnover is 30%; (2) electric scooter industry is expected to grow rapidly over 10 years; (3) light truck acquisition adds 2% to total revenues?",
+    "options": [
+      "Factor 1",
+      "Factor 2",
+      "Factor 3"
+    ],
+    "correctIndex": 1,
+    "explanation": "A forecast horizon should align with the company's industry dynamics and growth cycle (Factor 2: rapid 10-year growth in electric scooters). Portfolio turnover (Factor 1) is irrelevant to company fundamentals, and a 2% revenue acquisition (Factor 3) is too minor.",
+    "formula": "Forecast Horizon Drivers = Industry Growth Cycle / Competitive Dynamics (Not Portfolio Turnover)",
+    "trap": "You selected C (Factor 3)! A 2% tuck-in acquisition is immaterial compared with a 10-year structural growth market.",
+    "image": ""
+  },
+  {
+    "id": 635,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Omikroon 2020 base case: Sales = €152.38M, Cost of sales = €105.38M. An imported metal (4% of COGS) rises 20% in price with zero pass-through. What is the decrease in 2020 gross profit margin?",
+    "options": [
+      "0.55 percent.",
+      "0.80 percent.",
+      "3.32 percent."
+    ],
+    "correctIndex": 0,
+    "explanation": "Increase in COGS = €105.38M × 4% × 20% = €0.843M. Divided by Sales (€152.38M) gives a gross profit margin drop of €0.843M / €152.38M = 0.00553 ≈ 0.55%.",
+    "formula": "$\\Delta\\text{GM} = -\\frac{105.38 \\times 0.04 \\times 0.20}{152.38} = -0.55\\%$",
+    "trap": "You selected C! Remember to multiply by *both* the input's share of COGS (4%) and the price increase (20%), then divide by **Sales** (not COGS).",
+    "image": ""
+  },
+  {
+    "id": 636,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Omikroon can either (Scenario 1) refit an existing idle factory for €27M, or (Scenario 2) sell the idle factory for €5M and build a new one for €30M. Growth capital expenditures included in PP&E under Scenario 1 are:",
+    "options": [
+      "lower than under Scenario 2.",
+      "the same as under Scenario 2.",
+      "higher than under Scenario 2."
+    ],
+    "correctIndex": 2,
+    "explanation": "Scenario 1 growth capex = €27M. Scenario 2 net growth capex = €30M new build − €5M sale proceeds of the existing idle factory = €25M. Thus Scenario 1 (€27M) is higher than Scenario 2 (€25M).",
+    "formula": "Net CapEx S1 = €27M > Net CapEx S2 = €30M − €5M = €25M",
+    "trap": "Don't forget to net the €5M asset sale proceeds against the €30M new build in Scenario 2.",
+    "image": ""
+  },
+  {
+    "id": 637,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "To validate a rapid 10-year electric scooter growth forecast, an analyst interviews Omikroon's management and a competitor's investor relations team. Which behavioral bias is the analyst most likely subject to?",
+    "options": [
+      "Confirmation",
+      "Conservatism",
+      "Overconfidence"
+    ],
+    "correctIndex": 0,
+    "explanation": "Seeking opinions exclusively from insiders/industry participants who share a vested interest in optimistic market growth reinforces existing beliefs—classic confirmation bias.",
+    "formula": "Seeking Only Agreeing / Optimistic Insider Views = Confirmation Bias",
+    "trap": "Always counterbalance management views with independent or skeptical third-party sources.",
+    "image": ""
+  },
+  {
+    "id": 638,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Chrome Network Systems (2017–2019): Net sales rose $46.8M → $50.5M → $53.9M, while Gross Profit rose $28.6M → $32.1M → $35.1M. Which provides the strongest evidence of economies of scale?",
+    "options": [
+      "Increasing net sales",
+      "Profit margins that are increasing with net sales",
+      "Gross profit margins that are increasing with net sales"
+    ],
+    "correctIndex": 2,
+    "explanation": "Economies of scale occur when unit costs decline as output expands. Chrome's gross margin rose steadily (61.11% → 63.56% → 65.12%) alongside rising sales—more directly reflecting declining unit production costs than overall net profit margin.",
+    "formula": "Economies of Scale Evidence = Rising Gross Margin (61.1% → 63.6% → 65.1%) as Sales Grow",
+    "trap": "Gross margin isolates cost of goods sold per unit, making it cleaner evidence of economies of scale than net margin.",
+    "image": ""
+  },
+  {
+    "id": 639,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Candidate A projects net sales using Chrome's 2017–2019 average annual growth rate; Candidate B uses nominal GDP minus 2pp market share loss; Candidate C uses nominal GDP minus 50 bps. Who is most likely using a bottom-up approach?",
+    "options": [
+      "Candidate A.",
+      "Candidate B.",
+      "Candidate C."
+    ],
+    "correctIndex": 0,
+    "explanation": "Candidate A starts from Chrome's own historical growth rate (company level = bottom-up). Candidates B and C start from macroeconomic nominal GDP growth (top-down).",
+    "formula": "Company Historical Growth = Bottom-Up | Nominal GDP Based = Top-Down",
+    "trap": "Don't confuse market-share adjustments on top of GDP with a bottom-up model.",
+    "image": ""
+  },
+  {
+    "id": 640,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Candidate B projects industry sales will grow with nominal GDP, with Chrome losing 2 percentage points of market share. This modeling approach is most accurately classified as:",
+    "options": [
+      "hybrid approach.",
+      "top-down approach.",
+      "bottom-up approach."
+    ],
+    "correctIndex": 1,
+    "explanation": "Starting from overall macroeconomic growth (nominal GDP) and projecting firm market share is a pure top-down approach—not a hybrid approach.",
+    "formula": "Macro (GDP) × Market Share = Pure Top-Down Approach",
+    "trap": "You selected A (hybrid)! Adding a market-share assumption to a GDP growth forecast is still strictly **top-down**.",
+    "image": ""
+  },
+  {
+    "id": 641,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Chrome 2019: Sales $53.9M, GP $35.1M. Economic outlook: real GDP 1.6%, inflation 2.0% (nominal GDP 3.6%). Candidate C assumes sales grow 50 bps slower than nominal GDP and 2020 gross margin rises 20 bps from 2019. Forecasted 2020 cost of sales is closest to:",
+    "options": [
+      "USD18.3 million.",
+      "USD18.9 million.",
+      "USD19.3 million."
+    ],
+    "correctIndex": 2,
+    "explanation": "2019 GM = 35.1/53.9 = 65.12%. 2020 GM = 65.12% + 0.20% = 65.32%, so CoS/Sales = 34.68%. 2020 Sales = $53.9M × (1 + 3.6% − 0.5%) = $55.57M. 2020 CoS = $55.57M × 34.68% = $19.27M ≈ $19.3M.",
+    "formula": "$\\text{CoS}_{2020} = 53.9(1.031)(1 - 0.6532) = 55.57 \\times 0.3468 = \\text{USD19.3M}$",
+    "trap": "You selected B ($18.9M)! Be sure to add both real GDP (1.6%) and inflation (2.0%) for nominal GDP (3.6%) before subtracting 50 bps.",
+    "image": ""
+  },
+  {
+    "id": 642,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Chrome 2017–2019: Sales ($46.8M, $50.5M, $53.9M), SG&A ($19.3M, $22.5M, $25.1M). Candidate A forecasts 2020 sales using the 2017–2019 average annual sales growth rate and SG&A using the 2017–2019 average SG&A/sales ratio. Forecasted 2020 SG&A is closest to:",
+    "options": [
+      "USD23.8 million.",
+      "USD25.5 million.",
+      "USD27.4 million."
+    ],
+    "correctIndex": 1,
+    "explanation": "Sales growth: 2018 = 7.91%, 2019 = 6.73% ⇒ avg = 7.32% ⇒ 2020 sales = 53.9 × 1.0732 = $57.85M. SG&A/Sales: 41.24%, 44.55%, 46.57% ⇒ avg = 44.12%. 2020 SG&A = $57.85M × 44.12% = $25.52M ≈ $25.5M.",
+    "formula": "$\\text{SG\\&A}_{2020} = (53.9 \\times 1.0732) \\times 44.12\\% = \\text{USD25.5M}$",
+    "trap": "You selected C ($27.4M)! Use the 3-year *average* SG&A/Sales ratio (44.12%), not the higher 2019 ratio (46.57%).",
+    "image": ""
+  },
+  {
+    "id": 643,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Which candidate's interest expense forecast will reflect changes in Chrome's debt level? (A) Same effective interest rate as 2019; (B) Same dollar interest expense as 2019; (C) Same dollar average over 2017–2019.",
+    "options": [
+      "Candidate A.",
+      "Candidate B.",
+      "Candidate C."
+    ],
+    "correctIndex": 0,
+    "explanation": "Applying an effective interest rate (interest expense / average gross debt) links the income statement forecast to the balance sheet debt level—so changes in debt alter interest expense.",
+    "formula": "Interest Expense = Effective Interest Rate × Average Gross Debt",
+    "trap": "Holding dollar interest expense constant ignores changes in the firm's capital structure.",
+    "image": ""
+  },
+  {
+    "id": 644,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Candidate B asks for additional data on industry peers and competitors to put profitability estimates in a richer context. Which behavioral bias is Candidate B most likely seeking to mitigate?",
+    "options": [
+      "Conservatism",
+      "Base rate neglect",
+      "Illusion of control"
+    ],
+    "correctIndex": 1,
+    "explanation": "Base rate neglect is ignoring attributes of a reference class (industry/peer averages) in favor of company-specific details. Incorporating peer data mitigates this bias.",
+    "formula": "Consulting Industry / Peer Averages = Mitigates Base Rate Neglect",
+    "trap": "You selected A (Conservatism)! Peer/reference-class data specifically combats **base rate neglect**.",
+    "image": ""
+  },
+  {
+    "id": 645,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "A company forecasts 10% organic revenue growth and expects sales volume to grow 6.4%. The forecasted price/mix impact is closest to:",
+    "options": [
+      "3.4%.",
+      "17.0%.",
+      "56.3%."
+    ],
+    "correctIndex": 0,
+    "explanation": "Since (1 + organic growth) = (1 + volume growth) × (1 + price/mix): 1.10 = 1.064 × (1 + price/mix) ⇒ price/mix = 1.10 / 1.064 − 1 = 3.38% ≈ 3.4%.",
+    "formula": "$\\text{Price/Mix} = \\frac{1 + 0.10}{1 + 0.064} - 1 = 3.38\\% \\approx 3.4\\%$",
+    "trap": "Always decompose organic growth multiplicatively: divide (1 + organic) by (1 + volume), do not multiply them.",
+    "image": ""
+  },
+  {
+    "id": 646,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Organic growth represents changes in revenue due to the impact of changes in:",
+    "options": [
+      "volume only.",
+      "price/mix only.",
+      "both volume and price/mix."
+    ],
+    "correctIndex": 2,
+    "explanation": "Organic revenue growth captures both volume and price/mix changes, separating them from M&A scope changes (acquisitions/divestitures) and foreign exchange effects.",
+    "formula": "Organic Growth = Volume + Price/Mix (Excludes M&A & FX)",
+    "trap": "Acquisitions, divestitures, and FX translation are excluded from organic growth.",
+    "image": ""
+  },
+  {
+    "id": 647,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "Which action would best mitigate an analyst's confirmation bias when forecasting a firm's financial statements?",
+    "options": [
+      "Speaking with management of the firm",
+      "Ignoring information about the firm's competitors",
+      "Reading the research from analysts with a negative opinion of the firm"
+    ],
+    "correctIndex": 2,
+    "explanation": "To counter confirmation bias, analysts should actively seek disconfirming evidence—such as reading bearish/negative analyst reports or consulting independent colleagues with no vested stake.",
+    "formula": "Mitigate Confirmation Bias = Read Opposing / Negative Research + Independent Perspectives",
+    "trap": "Speaking solely with company management tends to reinforce, not mitigate, optimistic confirmation bias.",
+    "image": ""
+  },
+  {
+    "id": 648,
+    "topic": "Financial Statement Analysis",
+    "module": "Module 12: Introduction to Financial Statement Modeling",
+    "question": "If the price elasticity of demand for a product is 0.8 and unit cost remains constant, a 10% increase in its selling price will most likely result in:",
+    "options": [
+      "no change in cost of sales.",
+      "a decrease in volume of 8%.",
+      "an increase in revenue of 8%."
+    ],
+    "correctIndex": 1,
+    "explanation": "Price elasticity of demand measures % change in quantity demanded divided by % change in price. With elasticity = 0.8, a 10% price increase reduces volume by 0.8 × 10% = 8% (which also reduces COGS).",
+    "formula": "$\\Delta\\text{Volume} = -\\text{Elasticity} \\times \\Delta\\text{Price} = -0.8 \\times 10\\% = -8\\%$",
+    "trap": "Elasticity gives the percentage impact on *volume*, not directly on total revenue or COGS.",
+    "image": ""
   }
 ]
