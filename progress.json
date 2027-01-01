@@ -5481,6 +5481,12 @@
       "correct": 15,
       "answeredIds": [],
       "responses": {}
+    },
+    "2027-01-01": {
+      "count": 25,
+      "correct": 16,
+      "answeredIds": [],
+      "responses": {}
     }
   },
   "answeredMap": {
@@ -16449,5 +16455,5 @@
     "Financial Statement Analysis__7": true,
     "Financial Statement Analysis__11": true
   },
-  "lastUpdated": 1798827219883
+  "lastUpdated": 1798827240575
 }
